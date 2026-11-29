@@ -1,28 +1,26 @@
-#EXTM3U url-tvg="https://raw.githubusercontent.com/azimabid00/epg/main/unifi_epg.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/SkySportNow/epg.xml, https://raw.githubusercontent.com/pendy99/iptv-epg/main/epg_PH.xml, https://raw.githubusercontent.com/bebawy6/EPG/master/usEPG.xml, https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/DStv/za.xml, https://raw.githubusercontent.com/AqFad2811/epg/main/indonesia.xml, https://stavol.masuk.web.id/epg.xml, https://raw.githubusercontent.com/khoebhoerhan/GMTV-EPG/main/ardanepg.xml, https://raw.githubusercontent.com/khoebhoerhan/GMTV-EPG/main/mariepg.xml, https://raw.githubusercontent.com/khoebhoerhan/GMTV-EPG/main/masimaepg.xml, https://raw.githubusercontent.com/khoebhoerhan/GMTV-EPG/main/traxepg.xml,  https://raw.githubusercontent.com/AqFad2811/epg/main/rtmklik.xml, https://raw.githubusercontent.com/AqFad2811/epg/main/astro.xml, https://raw.githubusercontent.com/AqFad2811/epg/main/singapore.xml, https://raw.githubusercontent.com/LITUATUI/M3UPT/main/epg/epg-vodafone-pt.xml, https://raw.githubusercontent.com/Newbiect/epg/master/guide.xml, https://raw.githubusercontent.com/pendy99/iptv-epg/main/epg_GB.xml, https://raw.githubusercontent.com/bebawy6/EPG/master/arEPG.xml, https://bit.ly/3itZsSm, https://macan.tv/xmltv.php?username=epg&password=epg, https://iptv-org.github.io/epg/guides/qa-ar/beinsports.com.epg.xml.gz, https://iptv-org.github.io/epg/guides/nl/ziggogo.tv.epg.xml.gz, https://iptv-org.github.io/epg/guides/uk/sky.com.epg.xml.gz, https://iptv-org.github.io/epg/guides/my/astro.com.my.epg.xml.gz, https://raw.githubusercontent.com/awiouy/webgrabplus/master/config/siteini.pack/USA/tv.com.channels.xml, https://iptv-org.github.io/epg/guides/uk/sky.com.epg.xml.gz, https://raw.githubusercontent.com/samleong123/rtm-live/main/rtmklik.xml, https://iptv-org.github.io/epg/guides/id-en/mncvision.id.epg.xml.gz, https://iptv-org.github.io/epg/guides/id/vidio.com.epg.xml.gz, https://iptv-org.github.io/epg/guides/id/transvision.co.id.epg.xml.gz, https://iptv-org.github.io/epg/guides/in/dishtv.in.epg.xml.gz, https://iptv-org.github.io/epg/guides/sg/starhubtvplus.com.epg.xml.gz" refresh="3600"
-
-
+#EXTM3U 
 #EXT-X-SESSION-DATA:DATA-ID="com.xui.1_5_12r2"
 
 #EXTINF:-1 xui-id="25686" tvg-id="indosiar.manual" tvg-name="Indosiar (Sport)" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfqTlcmsje4pR2tiFs4ilZsc28qsONFbRS-n_VNTo1EOdf4iGnKWT_K7euFuwx5lB8IsOtuvl6Ad8E_3BeN4G4JQ.jpg" group-title="Indonesia Channels",Indosiar HD
-http://goldenid.online:80/play/mFh6NN-BWzl886PdFhupP3lifqJJpPDjYbWB9PJMdrk
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYsb82gXFn2Xk8A8M_VbUKCi87mwA3IcS80MMCYWVbzo
 
 #EXTINF:-1 xui-id="25666" tvg-id="mnctv.manual" tvg-name="MNC TV" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfpxbqfVVWzCoJdkMxqtIrpXwD1h55ebTGKMBexQBA1UWYIluFr3X0z0chzt85T0WUrL7bu1rNU5TgCEAGdnVwuH.jpg" group-title="Indonesia Channels",MNCTV HD
-http://goldenid.online:80/play/mFh6NN-BWzl886PdFhupP_c3NTwVOD5OMM808jrglQg
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlRrodyEWvHRpcDlaSOBktM2wGf2It0QImquABRdCv6sV
 
 #EXTINF:-1 xui-id="25667" tvg-id="zeetamil" tvg-name="GTV" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfr976KrlReMGVxaUgOIzxlufyib5y-r5RaxUfOViouzcC3Vwg3XjykhwOUx_iU9-NPauuZlaSzG17oE9cROjfux.jpg" group-title="Indonesia Channels",GTV
-http://goldenid.online:80/play/mFh6NN-BWzl886PdFhupP-8tIhYPX-yuxMU0TYrwMUE
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYUWuk-sZr7JYFiDC7z6lTSD--fvGSkg0VsHINEwxkIf
 
 #EXTINF:-1 xui-id="25665" tvg-id="rcti.manual" tvg-name="RCTI (Sport)" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfruPGdPfgXb-9LxirlkpxTim1gTfxrMKdaTAnIYFNqC2m3JhVYwYgDO-vO0An5zc-pgFeXaBaig27-B81zNY92A.jpg" group-title="Indonesia Channels",RCTI HD
-http://goldenid.online:80/play/mFh6NN-BWzl886PdFhupP4Ery4yNvrfiz22eAyCzIpQ
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlUOdtOBy5ylrOShdvulHy-ET8lubsTDTL7_JYQ5-4Fmy
 
 #EXTINF:-1 xui-id="25688" tvg-id="sctv.manual" tvg-name="SCTV (Sport)" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfpidL9oXotpd8wdXfDYnKDdFmiXYde5ofr9-qxlTgzX1hvscvwH_T7L7WoRn8v2KBkRq0hI6Ghm3ublRF7honk6.jpg" group-title="Indonesia Channels",SCTV HD
-http://goldenid.online:80/play/mFh6NN-BWzl886PdFhupP1uDaIPEIBer5dNYo8p1e3o
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlWgK-RhyeOqSmWwmVeLxNdPVZueNM6IjPpzQeacvzvAI
 
 #EXTINF:-1 xui-id="25718" tvg-id="ANTV.id" tvg-name="ANTV" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfp_i0tmjPj3VrKalqMpx_bGRBqfuATCN3B1T9XX2I4xrbTampDPlTN2-c_YwWGxtOfFDKT8hWeT4wZxC8DIwXdf.jpg" group-title="Indonesia Channels",ANTV
-http://goldenid.online:80/play/mFh6NN-BWzl886PdFhupP2Z1ONgY0fdWgx0iWi1nrho
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlSFxLhRStShZ_p6ZS85imU06uzGwerDzlygIRByChFj-
 
 #EXTINF:-1 xui-id="25668" tvg-id="raniahd" tvg-name="i News" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfpPc2FifcvHVAyIT4-BMw-2SaXj_8hS8tDGuxHjj7lFdz5BSxIBtYCbffd4498A-BEXFo3HH5w9ZbU6hBE4H4mH.jpg" group-title="Indonesia Channels",i News
-http://goldenid.online:80/play/mFh6NN-BWzl886PdFhupPygrH0nLi4FBbYfvT_ut5Ak
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTT4C7tAOtS4ozJLIeF_-TdGOeYbS-izuLQSF8Jlp-Tg
 
 #EXTINF:-1 tvg-id="indosiar.biz.manual" tvg-name="Indosiar" tvg-logo="https://www.indosiar.com/assets/favicon.png",Indosiar (Biz)
 #EXTGRP:Indonesia Channels
