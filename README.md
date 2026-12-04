@@ -31,17 +31,25 @@ Jumlah kategori: 91 channel.
 
 📅 Electronic Program Guide (EPG)
 
-EPG digunakan untuk menampilkan informasi jadwal program televisi pada aplikasi IPTV yang mendukung XMLTV.
+EPG lengkap (XMLTV) tersedia untuk channel di playlist ini. Jadwalnya diambil dari feed EPG publik (epgshare01), lalu dicocokkan dengan nama channel dan negaranya.
 
-Sumber XMLTV Indonesia:
-
-https://raw.githubusercontent.com/AqFad2811/epg/main/indonesia.xml
-
-File referensi EPG dalam repository:
+URL EPG:
 
 https://raw.githubusercontent.com/arifstia/iptv-public/main/epg.xml
 
-Catatan: "epg.xml" di repository ini merupakan referensi sumber EPG, bukan file jadwal XMLTV lengkap yang siap digunakan.
+Playlist dengan `tvg-id` yang sudah disamakan dengan EPG (paling praktis):
+
+https://raw.githubusercontent.com/arifstia/iptv-public/main/playlist.epg.m3u
+
+Cakupan saat ini: **171 dari 209 channel live** mendapat jadwal (sekitar 11.600 program untuk 3 hari ke depan). Entri film/VOD dilewati karena memang tidak punya jadwal. Daftar lengkap channel yang cocok dan yang belum ada di `epg-report.txt`.
+
+Cara pakai:
+
+1. Tambahkan `playlist.epg.m3u` sebagai playlist (atau playlist biasa).
+2. Di pengaturan EPG aplikasi IPTV, masukkan URL `epg.xml`.
+3. Refresh EPG.
+
+EPG dibuat ulang otomatis setiap hari oleh GitHub Actions (`.github/workflows/epg.yml`). Generatornya `build_epg.py`, tanpa dependensi luar (cukup Python 3.9+).
 
 📱 Cara Menggunakan
 
@@ -59,7 +67,10 @@ iptv-public/
 ├── README.md
 ├── playlist.m3u
 ├── playlist-ott.m3u
+├── playlist.epg.m3u
 ├── epg.xml
+├── epg-report.txt
+├── build_epg.py
 ├── playlists/
 │   ├── indonesia.m3u
 │   ├── sports.m3u
@@ -80,10 +91,11 @@ Script tersedia untuk membantu pengelolaan playlist:
 - "split_playlist.py" — memisahkan playlist berdasarkan kategori.
 - "create_ott.py" — membuat file playlist OTT.
 - "validate_playlist.py" — memeriksa format playlist dan keberadaan URL stream.
+- "build_epg.py" — membuat ulang `epg.xml`, `playlist.epg.m3u`, dan `epg-report.txt`.
 
 🔄 Pembaruan
 
-Playlist dapat diperbarui melalui repository GitHub ini.
+Playlist kategori dan playlist OTT dibuat ulang otomatis setiap ada perubahan pada `playlist.m3u` atau script di `update-script/`. EPG dibuat ulang setiap hari (atau saat `build_epg.py` berubah). Keduanya bisa juga dijalankan manual dari tab Actions.
 
 URL Raw akan mengikuti perubahan terbaru pada branch "main".
 

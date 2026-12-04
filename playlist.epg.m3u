@@ -1,0 +1,1308 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/arifstia/iptv-public/main/epg.xml"
+#EXTINF:-1 xui-id="25686" tvg-id="indosiar.manual" tvg-name="Indosiar (Sport)" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfqTlcmsje4pR2tiFs4ilZsc28qsONFbRS-n_VNTo1EOdf4iGnKWT_K7euFuwx5lB8IsOtuvl6Ad8E_3BeN4G4JQ.jpg" group-title="Indonesia Channels",Indosiar HD
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYsb82gXFn2Xk8A8M_VbUKCi87mwA3IcS80MMCYWVbzo
+
+#EXTINF:-1 xui-id="25666" tvg-id="mnctv.manual" tvg-name="MNC TV" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfpxbqfVVWzCoJdkMxqtIrpXwD1h55ebTGKMBexQBA1UWYIluFr3X0z0chzt85T0WUrL7bu1rNU5TgCEAGdnVwuH.jpg" group-title="Indonesia Channels",MNCTV HD
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlRrodyEWvHRpcDlaSOBktM2wGf2It0QImquABRdCv6sV
+
+#EXTINF:-1 xui-id="25667" tvg-id="gtv" tvg-name="GTV" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfr976KrlReMGVxaUgOIzxlufyib5y-r5RaxUfOViouzcC3Vwg3XjykhwOUx_iU9-NPauuZlaSzG17oE9cROjfux.jpg" group-title="Indonesia Channels",GTV
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYUWuk-sZr7JYFiDC7z6lTSD--fvGSkg0VsHINEwxkIf
+
+#EXTINF:-1 xui-id="25665" tvg-id="rcti.manual" tvg-name="RCTI (Sport)" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfruPGdPfgXb-9LxirlkpxTim1gTfxrMKdaTAnIYFNqC2m3JhVYwYgDO-vO0An5zc-pgFeXaBaig27-B81zNY92A.jpg" group-title="Indonesia Channels",RCTI HD
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlUOdtOBy5ylrOShdvulHy-ET8lubsTDTL7_JYQ5-4Fmy
+
+#EXTINF:-1 xui-id="25688" tvg-id="sctv.manual" tvg-name="SCTV (Sport)" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfpidL9oXotpd8wdXfDYnKDdFmiXYde5ofr9-qxlTgzX1hvscvwH_T7L7WoRn8v2KBkRq0hI6Ghm3ublRF7honk6.jpg" group-title="Indonesia Channels",SCTV HD
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlWgK-RhyeOqSmWwmVeLxNdPVZueNM6IjPpzQeacvzvAI
+
+#EXTINF:-1 xui-id="25718" tvg-id="ANTV.id" tvg-name="ANTV" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfp_i0tmjPj3VrKalqMpx_bGRBqfuATCN3B1T9XX2I4xrbTampDPlTN2-c_YwWGxtOfFDKT8hWeT4wZxC8DIwXdf.jpg" group-title="Indonesia Channels",ANTV
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlSFxLhRStShZ_p6ZS85imU06uzGwerDzlygIRByChFj-
+
+#EXTINF:-1 xui-id="25668" tvg-id="i-news" tvg-name="i News" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfpPc2FifcvHVAyIT4-BMw-2SaXj_8hS8tDGuxHjj7lFdz5BSxIBtYCbffd4498A-BEXFo3HH5w9ZbU6hBE4H4mH.jpg" group-title="Indonesia Channels",i News
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTT4C7tAOtS4ozJLIeF_-TdGOeYbS-izuLQSF8Jlp-Tg
+
+#EXTINF:-1 tvg-id="metrotv.manual" tvg-logo="https://thumbor.prod.vidiocdn.com/u0aa_S_rQeujrp5eR6LwXdertrI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/777/ea8483.png" group-title="Indonesia Channels",MetroTV HD
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlcp2u4JARtIz1cXk3JMpctF3ZXH13eIb6FI0RUgULqER
+
+#EXTINF:-1 tvg-id="TransTV.id" tvg-logo="https://www.transtv.co.id/themes/v25.7/src/assets/logo/01-ttv.png",TransTV (Transmedia)
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tle01b1lTJwbnHZCEbSKUblqVkzQeWlke6xM6ivnDHaBS
+
+#EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://www.transtv.co.id/themes/v25.7/src/assets/logo/01-t7.png",Trans7 (Transmedia)
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfUXuBXmvsDXhW_yKcayRd8gd_cU-DzE1caM7fT87hUM
+
+#EXTINF:-1 tvg-id="CNNIndonesia.id" tvg-logo="https://cdn.cnnindonesia.com/cnnid/images/logo_cnn_fav.png?v=12.6.0",CNN Indonesia 
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlaoHiJlfJ5cJoEOpa1XPdBhaQYY4g_Tqs3mWXsiVN4nt
+
+#EXTINF:-1 tvg-id="CNBCIndonesia.id" tvg-logo="https://cdn.cnbcindonesia.com/cnbc/images/logo/2026/favicon.png?v=7.0.6",CNBC Indonesia 
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TldTC7SCCA4o0h7jlWt4SFPt2SadJNj6s-CsyJwFMbQ3v
+
+#EXTINF:-1 tvg-id="tvonenews.com" tvg-logo="https://www.mncvision.id/userfiles/image/channel/tvone.png",TV One
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlb1QR9tJ35XIo2jfKEjBcDzg7S1yXP8GhBP2JopZMFzc
+
+#EXTINF:-1 tvg-id="KompasTV.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_106.png",Kompas TV
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTyr8Yi8kNYRRDRAO_mzBC4hDMrOrCxe2R3m6Gfj3CaG
+
+#EXTINF:-1 tvg-id="moji" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://object-streamo.emonaja.com/img/moji.png", MOJI
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZWgbnycoSgyWOouQtTDDAbZiyhAnE-Vcg9wEx1xzEOF
+
+#EXTINF:-1 tvg-id="TVRIWorld.id" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/tvriworld.png?raw=true" group-title="Indonesia Channels",TVRI World
+#EXTGRP:Indonesia Channels
+https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
+
+#EXTINF:-1 tvg-id="TVRI.id" tvg-name="" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_118.jpg",TVRI NASIONAL
+#EXTGRP:Indonesia Channels
+https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+
+#EXTINF:-1 tvg-id="mdtv-net" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_116.png", MDTV NET
+#EXTGRP:Indonesia Channels
+https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
+
+#EXTINF:-1 tvg-id="auto.lingkar.tv" tvg-logo="https://lingkartv.com/assets/img/logo-square.png",Lingkar TV
+#EXTGRP:Indonesia Channels
+https://lingkartv.my.id/hls/lingkartv.m3u8
+
+#EXTINF:-1 tvg-id="berita-satu" tvg-logo="https://i.imgur.com/c4qsxIn.png" ,BERITA SATU
+#EXTGRP:Indonesia Channels
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTiVSmwGR2_fGOhKigl4W0HfXOIxugvyKKb7O_BoT6z4
+
+#EXTINF:-1 xui-id="25657" tvg-id="ro-digi-sport-1-fhd" tvg-name="RO: Digi Sport 1 FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cf/Digi_Sport_1.svg/revision/latest/scale-to-width-down/1000?cb=20231115203636" group-title="SPORTS™ FHD²",RO: Digi Sport 1 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZGlVWsuIU-BEA0P-JGAlgAEO53Br9Uciz19yEyDCZoF
+
+#EXTINF:-1 xui-id="26134" tvg-id="ro-digi-sport-2-fhd" tvg-name="RO: Digi Sport 2 FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/ad/Digi_Sport_2.svg/revision/latest/scale-to-width-down/200?cb=20231115203201" group-title="SPORTS™ FHD²",RO: Digi Sport 2 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlePxaR-BE26GQJarrLQa9c2ZB6P3u_jof3KxkiB9nuka
+
+#EXTINF:-1 xui-id="26135" tvg-id="ro-digi-sport-3-fhd" tvg-name="RO: Digi Sport 3 FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/16/Digi_Sport_3.svg/revision/latest/scale-to-width-down/1200?cb=20231115203507" group-title="SPORTS™ FHD²",RO: Digi Sport 3 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlcOFaZzQ7gt7haAdcbFBJZ1N81znz6a1RWCrkmPXgXOv
+
+#EXTINF:-1 xui-id="39477" tvg-id="espn-hd" tvg-name="ESPN HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCbd6kY_7Hxwt55b4Un4hvpT6PPn5INtyfcOq-cd3t0iufvj3X" group-title="SPORTS™ FHD²",ESPN HD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlff2KRhJGEbC1piQuAb_VAt8uPDCqm5ijD0ycFM-6Fbi
+
+#EXTINF:-1 xui-id="39491" tvg-id="espn-2-fhd" tvg-name="ESPN 2 FHD" tvg-logo="https://comepbstatic.imgix.net/EPB2Go_ESPN2.png?fm=pjpg&auto=compress" group-title="SPORTS™ FHD²",ESPN 2 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZF3NMYUTdrt5sKOeKXA35gWSQAWg83l7uWsGPtWdTXI
+
+#EXTINF:-1 xui-id="39613" tvg-id="wwe-hd" tvg-name="WWE HD" tvg-logo="http://goldenid.online:80/images/Kanmk96vTt-hjZj_mC4RcPttLMlmeeoOsTOSXqs4fWXJhU6MPEtAymHhhyT7Cj5OaKTRqO9B6DowlEw_YpWBUz3EJO2h5NTYrNDv11OJLO0.jpeg" group-title="SPORTS™ FHD²",WWE HD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfzM8VbMZHs_tytjn62Jnd5IjXww4yo3xdVPH-DZOb0b
+
+#EXTINF:-1 xui-id="22977" tvg-id="eurosport1.uk" tvg-name="EX-YU: Eurosport 1" tvg-logo="http://goldenid.online:80/images/KYzhOpk4Ib8THEahYnAQqFNtn1zRopmPi4JdpNkVGxOrAhqeyHmLROzLXD8bZMmh.png" group-title="SPORTS™ FHD²",EX-YU: Eurosport 1
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlQd1he7aEfsGz6MFwhmL9mXpNnnRgIDB4stjLOf6iQBx
+
+#EXTINF:-1 xui-id="39611" tvg-id="eurosport2.uk" tvg-name="EX-YU: Eurosport 2" tvg-logo="https://tse3.mm.bing.net/th?id=OIP.NGmf-C3o38_ojqW_deyZogAAAA&pid=Api&P=0&h=180" group-title="SPORTS™ FHD²",EX-YU: Eurosport 2
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlS-iR5p6lt2Y3mbzC-auAm_lPiLSfOMY-_pFLfN3WCkf
+
+#EXTINF:-1 xui-id="39955" tvg-id="tsn-1-fhd" tvg-name="TSN 1 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2hvplFqTbhADe2eLYQORyIA.png" group-title="SPORTS™ FHD²",TSN 1 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlbLKfuEco-MemR87eYukQRLpfGA733ysv2i_hIzfHe_r
+
+#EXTINF:-1 xui-id="39956" tvg-id="tsn-2-fhd" tvg-name="TSN 2 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2RHj3Bx0ETnPNNkp2r7u5cw.png" group-title="SPORTS™ FHD²",TSN 2 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlRyehxY7Ck4ef3tmdMVbq_UrXlQVp1ejqKk3xLSn1PSD
+
+#EXTINF:-1 xui-id="39957" tvg-id="tsn-3-fhd" tvg-name="TSN 3 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs20ciP-ejSentcPXhvZdAsWA.png" group-title="SPORTS™ FHD²",TSN 3 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlcauuKD0t-3ccsIfY_wO_8_lxJSxB_j1S65rmlqGB6dj
+
+#EXTINF:-1 xui-id="40234" tvg-id="dazn-f1" tvg-name="Dazn F1" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2Nv0RR-L4PfIp-F95nanCcSwQDPXwC2ycINAxFqhwSIg.png" group-title="SPORTS™ FHD²",Dazn F1
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZlJYle7aLtZ2Wr3PfH4ykkbu-iHyub_Oa5rM2bz8n4f
+
+#EXTINF:-1 xui-id="40267" tvg-id="espn.nl" tvg-name="NL: ESPN 1 FHD" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStuZmfLNZDc1RtgeJ-nnbZAxFt2jBsBBzo6g0JtXjMEALaI9em" group-title="SPORTS™ FHD²",NL: ESPN 1 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYlGBYqKk2W4Ms0Lc8bn8BZ2vMRq4SVWt4zcjL-jRfM_
+
+#EXTINF:-1 xui-id="40268" tvg-id="espn2.nl" tvg-name="NL: ESPN 2 FHD" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStuZmfLNZDc1RtgeJ-nnbZAxFt2jBsBBzo6g0JtXjMEALaI9em" group-title="SPORTS™ FHD²",NL: ESPN 2 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZUUZCdLS5cq3BbxJDYy3CtZ2Byt2TDSMLEhu7PqAiuN
+
+#EXTINF:-1 xui-id="40269" tvg-id="espn3.nl" tvg-name="NL: ESPN 3 FHD" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStuZmfLNZDc1RtgeJ-nnbZAxFt2jBsBBzo6g0JtXjMEALaI9em" group-title="SPORTS™ FHD²",NL: ESPN 3 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfDDlXxyaoimn63zndrMYxDKZ2y-wU40q0WGKf8igvcg
+
+#EXTINF:-1 xui-id="40270" tvg-id="espn4.nl" tvg-name="NL: ESPN 4 FHD" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcStuZmfLNZDc1RtgeJ-nnbZAxFt2jBsBBzo6g0JtXjMEALaI9em" group-title="SPORTS™ FHD²",NL: ESPN 4 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlWn6ezghkQ6hjici3wke9drb2fM0-khoQiS_jBjAQOIt
+
+#EXTINF:-1 xui-id="44511" tvg-id="itv-1" tvg-name="ITV 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFtEwMd525zPTNjCbf-1AcT-Q4mA6VspgPMH-05_llFMec2zdHXJsXz9cs&s=10" group-title="SPORTS™ FHD²",ITV 1
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tled2oL6NrcxCqRqgyIcE2VVhjDu7Om0GLLM6WxXQXc1I
+
+#EXTINF:-1 xui-id="40251" tvg-id="arenasport1.hr" tvg-name="SR: Arena Sport 1 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4eb3YMpjzTEtzTlQ93-VYds.png" group-title="SPORTS™ FHD²",SR: Arena Sport 1 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlWWCbQMIzG9_1BHG78FRTMIHpL5tNgMUbkyq1Gzv9vdr
+
+#EXTINF:-1 xui-id="40252" tvg-id="arenasport2.hr" tvg-name="SR: Arena Sport 2 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4VJ-ZBvAnghSfzpxweshcFU.png" group-title="SPORTS™ FHD²",SR: Arena Sport 2 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TldZTGALZA_P-yl5lFE0CqBqBg0GCOnsKysUS4VNyIMeE
+
+#EXTINF:-1 xui-id="40253" tvg-id="arenasport3.hr" tvg-name="SR: Arena Sport 3 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4fwogztxviJQ6LelD9yqZ80.png" group-title="SPORTS™ FHD²",SR: Arena Sport 3 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYNwL3_PzB3DsAsDSLajyQx9gWUKJ80WqPRi3O115iHA
+
+#EXTINF:-1 xui-id="40254" tvg-id="arenasport4.hr" tvg-name="SR: Arena Sport 4 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4dnokkk0QhQRvGHeH9q8PeY.png" group-title="SPORTS™ FHD²",SR: Arena Sport 4 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlRQEREissEp7DGglM9n_V2AKKot2FRBRn38i5y40NBHl
+
+#EXTINF:-1 xui-id="40255" tvg-id="arenasport5.hr" tvg-name="SR: Arena Sport 5 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4c8DGdwv2UwI8jEMm8ivA_w.png" group-title="SPORTS™ FHD²",SR: Arena Sport 5 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tldlzn9xwgu8H5nGCTz1zNBWeqz7U82X6r0qtXYKrWaWP
+
+#EXTINF:-1 xui-id="40256" tvg-id="arenasport6.hr" tvg-name="SR: Arena Sport 6 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4XFhO8xE3HprOCCKtqUDMOM.png" group-title="SPORTS™ FHD²",SR: Arena Sport 6 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlbzacQ2y3CfgdEumZfLnO-ptouQpUcW4vVJYOZn2QcKt
+
+#EXTINF:-1 xui-id="40257" tvg-id="sr-arena-sport-7-fhd" tvg-name="SR: Arena Sport 7 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4Z4F5xx82e-2miGdclDfT1g.png" group-title="SPORTS™ FHD²",SR: Arena Sport 7 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TleI19ud0-vgGsdrZJuGRuz1lRv0-dIO4wpOSLMHQtiiQ
+
+#EXTINF:-1 xui-id="40258" tvg-id="sr-arena-sport-8-fhd" tvg-name="SR: Arena Sport 8 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4X9MmAy9SCwpRRrlRc92fJI.png" group-title="SPORTS™ FHD²",SR: Arena Sport 8 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlcO3tv7pwS-0p6VW7wVv_ywSy912pTAWzFIjgYVPPGjB
+
+#EXTINF:-1 xui-id="40259" tvg-id="sr-arena-sport-9-fhd" tvg-name="SR: Arena Sport 9 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4RE_tnOriVl179ovyjUrPUc.png" group-title="SPORTS™ FHD²",SR: Arena Sport 9 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlQ4QCR7gKB3K6N_q0Ztb5Q2WUANYb_Hcl2rdTCrxlDOL
+
+#EXTINF:-1 xui-id="40260" tvg-id="sr-arena-sport-10-fhd" tvg-name="SR: Arena Sport 10 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4VU93C4x6e23__8MR8GDpJo.png" group-title="SPORTS™ FHD²",SR: Arena Sport 10 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tldt5U_L2zWtpPAwPE9QKfIeZwe261YQPu5scjBM1x_X7
+
+#EXTINF:-1 xui-id="51646" tvg-id="SporTV.br" tvg-name="Sportv 1 FHD" tvg-logo="http://goldenid.online:80/images/KmEMVVnmX6kh1H_KyN9ab1_lDcDZJMWIXCXtOAEWpqWHCTg8-KTEH7sX-dM0uC65pVarXt6ForkMZaTU5pOqqINqh2cPt6mgwyO8NfBf56awlL8dTB9cbWWTbN_ACdPP.jpg" group-title="SPORTS™ FHD²",Sportv 1 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlf1I2dP1qw_99wX6E63SJFX8Vi16thCs6wBhsOU9GTWe
+
+#EXTINF:-1 xui-id="51647" tvg-id="sportv-2-fhd" tvg-name="Sportv 2 FHD" tvg-logo="http://goldenid.online:80/images/KmEMVVnmX6kh1H_KyN9ab1_lDcDZJMWIXCXtOAEWpqWHCTg8-KTEH7sX-dM0uC65pVarXt6ForkMZaTU5pOqqINqh2cPt6mgwyO8NfBf56awlL8dTB9cbWWTbN_ACdPP.jpg" group-title="SPORTS™ FHD²",Sportv 2 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlcpoDatbalUKRp-_Et3HsM9TsX9M9rXZ8SXSIXcpm3pY
+
+#EXTINF:-1 xui-id="51648" tvg-id="sportv-3-fhd" tvg-name="Sportv 3 FHD" tvg-logo="http://goldenid.online:80/images/KmEMVVnmX6kh1H_KyN9ab1_lDcDZJMWIXCXtOAEWpqWHCTg8-KTEH7sX-dM0uC65pVarXt6ForkMZaTU5pOqqINqh2cPt6mgwyO8NfBf56awlL8dTB9cbWWTbN_ACdPP.jpg" group-title="SPORTS™ FHD²",Sportv 3 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfqqJ7bm0U81oFQpQpeLVJZut7rtYMEpk47Iyi0w8rT6
+
+#EXTINF:-1 xui-id="25046" tvg-id="tenis-channel" tvg-name="Tenis Channel" tvg-logo="https://media.licdn.com/dms/image/v2/C4E0BAQGjvnBSYRriIw/company-logo_200_200/company-logo_200_200/0/1646327585440/the_tennis_channel_logo?e=2147483647&v=beta&t=_T_xKpgh-nmQ55dC5pxE4Ng2r2YYmDG25ulDKWSuztQ" group-title="SPORTS™ FHD²",Tenis Channel
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlX0ub4uQBYdHSHr18ZahFEWCv2yLKfxMXnPVyTXNPKn-
+
+#EXTINF:-1 xui-id="25106" tvg-id="mu-tv" tvg-name="MU TV" tvg-logo="http://goldenid.online:80/images/3fGJPjuqzTNNtCuXKz8OpsEMgGbYwZfYheo5BuziIzbLf2WcKDQI91_t5c-W58jt2kbZNrr-5cXuChMJaaKoOTnf-4x_s2xB8K9Id7gVuKQ.png" group-title="SPORTS™ FHD²",MU TV
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlX0CS_HnsQNLR2ht1-2Yh1zM7XrEYX9nSB_Y943kQvKA
+
+#EXTINF:-1 xui-id="40249" tvg-id="tyc-sport" tvg-name="TYC Sport" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzdlSI9ppP4MMhSknYfbT2XrBCPKzcKbk42B9ASori9w2UFSw_WJ5SBpbqV3__5UTliZ4&usqp=CAU" group-title="SPORTS™ FHD²",TYC Sport
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlQUzsqUHOk3FXmrXzke5_8GHKeSxh_i71Qq56u1iGBgO
+
+#EXTINF:-1 xui-id="54461" tvg-id="hr-arena-sport-1-fhd" tvg-name="HR: Arena Sport 1 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2ynaWDLxX5uVm4mfLF0kua4aJCVtTMt11ItwMYxBq410.png" group-title="SPORTS™ FHD²",HR: Arena Sport 1 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlfobuvzi5JR8ew63o3HyesGHX_vWORyODmf-kIlPOLbD
+
+#EXTINF:-1 xui-id="54462" tvg-id="hr-arena-sport-2-fhd" tvg-name="HR: Arena Sport 2 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4VJ-ZBvAnghSfzpxweshcFU.png" group-title="SPORTS™ FHD²",HR: Arena Sport 2 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYsrEk7axH7QkmX27_TtMqSjehRi5yb5bWhEO9PVUNix
+
+#EXTINF:-1 xui-id="54463" tvg-id="hr-arena-sport-3-fhd" tvg-name="HR: Arena Sport 3 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2ynaWDLxX5uVm4mfLF0kua3PbGR3rFEV001LacNJj2hU.png" group-title="SPORTS™ FHD²",HR: Arena Sport 3 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlSFVpek9UNO34C_OHSGbkCoWkDZSjunA-AOIlgD4ixPJ
+
+#EXTINF:-1 xui-id="54464" tvg-id="hr-arena-sport-4-fhd" tvg-name="HR: Arena Sport 4 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4dnokkk0QhQRvGHeH9q8PeY.png" group-title="SPORTS™ FHD²",HR: Arena Sport 4 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlbY_6k4CCRsWdQ4nfmP3jfKZ7tjlIY9aKBmxqCDvbolI
+
+#EXTINF:-1 xui-id="54465" tvg-id="hr-arena-sport-5-fhd" tvg-name="HR: Arena Sport 5 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4c8DGdwv2UwI8jEMm8ivA_w.png" group-title="SPORTS™ FHD²",HR: Arena Sport 5 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TldYfRYgoH4jEn27KRbSBJwOShNhX3M5y4hOqJysKCHLJ
+
+#EXTINF:-1 xui-id="54466" tvg-id="hr-arena-sport-6-fhd" tvg-name="HR: Arena Sport 6 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4XFhO8xE3HprOCCKtqUDMOM.png" group-title="SPORTS™ FHD²",HR: Arena Sport 6 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlahWsI6ZGLatJdO1SAoiJ0mN8oAaAhwUvCggK6Xxlzyu
+
+#EXTINF:-1 xui-id="54467" tvg-id="hr-arena-sport-7-fhd" tvg-name="HR: Arena Sport 7 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4Z4F5xx82e-2miGdclDfT1g.png" group-title="SPORTS™ FHD²",HR: Arena Sport 7 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTgmfLpJdK0sUP-UkkoAPPeic4sdrpdZ1GAG2TJNnzwR
+
+#EXTINF:-1 xui-id="54468" tvg-id="hr-arena-sport-8-fhd" tvg-name="HR: Arena Sport 8 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2djlzWFpXL_0RFxm3NsJi4X9MmAy9SCwpRRrlRc92fJI.png" group-title="SPORTS™ FHD²",HR: Arena Sport 8 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlV2MmNcu0h-RsvwgXVBe-Uw2Y0ncP_19fQ2-P-yoyjwH
+
+#EXTINF:-1 xui-id="54469" tvg-id="ro-prima-sport-1-hd" tvg-name="RO: PRIMA SPORT 1 HD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2tS2sXMzb2WXDP42kALp4fQsExropJ4kx3QvbxrpB44Q.png" group-title="SPORTS™ FHD²",RO: PRIMA SPORT 1 HD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlRRQX0aOaOKBt28i2MjjuK8GyvuHuFEI7Ypx9HoFcmtD
+
+#EXTINF:-1 xui-id="54470" tvg-id="ro-prima-sport-2-hd" tvg-name="RO: PRIMA SPORT 2 HD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2HxwcEiu1Q_RiXr3ObR7psRq87rEFTXzKYkjW6J502E8.png" group-title="SPORTS™ FHD²",RO: PRIMA SPORT 2 HD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlRZ29JDGTdxpA-sNm0xT9EFy2a64liPQ13_nhOmfFLlT
+
+#EXTINF:-1 xui-id="54471" tvg-id="ro-prima-sport-3-hd" tvg-name="RO: PRIMA SPORT 3 HD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2JoT_BsUk3eCU9JRdf6rH4s9HbmiYPkrA4A6r1po_png.png" group-title="SPORTS™ FHD²",RO: PRIMA SPORT 3 HD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlePyXxhGdNp3ja57ztApKUT5iqAq8ziexknThwslOkF3
+
+#EXTINF:-1 xui-id="54472" tvg-id="ro-prima-sport-4-hd" tvg-name="RO: PRIMA SPORT 4 HD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs26Cz1GlRWC427T7XX-QMUDnKAhXJu8yqi60jek_6O_NM.png" group-title="SPORTS™ FHD²",RO: PRIMA SPORT 4 HD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfLhi46juBuzxQqAwepaXGZLKQK98PYS9Ra54U0B1nrc
+
+#EXTINF:-1 xui-id="54473" tvg-id="rmc-sport-1-fhd" tvg-name="RMC Sport 1 FHD" tvg-logo="http://goldenid.online:80/images/yuEZEs85WZ4Yfghhk7ZWuBKXgA5zuVr_rNRNiskR4r9Lx5xuJ81y1DFiolxTK2TMToqRDiGP9vsieudopARG_fN1JOaabFxR_LeaqTrSE0A.png" group-title="SPORTS™ FHD²",RMC Sport 1 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlblBW0W2L-kjnvCmCKJn6PSZKet6zn2dYCT3c1W2JFYp
+
+#EXTINF:-1 xui-id="54474" tvg-id="rmc-sport-2-fhd" tvg-name="RMC Sport 2 FHD" tvg-logo="http://goldenid.online:80/images/yuEZEs85WZ4Yfghhk7ZWuBKXgA5zuVr_rNRNiskR4r8BYfPh8v7_hjA_S2Q660Nr.png" group-title="SPORTS™ FHD²",RMC Sport 2 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfOb55kpBWK0MPsAZE4_8mOPWHpQIvaL2dnji8Iu9O3k
+
+#EXTINF:-1 xui-id="54475" tvg-id="rmc-sport-3-fhd" tvg-name="RMC Sport 3 FHD" tvg-logo="http://goldenid.online:80/images/VI64j-lAlfcaXfEc-evZjfG8adaTpH--Z6TggUUpZEisfpLaNpQzT32Vpr_YWSTV_pOM10Wul2ZdFNJ1EXZC2tMz6gt8D6_MDalEUO-_4EA.png" group-title="SPORTS™ FHD²",RMC Sport 3 FHD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TleJbFaYrNiZ2DrWIojyA3x2QskoyqNwuAGcwEgJo_yPD
+
+#EXTINF:-1 xui-id="54476" tvg-id="espn-deportes-hd" tvg-name="ESPN Deportes HD" tvg-logo="http://goldenid.online:80/images/lE2-hQWVp5OGBfPF80NALVg70uDOtBg3IycH82t3GL53X3F9WRBbRB6oUuTqsr6nKxAxnWHgQMq5iVJgqx2C-G33-0aSejmSkD2bkfaNLCI.png" group-title="SPORTS™ FHD²",ESPN Deportes HD
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfWMrgGIwxzGUuHqxV8Xg8fSRFLC07Fqzf8BUNcb7ItQ
+
+#EXTINF:-1 xui-id="54899" tvg-id="lfc-tv" tvg-name="LFC TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9HesKpMqJlD5B3vytRlHlQUoPWAc54pxkwRgpXW-8MvHMkMvrp_yuqdJk&s=10" group-title="SPORTS™ FHD²",LFC TV
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlbugWE47_mAEPTpc-WuSCInqzflADW0bL2Y8w0IRK1X_
+
+#EXTINF:-1 xui-id="54900" tvg-id="milan-tv" tvg-name="Milan TV" tvg-logo="http://goldenid.online:80/images/XSTNKyrnWJkO-JmgKUOjUpxuO2mVMf91-XAlTxRLVcHYEdz_b9KLbaLOEOBNBPb51pRZbEJhT8TEwr5cZnrKpHt5zMYqFJMJQPdCoDuLmA0.jpg" group-title="SPORTS™ FHD²",Milan TV
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlay3EORFZa4N7Ezrsl2AuaGT-P9-_BuyXihjWyH8XIPW
+
+#EXTINF:-1 xui-id="54901" tvg-id="real-madrid-tv" tvg-name="Real Madrid TV" tvg-logo="https://yt3.googleusercontent.com/TyNbisxuIwzUBjjNkUg8mOqR9_L2eKYShayM5A-kjpFeb0p47QCail4wuUn5KfCbDmB8yQ8RnD4=s900-c-k-c0x00ffffff-no-rj" group-title="SPORTS™ FHD²",Real Madrid TV
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYu5j0WAMmvWDuQpG0xX8oMlFepqtFCK0e0MJc5k8ISm
+
+#EXTINF:-1 xui-id="54904" tvg-id="tudn" tvg-name="TUDN" tvg-logo="https://tse1.mm.bing.net/th/id/OIP.SPrTXtyZwjE5wLtj-gXHCQHaHa?pid=Api&P=0&h=180" group-title="SPORTS™ FHD²",TUDN
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlQZlh06Bv1b4YfRf88ozc4EaWZVwWLIv1M8Ahdu_pmqu
+
+#EXTINF:-1 xui-id="25027" tvg-id="cbs-sports-network" tvg-name="CBS Sports Network" tvg-logo="https://play-lh.googleusercontent.com/MUwcGhbUvGSPUB6Eg6JhCCdUP_DnAks9bkwEBAnfafDK2h2ivxurD4vvviTBSjzCSBdf" group-title="SPORTS™ FHD²",CBS Sports Network
+#EXTGRP:SPORTS™ FHD²
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlV-X0AZS5SDgPH4yj7Domm8eebe2pMxkqSkTV2kdV63A
+
+#EXTINF:-1 xui-id="22973" tvg-id="dstv-supersport-grandstand" tvg-name="DSTV: SuperSport Grandstand" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs29HhOx0rTQcm7kdR6hlvrParJcT0hY6zCP_2hGlFWnlo.png" group-title="SPORTS™ FHD¹",DSTV: SuperSport Grandstand
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlRL1iu79AxDzu1PNqgjHykuYq8B2hRKk-bun-Hm3JvQY
+
+#EXTINF:-1 xui-id="22974" tvg-id="dstv-supersport-maximo" tvg-name="DSTV: SuperSport Maximo" tvg-logo="http://goldenid.online:80/images/tcjBMuCD8M_zcpZuORRWzZTzi7hDrnb2qpmDviSFCU1YTJIk_sEj1cPTnK39QgbkPMjlVplnItLTgu8aKI4z0byZXKhg_vHgXKmBisJ8DGMKditIEqkeBAWN--oi5kWaTri8dze8lbC565iiDErPZQ.jpeg" group-title="SPORTS™ FHD¹",DSTV: SuperSport Maximo
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTInA4_rQKeIBvd3LjA2mftmn0wvVasbgIH23KH8mkMC
+
+#EXTINF:-1 xui-id="23424" tvg-id="SPARK1.nz" tvg-name="DSTV: SuperSport Golf" tvg-logo="https://www.dstv.com/media/t44kvnqy/ss_golf.png?width=330" group-title="SPORTS™ FHD¹",DSTV: SuperSport Golf
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlf3YnL_DxVgiy4Fa7hnI9qO3PygygY10Jvn15R_pWUoY
+
+#EXTINF:-1 xui-id="23425" tvg-id="SPARK1.nz" tvg-name="DSTV: SuperSport LaLiga" tvg-logo="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQym50NJzMTfnb3e9JPqAlPrPylaT6MvTcQPTxMGW446Cr3nxLn" group-title="SPORTS™ FHD¹",DSTV: SuperSport LaLiga
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlXGbB8NicBkwtWlvf76nqzR34vL0NfqC_ST9xmBIP58f
+
+#EXTINF:-1 xui-id="23426" tvg-id="TennisChannel.us" tvg-name="DSTV: Supersport Premiere League" tvg-logo="http://goldenid.online:80/images/tcjBMuCD8M_zcpZuORRWzZTzi7hDrnb2qpmDviSFCU1YTJIk_sEj1cPTnK39QgbktqHdwfWD5htZimhND-8ojpebQ3C8nfGK2Z03fX3pwwkhC33V8k0Cuwx_0TsXhNEHL5A_jEjc0g6l7-_JL8nW_g.jpeg" group-title="SPORTS™ FHD¹",DSTV: Supersport Premiere League
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTGhZ68nsc56wFE9THEXhGnsqd4nthUo5j1BceHspwY0
+
+#EXTINF:-1 xui-id="25009" tvg-id="SPOTV2.kr" tvg-name="DSTV: SuperSport Football" tvg-logo="http://goldenid.online:80/images/tcjBMuCD8M_zcpZuORRWzTeXJV4oMdcef4K7bEaOcgI7HaUo30HHTMTpGcxRijX7XaBhre93_vRsp0BSmZq8QKdqjEuEhPWSzIM9mVsozzPjJoOxPByTLChNxI1gDhNlcc4Nrdx4CQj0JTCwxOCCqw.jpeg" group-title="SPORTS™ FHD¹",DSTV: SuperSport Football
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZg-sqxOQOdagF-7w-0qDEikO00d-1-M9eVdV9N6SKKL
+
+#EXTINF:-1 xui-id="39605" tvg-id="sky-sports-f1" tvg-name="Sky Sports F1" tvg-logo="https://archive.org/download/SkySportsF1New_201708/sky%20sports%20f1%20new.png" group-title="SPORTS™ FHD¹",Sky Sports F1
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlcZSSw7j-hDn48JqgaxDvhgRXMI8T-_8EF4m5hGvRX7O
+
+#EXTINF:-1 xui-id="39606" tvg-id="sporttv1.pt" tvg-name="SPORT TV 1ⓧ FHD" tvg-logo="http://goldenid.online:80/images/VI64j-lAlfcaXfEc-evZjfG8adaTpH--Z6TggUUpZEjzffIRKJOONPgvze0v23iCVJ7BlIoZF5J27vM6XPMlAQ.png" group-title="SPORTS™ FHD¹",SPORT TV 1ⓧ FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlVsEnxxjAc7hMdVw8GZSZBRs_hWMJgiII96ZASVtS_er
+
+#EXTINF:-1 xui-id="39607" tvg-id="sporttv2.pt" tvg-name="SPORT TV 2ⓧ FHD" tvg-logo="http://goldenid.online:80/images/VI64j-lAlfcaXfEc-evZjfG8adaTpH--Z6TggUUpZEjzffIRKJOONPgvze0v23iCRyz50j-H1R3AVuXt2aWCNA.png" group-title="SPORTS™ FHD¹",SPORT TV 2ⓧ FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlc3pXhA_h9KBqG9B_YOAYUykDppYKcTg0jOq-0_ADGXK
+
+#EXTINF:-1 xui-id="39608" tvg-id="sporttv3.pt" tvg-name="SPORT TV 3ⓧ FHD" tvg-logo="http://goldenid.online:80/images/VI64j-lAlfcaXfEc-evZjfG8adaTpH--Z6TggUUpZEjzffIRKJOONPgvze0v23iCPyPAUeVvuKXl9iSuWh4VWQ.png" group-title="SPORTS™ FHD¹",SPORT TV 3ⓧ FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlRbtAmtoJZwCDt8iV3dIwCWqg5ZHoRBA74STrICA-ggd
+
+#EXTINF:-1 xui-id="39609" tvg-id="sporttv4.pt" tvg-name="SPORT TV 4ⓧ FHD" tvg-logo="http://goldenid.online:80/images/VI64j-lAlfcaXfEc-evZjfG8adaTpH--Z6TggUUpZEjzffIRKJOONPgvze0v23iCftcDKQdv3nBlt6B64aX5kQ.png" group-title="SPORTS™ FHD¹",SPORT TV 4ⓧ FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TldTSlDN6rKjCTikf4sYZA6YMhX5u9h16f4tA2yEkAfwA
+
+#EXTINF:-1 xui-id="39610" tvg-id="sporttv5.pt" tvg-name="SPORT TV 5ⓧ FHD" tvg-logo="http://goldenid.online:80/images/VI64j-lAlfcaXfEc-evZjfG8adaTpH--Z6TggUUpZEjzffIRKJOONPgvze0v23iCAyXMT_OPCm04nbxlvsxu5w.png" group-title="SPORTS™ FHD¹",SPORT TV 5ⓧ FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlVk0GwA1V66J2Yh8-VhU7nCQgJDBWnRUPZSDhMy2xhiW
+
+#EXTINF:-1 xui-id="39811" tvg-id="arena-sport-1-premium-fhd" tvg-name="Arena Sport 1 Premium FHD" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSs4iOfYZK99Uc1MWI2Be3jHcC0WHOwbmMwhGPgiCprGR-XfcIK" group-title="SPORTS™ FHD¹",Arena Sport 1 Premium FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tle7cztug2rjM2ieucLEeRs4oIeCyL_e9NGjaYQF1Z3Zc
+
+#EXTINF:-1 xui-id="39812" tvg-id="arena-sport-2-premium-fhd" tvg-name="Arena Sport 2 Premium FHD" tvg-logo="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQQRDGSi0Lr3RhZXJmWrSaFGH38oMB-Bgn58ee_kg_PCu3MiS8j" group-title="SPORTS™ FHD¹",Arena Sport 2 Premium FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfnhPU-QjNH3N7cegKmpbsjwKn1FJuoBWHw729Etazlj
+
+#EXTINF:-1 xui-id="39813" tvg-id="arena-sport-3-premium-fhd" tvg-name="Arena Sport 3 Premium FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwr2OJplkwp8NROrHs2u1mFQ1H5fUyoyv91-GSGJ1DuZLDVoIP" group-title="SPORTS™ FHD¹",Arena Sport 3 Premium FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlaQ96D5Co_Yij-EE9soEegOT4MdyS-F99kMwO1ulDMFF
+
+#EXTINF:-1 xui-id="39946" tvg-id="uk-sky-sports-arena-fhd" tvg-name="UK: Sky Sports Arena FHD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/47/Sky-sports-main-arena.jpg?20200324181805" group-title="SPORTS™ FHD¹",UK: Sky Sports Arena FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlW3rcU8ks68SAc2ilwJldP1WHFOPKcdNg1cD_yE-HZbI
+
+#EXTINF:-1 xui-id="39947" tvg-id="uk-sky-sports-football-fhd" tvg-name="UK: Sky Sports Football FHD" tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQkFnaKPRLR4Tfp50c4v_HVescVNKrnRWSijEu7l2lDA5SuKlRi" group-title="SPORTS™ FHD¹",UK: Sky Sports Football FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfLqFDfHlb3HSQTrFiWWMtkHpP6s1byKapIZ39uxv-Na
+
+#EXTINF:-1 xui-id="39948" tvg-id="uk-sky-sports-main-event-fhd" tvg-name="UK: Sky Sports Main Event FHD" tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRRqxXrMiMf11M95YtOiK1-uPW90YLrmuUApCxwtHPuTogTq7wb" group-title="SPORTS™ FHD¹",UK: Sky Sports Main Event FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlbzfU-6V_V_tLNTE5dUwhv2RHifPO0a1c3QUJxwDZdUN
+
+#EXTINF:-1 xui-id="39949" tvg-id="uk-sky-sports-premier-league-fhd" tvg-name="UK: Sky Sports Premier League FHD" tvg-logo="http://goldenid.online:80/images/tcjBMuCD8M_zcpZuORRWzXQgZUkazCRVlgncXwUTYqqfOKXH8tT0iQHC4SBRVwAJy4U33LDgW5BWtQ9OZIFYRBO6VUfkJ1bGAMNGGbXBBeHUwEvqAewzPla6evliS4FLRddmI-zNKGmtusPakme6_g.jpeg" group-title="SPORTS™ FHD¹",UK: Sky Sports Premier League FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlVsxQOveNKqJ4-EQSIjlrsTn3hEqcpAeZh3CA9owDLGe
+
+#EXTINF:-1 xui-id="40232" tvg-id="fox-sport-1" tvg-name="Fox Sport 1" tvg-logo="http://goldenid.online:80/images/Kanmk96vTt-hjZj_mC4RcPttLMlmeeoOsTOSXqs4fWXm360tfVL4n72DiGcqnmJjqEaLpBHy_LM-aKPRB_PcFXM062w1CNn4XLxOkFf5cwx94JUDpDdwy8jQLltF0UZ4wCe_AyP-UaRUj-2AX1H23We0BzcYadNFf470tnK1npg.png" group-title="SPORTS™ FHD¹",Fox Sport 1
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TldXcxUBvm9mCILFR7GKzo6G0Wt1tpBdZOTeh8L4d1HIi
+
+#EXTINF:-1 xui-id="40233" tvg-id="fox-sport-2" tvg-name="Fox Sport 2" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.uy9k9HQI503HmDR7fPFX9wHaEH&pid=Api&P=0&h=180" group-title="SPORTS™ FHD¹",Fox Sport 2
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tld5Uni3p77rUvywQxovYdGCGDUQ_CVMIGVNTKOOMufka
+
+#EXTINF:-1 xui-id="40244" tvg-id="it-dazn-1-fhd" tvg-name="IT: DAZN 1 FHD" tvg-logo="http://goldenid.online:80/images/PpbRiXOBDFzXr09jby116qs5nEDYgW7bweqoYJcqX63tr_JfG4wGXd1ToBYIBk6K54GYDqb2fY5vLfLis6TT0AKe-KPbt2YZiFaVN472zWw.png" group-title="SPORTS™ FHD¹",IT: DAZN 1 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlWPkgqTdNCwtLM231rG8uRH_chxF0KvStEy8ggE_psVq
+
+#EXTINF:-1 xui-id="40245" tvg-id="it-dazn-2-fhd" tvg-name="IT: DAZN 2 FHD" tvg-logo="http://goldenid.online:80/images/PpbRiXOBDFzXr09jby116qs5nEDYgW7bweqoYJcqX63tr_JfG4wGXd1ToBYIBk6K3K4iAJ99RLzFYYAdG8kw_c33ApSV2m_Y6As5Bf1vvh0.png" group-title="SPORTS™ FHD¹",IT: DAZN 2 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlf7EoYHQMRXmBMR8RHDizJH2MoCRBFAyPxLqinP4OZV1
+
+#EXTINF:-1 xui-id="40246" tvg-id="ELEVENSPORTS3.pt" tvg-name="IT: DAZN 3 FHD" tvg-logo="http://goldenid.online:80/images/PpbRiXOBDFzXr09jby116qs5nEDYgW7bweqoYJcqX63tr_JfG4wGXd1ToBYIBk6K5Q9-lvnXklgrdpLDwqXQwJFdZm0PRYtDZz8oIT46bAY.png" group-title="SPORTS™ FHD¹",IT: DAZN 3 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TldUBNl9YZtueAte7Kp4i1OqEFeIndNGC-ojpUz0Vt0p8
+
+#EXTINF:-1 xui-id="40247" tvg-id="de-dazn-1-hd" tvg-name="DE : DAZN 1 HD" tvg-logo="http://goldenid.online:80/images/pxQuFFGaOFMr3RVD94gJuDxeW6mDjuwZxk1MwU6xqfA.png" group-title="SPORTS™ FHD¹",DE : DAZN 1 HD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlbmRIfgzc58ud6yhuMur0p2T1ySx9YGg2EO4WdPvape8
+
+#EXTINF:-1 xui-id="40248" tvg-id="de-dazn-2-hd" tvg-name="DE : DAZN 2 HD" tvg-logo="http://goldenid.online:80/images/pxQuFFGaOFMr3RVD94gJuOpZM9u-AKN7MFfVNqbIKXk.png" group-title="SPORTS™ FHD¹",DE : DAZN 2 HD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tle6JE_iAcu7hK6mhyAYnZDutnT6se9cKfpFhq8nVpU7U
+
+#EXTINF:-1 xui-id="40250" tvg-id="es-dazn-1-fhd" tvg-name="ES: DAZN 1 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs29U_MqoqoUkGjP3Vxlf88ov6ROqWUABOeGi2ZhcOJdgE.png" group-title="SPORTS™ FHD¹",ES: DAZN 1 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tleu9iS292ui0J-hGd1t7idTcRCkfgXSZ-GjgRNj5yNaS
+
+#EXTINF:-1 xui-id="40271" tvg-id="es-dazn-2-fhd" tvg-name="ES: DAZN 2 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2wvN1IqS7HtQVwFWIvCq6zvrbooawDI16zdb7ZZobP3g.png" group-title="SPORTS™ FHD¹",ES: DAZN 2 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlVkrwFnabyzK6gcxMBB0objd6zLhD2LFNhHjXjQvbjG5
+
+#EXTINF:-1 xui-id="44509" tvg-id="es-dazn-3-fhd" tvg-name="ES: DAZN 3 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2In0CAB7ZCQh8pn0vGQLeuaj6TTVPBSACwMi_I6ecuUE.png" group-title="SPORTS™ FHD¹",ES: DAZN 3 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlR0Sf6uCRbtW_Lag-shzviKLMyfWdIPwYH7hv1q5lppP
+
+#EXTINF:-1 xui-id="44510" tvg-id="es-dazn-4-fhd" tvg-name="ES: DAZN 4 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2tzbkkmhcU7e1T1b-5_EmNULBKEeCQy57Oh3w1x1BDpg.png" group-title="SPORTS™ FHD¹",ES: DAZN 4 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlW8DDNxkfvC1RtPiegtVBN2B1iVp1rSdqCNbjhE6id1n
+
+#EXTINF:-1 xui-id="54436" tvg-id="cbs-sport-network" tvg-name="CBS Sport Network" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJX-X9hVfPZWiO4zeZSjHBlxfD36ujjKgFLaW13aqeUFD0WcRiAi6hmGU&s=10" group-title="SPORTS™ FHD¹",CBS Sport Network
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlcSNMl9_4INwph21yWwtWWliSEKBoNfvr0jiU6sduESJ
+
+#EXTINF:-1 xui-id="54717" tvg-id="tring-sport-1" tvg-name="Tring Sport 1" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2XCpAioGJWmCNxDBFLB6fQTvGL0cFV9Ni0noJ9SJcAbs.png" group-title="SPORTS™ FHD¹",Tring Sport 1
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZy5YYqdLvpawrSgZO_D_FAYlAsCZtOs9FIDMEHzpsEa
+
+#EXTINF:-1 xui-id="54718" tvg-id="tring-sport-2" tvg-name="Tring Sport 2" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2Nmcha0ayKaBD6d3FeKOvFQiOJ5Gm3NO5fXwdKIsPH6A.png" group-title="SPORTS™ FHD¹",Tring Sport 2
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTg27_kiI5tYeZKWbTpEN53PK0Z1C8mPZzHEGmFOzx7G
+
+#EXTINF:-1 xui-id="54719" tvg-id="string-sport-3" tvg-name="String Sport 3" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2Am9M-5mA7hwmFgODDAIrUQo5B5mpc-6d6g1NQALDsRI.png" group-title="SPORTS™ FHD¹",String Sport 3
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlcEPce76F_pxiiaJNLsqaWSyLH9YJ3xqWpdSuKgpfvWK
+
+#EXTINF:-1 xui-id="54865" tvg-id="it-sky-sport-serie-a" tvg-name="IT: Sky Sport Serie A" tvg-logo="http://goldenid.online:80/images/PpbRiXOBDFzXr09jby116qs5nEDYgW7bweqoYJcqX63tr_JfG4wGXd1ToBYIBk6KaphjfOuePJ_oSiKqziEfI2_6UqrU3T4hwW_BdDp9KQw.png" group-title="SPORTS™ FHD¹",IT: Sky Sport Serie A
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlSvh1o-y_Ai_cGPIkVnYDjrcbwvlEl6JcjLjSoQjlq9b
+
+#EXTINF:-1 xui-id="54894" tvg-id="pl-eleven-sport-1-fhd" tvg-name="PL: Eleven Sport 1 FHD" tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQc8A2LNHAGZ8-MXHcgiyHrzCbfLw97_S4iKQ6u0dC1IBu3WRKg" group-title="SPORTS™ FHD¹",PL: Eleven Sport 1 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlXtg6CTjhUfjDP7fmqzUw1NPSsIqW2NKcqYfwzh7I057
+
+#EXTINF:-1 xui-id="54895" tvg-id="pl-eleven-sport-2-fhd" tvg-name="PL: Eleven Sport 2 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTxxfVJ0pHUEkhhnbHETEqa596dCZw8BS0bAOQST-r3IKRNUAIs" group-title="SPORTS™ FHD¹",PL: Eleven Sport 2 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTi0iEb5NO4s8ynki0VPlYbv1Zd6xtxWY3_OJ__8_hQu
+
+#EXTINF:-1 xui-id="54896" tvg-id="pl-eleven-sport-3-fhd" tvg-name="PL: Eleven Sport 3 FHD" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTs3sRRHyeFZHMezTffjseUqQGPoSGOK0xPZUup7yem3VpzujZd" group-title="SPORTS™ FHD¹",PL: Eleven Sport 3 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlckYOHfqWvjsmd-vSqK-JsaWQDMwW4Sq1pPIeEJ3xAUN
+
+#EXTINF:-1 xui-id="54897" tvg-id="pl-eleven-sport-4-fhd" tvg-name="PL: Eleven Sport 4 FHD" tvg-logo="https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQFM8UyoZ0WxSF5020Nd6nYM0yhYug4YnkPuJ6MkF8hd8xVx8gT" group-title="SPORTS™ FHD¹",PL: Eleven Sport 4 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlW1fBPBu3vFisv56nEsrIhQG8WbDzELv0noxyAuwK3XG
+
+#EXTINF:-1 xui-id="54902" tvg-id="uk-sky-sports-golf-fhd" tvg-name="UK: Sky Sports Golf FHD" tvg-logo="http://goldenid.online:80/images/Ie-aaRxXur7sYPfNF68PxMgSLdAQTKrhMLkfgErwxu0Zc9dITJYgUD1aaXt8Gllxenlopha4jNgRdMjPB2OFgNCAMSipH2VT7E_lNoM1a8w.png" group-title="SPORTS™ FHD¹",UK: Sky Sports Golf FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYFiJAx8xrc-z1tyOeDo-WM3uW0LYN-MIyN74jVAhzBZ
+
+#EXTINF:-1 xui-id="54903" tvg-id="uk-sky-sports-cricket-fhd" tvg-name="UK: Sky Sports Cricket FHD" tvg-logo="https://yt3.googleusercontent.com/NXcpeeoQF3y-XNYxw42xqikS7FJVC_fcP8FWHUBoL-PWhd6FCG9Jox60lPjZTTvpTzZxio76Og=s900-c-k-c0x00ffffff-no-rj" group-title="SPORTS™ FHD¹",UK: Sky Sports Cricket FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlWf9jImzdrK6t9NBxUvw5I2HIqGXRrHjQI7MYlehq1k3
+
+#EXTINF:-1 xui-id="55399" tvg-id="it-sky-sport-tennis-fhd" tvg-name="IT: Sky Sport Tennis FHD" tvg-logo="https://yt3.googleusercontent.com/bmQ2FLuOmk4ABVpiGgPvoh8O1rJOW4YlOV7yIoOjEMi8w7ZopGxRRgM2NsOsAGFWPIXbcjSP=s160-c-k-c0x00ffffff-no-rj" group-title="SPORTS™ FHD¹",IT: Sky Sport Tennis FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZ8hmORPsiviZd-rPk8fjZ2209yca0AsZbSi8LrPWCQi
+
+#EXTINF:-1 xui-id="55400" tvg-id="it-sky-sport-nba-fhd" tvg-name="IT: Sky Sport NBA FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2zRqMt9Lm9ZGp4t0_dXfFl5XLzSt42eSxDMNvXcQoW4A.png" group-title="SPORTS™ FHD¹",IT: Sky Sport NBA FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfmNSblNYVuByS3m1okt7Mm-8SVy2v9n4ddHyWlA7R1m
+
+#EXTINF:-1 xui-id="55401" tvg-id="it-sky-sport-arena-fhd" tvg-name="IT: Sky Sport Arena FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs22fzHjeiaqCSt4TTf2oRJeRKpEII-TC_3gqNDltriXBI.png" group-title="SPORTS™ FHD¹",IT: Sky Sport Arena FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlePHtos1LfKyu5v_CJUJK50ye-SHHrwTQohKHCD3a4sU
+
+#EXTINF:-1 xui-id="55402" tvg-id="it-sky-sport-football-fhd" tvg-name="IT: Sky Sport Football FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2EujN7MrbCbYrEW8pccSSvF_d7m3jq_uKfwIh0CR0nmI.png" group-title="SPORTS™ FHD¹",IT: Sky Sport Football FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlcjtGHlbfDX8Td9s4QXqnX6AixwJuNtDyAXcvrMtytGL
+
+#EXTINF:-1 xui-id="55403" tvg-id="it-sky-sport-f1-fhd" tvg-name="IT: Sky Sport F1 FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2ujLd2JmDiD4-2S6UP0CiIpCo1uxoiB__3hkOco5MYZI.png" group-title="SPORTS™ FHD¹",IT: Sky Sport F1 FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlVTYg9bLNtLhOMk7WU46YWR_9HaI3HurdpsGk39V8668
+
+#EXTINF:-1 xui-id="55404" tvg-id="it-sky-sport-max-fhd" tvg-name="IT: Sky Sport Max FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTgCgotSu5JWqmgVe90vxil2kSBnlNAUCnepA&s" group-title="SPORTS™ FHD¹",IT: Sky Sport Max FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlacT2J82n7b1IEIRUkootBfq_Un-pkVQCSF2xxGbTc7P
+
+#EXTINF:-1 xui-id="55405" tvg-id="it-sky-sport-motogp-fhd" tvg-name="IT: Sky Sport MotoGP FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs23tjazgyyMiV0p-IRyS0KoWXHz-nIUuwrVYBUGAQogcA.png" group-title="SPORTS™ FHD¹",IT: Sky Sport MotoGP FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZkuoTlEKA9usgJkQaDJYWc-7R5h0XJ_nzJJ6LrGqU3j
+
+#EXTINF:-1 xui-id="55406" tvg-id="it-sky-sport-golf-fhd" tvg-name="IT: Sky Sport Golf FHD" tvg-logo="http://goldenid.online:80/images/Ie-aaRxXur7sYPfNF68PxMgSLdAQTKrhMLkfgErwxu0Zc9dITJYgUD1aaXt8Gllxenlopha4jNgRdMjPB2OFgNCAMSipH2VT7E_lNoM1a8w.png" group-title="SPORTS™ FHD¹",IT: Sky Sport Golf FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZ80KG12xMRc_FSV0EWmftLsTXgQ31YGMs_puDXWx8ES
+
+#EXTINF:-1 xui-id="55407" tvg-id="it-sky-sport-serie-a" tvg-name="IT: Sky Sport Serie A" tvg-logo="http://goldenid.online:80/images/PpbRiXOBDFzXr09jby116qs5nEDYgW7bweqoYJcqX63tr_JfG4wGXd1ToBYIBk6KaphjfOuePJ_oSiKqziEfI2_6UqrU3T4hwW_BdDp9KQw.png" group-title="SPORTS™ FHD¹",IT: Sky Sport Serie A
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZhVCFam3oXou1_EldbrqjYDHXJPOXlhwwYARRRw7PZx
+
+#EXTINF:-1 xui-id="55408" tvg-id="it-sky-sport-uno-fhd" tvg-name="IT: Sky Sport Uno FHD" tvg-logo="http://goldenid.online:80/images/6-dAzD3lKsnL-rwX3CZYYKZ3rQBtgWjFQaFdVd-9Qkzf6c9rtHMwoJ_uxidnCbs2oXLJgZAfCpKJWLQeuMIuGbPJ-XVItN9Ada05IwZPhBc.png" group-title="SPORTS™ FHD¹",IT: Sky Sport Uno FHD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfIdkMdcZswv7ayYsj0Qg50winCWPuSUW8bJmSZDpVKX
+
+#EXTINF:-1 xui-id="25010" tvg-id="cz-nova-sport-1-hd" tvg-name="CZ: NOVA SPORT 1 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVf9vLr8-kR02p4rhQRsI7OMzQkX8dCMRbMaZ5XXxGUq4uzaLNlKFtMbKx&s=10" group-title="SPORTS™ FHD¹",CZ: NOVA SPORT 1 HD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZfYZyUfSgCNGtrt9-TLp17EybPE7WSOE7bwelfnfRHR
+
+#EXTINF:-1 xui-id="25011" tvg-id="cz-nova-sport-2-hd" tvg-name="CZ: NOVA SPORT 2 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSSSOCWFAvZspO3n6q3DFpIsgoAJAnpudxBXWtPt23EI3NqIpUgNJ6Ru5Lz&s=10" group-title="SPORTS™ FHD¹",CZ: NOVA SPORT 2 HD
+#EXTGRP:SPORTS™ FHD¹
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlWLfWwB2qzx5V8o657XdgYC89ywZ9yZRJZi6Bvhy9Wu3
+
+#EXTINF:-1 xui-id="25008" tvg-id="usa-network-east" tvg-name="USA Network East" tvg-logo="http://goldenid.online:80/images/KJwy_HFuDxDvI1XyXXNLef810magYyo_s0bmax156VJhciquv8TkD8Q1MHlpqvHCkRGk2q996SMMAoL5ASeM7NX9LJHvk_mXSu-FFxi7CTF7UO8jALl3fG3jNF74ha5e4BIDztk24lU-tvQ_rm_4b4n-wzJ6WY2HTuThaYHc3kg.png" group-title="SPORTS VIP™ FHD",USA Network East
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlS0tBY2Fq74OVylfMCreutOLRx_fiSp8tnT4t37xCfuu
+
+#EXTINF:-1 xui-id="25101" tvg-id="tnt-sports-1-fhd" tvg-name="TNT Sports 1 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGfRUM4u5VWkLz2ICRVvYsY-oQGUYztoXTEsrH5dR8PXRgzJ9DLYNBK7Pq&s=10" group-title="SPORTS VIP™ FHD",TNT Sports 1 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlXI9myGHGFK4fUMHvvdcMCMCX2BqNA2-y9jGF9xfnmnU
+
+#EXTINF:-1 xui-id="25102" tvg-id="tnt-sports-2-fhd" tvg-name="TNT Sports 2 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGfRUM4u5VWkLz2ICRVvYsY-oQGUYztoXTEsrH5dR8PXRgzJ9DLYNBK7Pq&s=10" group-title="SPORTS VIP™ FHD",TNT Sports 2 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTyRN1N071yUOlVh8oxwAGDtLATCc9RVOWHAdEeubgtv
+
+#EXTINF:-1 xui-id="25103" tvg-id="tnt-sports-3-fhd" tvg-name="TNT Sports 3 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGfRUM4u5VWkLz2ICRVvYsY-oQGUYztoXTEsrH5dR8PXRgzJ9DLYNBK7Pq&s=10" group-title="SPORTS VIP™ FHD",TNT Sports 3 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tla4-ttWrI-KMwLXSmtsbSMOGnJlF0JHEBQaTNZdQZrpQ
+
+#EXTINF:-1 xui-id="39492" tvg-id="tnt-sport-4-fhd" tvg-name="TNT SPORT 4 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRGfRUM4u5VWkLz2ICRVvYsY-oQGUYztoXTEsrH5dR8PXRgzJ9DLYNBK7Pq&s=10" group-title="SPORTS VIP™ FHD",TNT SPORT 4 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlU0ybki3fYQcMqPDsnc9efU-cIZwercSVTbW_Su559KC
+
+#EXTINF:-1 xui-id="39603" tvg-id="tnt-sports-ultimate-uhd-4k" tvg-name="TNT SPORTS ULTIMATE UHD 4K" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQtXEC6LhOmaWcHHMd7PvJ_YUPa27b-jqQNSWpHs2T_aA&s" group-title="SPORTS VIP™ FHD",TNT SPORTS ULTIMATE UHD 4K
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlc0smCumNqYtr-zC40bqNU0eI-ouQpIIRDBzEgz7_WpS
+
+#EXTINF:-1 xui-id="54867" tvg-id="hub-premier-1" tvg-name="Hub Premier 1" tvg-logo="http://goldenid.online:80/images/PpbRiXOBDFzXr09jby116qs5nEDYgW7bweqoYJcqX63tr_JfG4wGXd1ToBYIBk6KSAdEYnhDpiIsOLfgD4g5Drw-vehiT6EDJ7mX0RKJHn0.png" group-title="SPORTS VIP™ FHD",Hub Premier 1
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlX0m76cLE4Gky0n2y7sDTyHe5QVvruhr7RIDF2--bPUE
+
+#EXTINF:-1 xui-id="54868" tvg-id="hub-premier-2" tvg-name="Hub Premier 2" tvg-logo="http://goldenid.online:80/images/PpbRiXOBDFzXr09jby116qs5nEDYgW7bweqoYJcqX63tr_JfG4wGXd1ToBYIBk6KGSagjjf4v8m3yBPuymqgkQqwXoUydHroc0kFkyOZQAE.png" group-title="SPORTS VIP™ FHD",Hub Premier 2
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlRrnlAHTcNmATMAV6RwW1SxZt3psY2brIcr5EwJmD8Uy
+
+#EXTINF:-1 xui-id="54869" tvg-id="hub-premier-3" tvg-name="Hub Premier 3" tvg-logo="http://goldenid.online:80/images/PpbRiXOBDFzXr09jby116qs5nEDYgW7bweqoYJcqX63tr_JfG4wGXd1ToBYIBk6Kn5cKD7eyQgC-njLA_8xi7cXeWuyydlloBRBVD-aOBm0.png" group-title="SPORTS VIP™ FHD",Hub Premier 3
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlXOk8M3KXR9F2Tx87sd3ED7ehhv_f4pfPDlowxzXmu-v
+
+#EXTINF:-1 xui-id="54870" tvg-id="hub-premier-4" tvg-name="Hub Premier 4" tvg-logo="http://goldenid.online:80/images/PpbRiXOBDFzXr09jby116qs5nEDYgW7bweqoYJcqX63tr_JfG4wGXd1ToBYIBk6KzwJaZz69AoUNt3O66iE-Eu0AoQa7Zp_DmZnj9qETy7I.png" group-title="SPORTS VIP™ FHD",Hub Premier 4
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlfo4xmhCf5E1aWb4hbHIc9aZvYxT3yOJoWjWX6qfMsV_
+
+#EXTINF:-1 xui-id="54905" tvg-id="arg-directv-sports-fhd" tvg-name="ARG: DirecTV Sports FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCCuAhUOcCD6KOV5LYbWFKgKXwEPs7JF8qjwbsmXqNPg&s=10" group-title="SPORTS VIP™ FHD",ARG: DirecTV Sports FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTeaWUmH1s3FvLGOwzyn3ewJbBw-COhoxJRa-2-cbz1B
+
+#EXTINF:-1 xui-id="55086" tvg-id="arg-directv-sports-2-fhd" tvg-name="ARG: DirecTV Sports 2 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQBsRAoi1bTOSZxF5xCnEm1Ju8PEBf1RjxJL-CBzvmjsA&s=10" group-title="SPORTS VIP™ FHD",ARG: DirecTV Sports 2 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYpiAkJfBooEq-osyAUcv0hWbI6m16aSLm0UnLSsd65H
+
+#EXTINF:-1 xui-id="55500" tvg-id="gr-nova-sport-1-fhd" tvg-name="GR: NOVA SPORT 1 FHD" tvg-logo="http://goldenid.online:80/images/ZPSZMMQQ8iqp43WyujXmPJBz4JpCJa53JTlDmUgsknDs6WfVp10F2UFW5NGzum-_Q5ZE2-NxZadvlqlQB0mfdvzkkmFlo5oQkFF9w2UxrVM.png" group-title="SPORTS VIP™ FHD",GR: NOVA SPORT 1 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlbaJGWORIvQPejExGLnhOnMwARjZyT9dURIQ2uKCugzs
+
+#EXTINF:-1 xui-id="55501" tvg-id="gr-nova-sport-2-fhd" tvg-name="GR: NOVA SPORT 2 FHD" tvg-logo="http://goldenid.online:80/images/ZPSZMMQQ8iqp43WyujXmPJBz4JpCJa53JTlDmUgsknDs6WfVp10F2UFW5NGzum-_Q5ZE2-NxZadvlqlQB0mfdjJHsvmOi4DOTytMuGLaq3s.png" group-title="SPORTS VIP™ FHD",GR: NOVA SPORT 2 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tle-BSIVeV7T_YKonMQ2EYVMPp_swgFBRpyM08TRvAdiQ
+
+#EXTINF:-1 xui-id="55502" tvg-id="gr-nova-sport-3-fhd" tvg-name="GR: NOVA SPORT 3 FHD" tvg-logo="http://goldenid.online:80/images/ZPSZMMQQ8iqp43WyujXmPJBz4JpCJa53JTlDmUgsknDs6WfVp10F2UFW5NGzum-_Q5ZE2-NxZadvlqlQB0mfdnd1Gbb8652uXcM7Gq5xP3Q.png" group-title="SPORTS VIP™ FHD",GR: NOVA SPORT 3 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlSZLN7nOfhGhmkgyjGcAJZjL86bmoynbEf6shGBFOPRp
+
+#EXTINF:-1 xui-id="55503" tvg-id="gr-nova-sport-4-fhd" tvg-name="GR: NOVA SPORT 4 FHD" tvg-logo="http://goldenid.online:80/images/ZPSZMMQQ8iqp43WyujXmPJBz4JpCJa53JTlDmUgsknDs6WfVp10F2UFW5NGzum-_Q5ZE2-NxZadvlqlQB0mfds9oSXXG4PGIkZNLxfLKRwo.png" group-title="SPORTS VIP™ FHD",GR: NOVA SPORT 4 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlbfQnOrKVFEoKnFQ912ZjA2Y1EwpMgZmy7tAMuVL7hyh
+
+#EXTINF:-1 xui-id="55504" tvg-id="gr-nova-sport-5-fhd" tvg-name="GR: NOVA SPORT 5 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQsq1c0koAQwK7owtoEKe_d1zjbokxAXrmGMoQyTkIGUfoDdDY2NbTCBbbX&s=10" group-title="SPORTS VIP™ FHD",GR: NOVA SPORT 5 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlbab06Y0iYuMRC62j4ycm7IHyiyi6PwWlkukQ6MWnzbv
+
+#EXTINF:-1 xui-id="55505" tvg-id="gr-nova-sport-6-fhd" tvg-name="GR: Nova SPORT 6 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTqaAkcRVmGIDSLVfft05kLaoL86U8dLgFuSjDK8mr-mw&s=10" group-title="SPORTS VIP™ FHD",GR: Nova SPORT 6 FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlX3wl3K7uGzodSPRz_zNj-GXx0qo7NmwlTxu9GKTkLQz
+
+#EXTINF:-1 xui-id="55506" tvg-id="gr-nova-sports-premier-league-fhd" tvg-name="GR: Nova Sports Premier League FHD" tvg-logo="http://goldenid.online:80/images/_PFPECAfduyBrBSxQu9ZP_86b2G7W1exmIA_lgUvH1CnR0YitumSyHdMN8Xrl_B0B1JJVl1-6E692t606Xsk1g.jpg" group-title="SPORTS VIP™ FHD",GR: Nova Sports Premier League FHD
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlf9-Z3_4alIc3mIE8AFMpsMFy56eaYUWadF3DyDIYoN-
+
+#EXTINF:-1 xui-id="55507" tvg-id="usa-network-west" tvg-name="USA Network West" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhCm85mOMfrCV79SRLIAdVaSX2DcBks7aJisWtrsTqzKh4xbchnD__ErQ&s=10" group-title="SPORTS VIP™ FHD",USA Network West
+#EXTGRP:SPORTS VIP™ FHD
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlUkVtXl6o20SRnhoj4mL0OsvGiI5dlD7dRuNC8KW7_FS
+
+#EXTINF:-1 xui-id="25017" tvg-id="SPOTV" tvg-name="Spo TV 1" tvg-logo="http://goldenid.online:80/images/68def51fc05d0b75c003e5599fcfc77d.png" group-title="SPORT INDO™",Spo TV 1
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlXBMvgLov_-bM8vGW2LgzD2zDLzTdM52saVqMbC2mrlE
+
+#EXTINF:-1 xui-id="25223" tvg-id="spo-tv-2" tvg-name="Spo TV 2" tvg-logo="http://goldenid.online:80/images/68def51fc05d0b75c003e5599fcfc77d.png" group-title="SPORT INDO™",Spo TV 2
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfSFXHph9u60bqugvvZox7FHxzyUrPzNqB9vKQxQIMMz
+
+#EXTINF:-1 xui-id="25219" tvg-id="nba-tv" tvg-name="NBA TV" tvg-logo="http://goldenid.online:80/images/0f0b8b09ecbb575110c0c7b1b16c5a2d.png" group-title="SPORT INDO™",NBA TV
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZGYqi7yVGOUFT_tiXz2_gVsrSiplupSIhY9hOm-7m0l
+
+#EXTINF:-1 xui-id="40276" tvg-id="id-bein-1" tvg-name="ID: Bein 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpfUxufNvL31xxfYbTOym4IYC7I7A7pFvIiw&usqp=CAU" group-title="SPORT INDO™",ID: Bein 1
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlfkj7el_5laMx_O0UlOP2oxjJj9_gNH9I4N4CYZ0GfDj
+
+#EXTINF:-1 xui-id="40277" tvg-id="id-bein-3" tvg-name="ID: Bein 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpfUxufNvL31xxfYbTOym4IYC7I7A7pFvIiw&usqp=CAU" group-title="SPORT INDO™",ID: Bein 3
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlbqMlo5JH1zTxx1DSIUS1TIFLsYPfHSOAgDVR1LbM8DJ
+
+#EXTINF:-1 xui-id="22975" tvg-id="SoccerChannel.Id" tvg-name="Soccer Channel" tvg-logo="https://ogietv.biz.id:443/images/41XrJW_rFnTScKiHhnyTkQuOes23-0Jm5fBjqlIAbVeaqSAKcBQctvWpp0tMy8NYjfn8b3q3uW29JYUn3kfsvG_9e68Rb4PUYlM7Ob1Ek2xgPzv6Qz0v4_id4_XJYM7-iVfn5QKaEFhNvXsobN1DDb1drcntnDauf9OyvtJRMhpMp1cHB_Opu8Ovys4fewUGK-quhlNAhIAkuCbLVNBhzg.png" group-title="SPORT INDO™",Soccer Channel
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlaHfiZTrS8IxmVURoVnZ1xycDs45MEY4mjiw3brpwg9l
+
+#EXTINF:-1 xui-id="39602" tvg-id="astro-arena-1" tvg-name="Astro Arena 1" tvg-logo="https://tse3.mm.bing.net/th?id=OIP.azTTCVz0w5HTMwmpcBoGxAHaEK&pid=Api&P=0&h=180" group-title="SPORT INDO™",Astro Arena 1
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlefJB5tCzFAbIkBbvlejNEGSiTfONYmaWsJmssa-7lEe
+
+#EXTINF:-1 xui-id="39916" tvg-id="id-bein-2" tvg-name="ID: Bein 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQpfUxufNvL31xxfYbTOym4IYC7I7A7pFvIiw&usqp=CAU" group-title="SPORT INDO™",ID: Bein 2
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TldUWuzFum5pVJYwcDxcasRjYomNYceNzM2L3q4O5elTt
+
+#EXTINF:-1 xui-id="41324" tvg-id="sportstars-1" tvg-name="SportStars 1" tvg-logo="https://ogietv.biz.id:443/images/41XrJW_rFnTScKiHhnyTkQuOes23-0Jm5fBjqlIAbVeaqSAKcBQctvWpp0tMy8NYjfn8b3q3uW29JYUn3kfsvG_9e68Rb4PUYlM7Ob1Ek2xgPzv6Qz0v4_id4_XJYM7-INhr8Lti_FisRX-05nptCHW-RxNTVEiuVH8SbhNqQR0JHRG_1WiWmi3hxkCW6xoAKAhVnB_rOznSNDalUPFkIA.png" group-title="SPORT INDO™",SportStars 1
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYl86NA7OnAKOlNwsSlCw288PceH9CbxNc6bo5LUn88_
+
+#EXTINF:-1 xui-id="41325" tvg-id="sportstars-2" tvg-name="SportStars 2" tvg-logo="http://goldenid.online:80/images/MuJ8fbAi_MkdxEgTx4Ih-1gLaqcgSkbejhA1LVB8e8ukTkzUhrsjswTPB9d3zJRiWm7yP5uua9z9zn4hrCuScA.png" group-title="SPORT INDO™",SportStars 2
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTG49sWB081OCWA84k6fTFWJbzk0KqYeaYZlfd0MUQKl
+
+#EXTINF:-1 xui-id="54444" tvg-id="astro-badminton-1" tvg-name="Astro Badminton 1" tvg-logo="http://goldenid.online:80/images/Ujb3wxfDHlB4ZiFkm3Z8g_yOmWReiievVf0JwJ3nCo8tPHI9eWGayYGN_r49koq18B8eYn4G4QLTcl_1Ox1LndM3JwZ1eArIHOX0IPigLza8JLZ0qvafI06Zpf0sJIKJ9VFtCw8-HF_gtckRT3Q-iQ.png" group-title="SPORT INDO™",Astro Badminton 1
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlVfM2PtswcxhoVEx7yjHl3zgHSSSnXIjsBhlpzOKRjT9
+
+#EXTINF:-1 xui-id="54445" tvg-id="astro-badminton-2" tvg-name="Astro Badminton 2" tvg-logo="http://goldenid.online:80/images/Ujb3wxfDHlB4ZiFkm3Z8g_yOmWReiievVf0JwJ3nCo8tPHI9eWGayYGN_r49koq18B8eYn4G4QLTcl_1Ox1LndM3JwZ1eArIHOX0IPigLza8JLZ0qvafI06Zpf0sJIKJ9VFtCw8-HF_gtckRT3Q-iQ.png" group-title="SPORT INDO™",Astro Badminton 2
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfU0vfYgUDN9Wya-kQ_x7fT7dKL2HrBlJeIi-wFA96d8
+
+#EXTINF:-1 xui-id="54449" tvg-id="tvri-sport" tvg-name="TVRI Sport" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfrXAJW_NkZoTXcDJzKfMVSH-5r4ZMeTVoopvWVT9z1hmwIoYP-cRSyim535Domsnz5z9UB0GduBPpbAXegGxQel.jpg" group-title="SPORT INDO™",TVRI Sport
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlUhH9zlumOd8xPuhJxMJ8BrqcSR52Md3i18OO2hsmnfY
+
+#EXTINF:-1 xui-id="54696" tvg-id="voli-tv" tvg-name="Voli TV" tvg-logo="http://goldenid.online:80/images/K16NaGdQPPgIS7sfJa07qSIm5NJksqx8sVb1z9AAWfqBFmWoZp8o1wrQqz6uhPmEfHIRRlx-9Gy2Ics5AbEgzwsSu-xJoZu5PaIZMQpp6OGJGaW8SDgPVTVlkDOcOryx.jpg" group-title="SPORT INDO™",Voli TV
+#EXTGRP:SPORT INDO™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlX49A6bHIpKgi_QtvcnSbwzxHx0i0eWFg1R_K6Wm-IhD
+
+#EXTINF:-1 xui-id="39481" tvg-id="tr-bein-series-1-fhd" tvg-name="TR: BEIN SERIES 1 FHD" tvg-logo="https://play-lh.googleusercontent.com/leGZnOjI3z8w5acn2QJMsa9xi2pOhNZCAmYefnBZ59nxvL_Ipc-qqbTUzhsHZkKhwepSxQ4A5OizBZN3y3nb" group-title="BEIN SPORTS CONNECT™",TR: BEIN SERIES 1 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tla8sMHomPVY2cDvSuvIJgJjpuWozzPfbXJhcauE1XekX
+
+#EXTINF:-1 xui-id="39482" tvg-id="tr-bein-series-2-fhd" tvg-name="TR: BEIN SERIES 2 FHD" tvg-logo="https://play-lh.googleusercontent.com/leGZnOjI3z8w5acn2QJMsa9xi2pOhNZCAmYefnBZ59nxvL_Ipc-qqbTUzhsHZkKhwepSxQ4A5OizBZN3y3nb" group-title="BEIN SPORTS CONNECT™",TR: BEIN SERIES 2 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlaUQ6fLunIwUomwK1ioWdRr2FvuD35MrMY5khzQutnIV
+
+#EXTINF:-1 xui-id="39483" tvg-id="tr-bein-sport-3-fhd" tvg-name="TR: beIN Sport 3 FHD" tvg-logo="https://play-lh.googleusercontent.com/leGZnOjI3z8w5acn2QJMsa9xi2pOhNZCAmYefnBZ59nxvL_Ipc-qqbTUzhsHZkKhwepSxQ4A5OizBZN3y3nb" group-title="BEIN SPORTS CONNECT™",TR: beIN Sport 3 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlUQaHc0gyI64iLLs9WojT7zKkoDkzryDWkI2yVoD0KRt
+
+#EXTINF:-1 xui-id="39484" tvg-id="bein-sport-1-fhd" tvg-name="Bein Sport 1 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-aTfa_qUY-GHLndkNhKdCeL7c8-Ius0v8Gcqy_A6dHXNQH0lP" group-title="BEIN SPORTS CONNECT™",Bein Sport 1 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYZk41KNWYfxZAS2pY8QQb80M7F5_hApTKGRSYHytAXT
+
+#EXTINF:-1 xui-id="39485" tvg-id="bein-sport-2-fhd" tvg-name="Bein Sport 2 FHD" tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQFFv-lINNh4MwTXMoVgl-O12x07TwmNqD9ZUwClGTQKA4xgDw" group-title="BEIN SPORTS CONNECT™",Bein Sport 2 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlUhpme-wNPtSPHQcdTjVFfH1bb4aUB9a4UccFVxg-Snr
+
+#EXTINF:-1 xui-id="39486" tvg-id="bein-sport-3-fhd" tvg-name="Bein Sport 3 FHD" tvg-logo="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnzJuAko-81HgscSwV9ht-EYMC2_MTz-7_RByO5agkYJ-bkRUS" group-title="BEIN SPORTS CONNECT™",Bein Sport 3 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfF9sTz12Ggue4ziGO_eXmctiTK3qwJaOVnr0PcdLcOO
+
+#EXTINF:-1 xui-id="39528" tvg-id="bein-sport-4-fhd" tvg-name="Bein Sport 4 FHD" tvg-logo="http://goldenid.online:80/images/yNH_Dqt7OzR41sLEQy6IfGqrry386xx3LjyRUTcUUYibFh-e3qmpEzrlBpgsCkj0I8GK1V-_2fsqwPH4CeAo6VPmzfe4One1UnNVYF_R10Q.jpg" group-title="BEIN SPORTS CONNECT™",Bein Sport 4 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlYgDyTxA59q-quifLYmIBgUlJGKcIlYJYb2NX55dcQ6H
+
+#EXTINF:-1 xui-id="39598" tvg-id="bein-sport-1-english-fhd" tvg-name="Bein Sport 1 English FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS-aTfa_qUY-GHLndkNhKdCeL7c8-Ius0v8Gcqy_A6dHXNQH0lP" group-title="BEIN SPORTS CONNECT™",Bein Sport 1 English FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlWjboFlonQjHgrXF0aEH3CNBzchMoRibAW4RqBGCa6Be
+
+#EXTINF:-1 xui-id="39599" tvg-id="bein-sport-2-english-fhd" tvg-name="Bein Sport 2 English FHD" tvg-logo="https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSQFFv-lINNh4MwTXMoVgl-O12x07TwmNqD9ZUwClGTQKA4xgDw" group-title="BEIN SPORTS CONNECT™",Bein Sport 2 English FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlXam0JOagt7g-NwKJlOsVSWD1CpgpvuRnQBpGaerTAqx
+
+#EXTINF:-1 xui-id="39600" tvg-id="bein-sport-3-english-fhd" tvg-name="Bein Sport 3 English FHD" tvg-logo="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnzJuAko-81HgscSwV9ht-EYMC2_MTz-7_RByO5agkYJ-bkRUS" group-title="BEIN SPORTS CONNECT™",Bein Sport 3 English FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlVbbxVSUKdjlGWxqdCthcGp11CIjyRab9KRDh5vjH1Qm
+
+#EXTINF:-1 xui-id="39601" tvg-id="fr-bein-sports-1-fhd" tvg-name="FR: BeIN SPORTS 1 FHD" tvg-logo="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8U_aWCe5XEUwdz3dxrttnzLsHiBEp8Wk_Kc1AEO2lfpw-QeSc" group-title="BEIN SPORTS CONNECT™",FR: BeIN SPORTS 1 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlb5B0TdYyfPY__f-itTUR9pDe7k2zRuIQOP2a1v6RA7R
+
+#EXTINF:-1 xui-id="39823" tvg-id="fr-bein-sports-2-fhd" tvg-name="FR: BeIN SPORTS 2 FHD" tvg-logo="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRDLRgkY9gUTQ6TJ3QbRylNx4iDYwZpyDIg396LSmk2jy1LtmpF" group-title="BEIN SPORTS CONNECT™",FR: BeIN SPORTS 2 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlT4nHiVvfNyTejeBNELNT7crbbad0TiTWjT5hz0y6_Gq
+
+#EXTINF:-1 xui-id="39961" tvg-id="fr-bein-sports-3-fhd" tvg-name="FR: BeIN SPORTS 3 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRZh1gu1xpcYSkvsvcX-VLOTFDv1YlgN3Lec2Vfi4_beIA2c31y" group-title="BEIN SPORTS CONNECT™",FR: BeIN SPORTS 3 FHD
+#EXTGRP:BEIN SPORTS CONNECT™
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlUzErZvQGS8-wl2jEzFSMxMo7-Z-pjZ6krfky94pEU4j
+
+#EXTINF:-1 tvg-id="TVRISport.id" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/tvrisport.png?raw=true" group-title="SPORTS",TVRI Sport
+#EXTGRP:SPORTS
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
+
+#EXTINF:-1 tvg-id="redbull-tv" tvg-logo="https://i.imgur.com/txEG9eg.png",RedBull TV
+#EXTGRP:SPORTS
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+
+#EXTINF:-1 tvg-id="beINSportsUSA.us@SD" tvg-name="beIN Sports USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/BeIN_Sports_logo_%28vertical_version%29.svg/500px-BeIN_Sports_logo_%28vertical_version%29.svg.png" group-title="SPORTS" x-tier="community" x-status="verified",beIN Sports USA
+#EXTGRP:SPORTS
+https://tvsen6.aynaott.com/beinsports/index.m3u8
+
+#EXTINF:-1 tvg-id="auto.bein.sports.eng.1.720p" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="SPORTS",beIN Sports ENG 1 (720p)
+#EXTGRP:SPORTS
+https://bein-xtra-bein.amagi.tv/playlistR720P.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSXTRA.us@SD" tvg-logo="https://i.ibb.co/HT49GPmB/XTRA-2.png" group-title="SPORTS",beIN SPORTS XTRA (1080p)
+#EXTGRP:SPORTS
+https://bein-xtra-bein.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="beINSPORTSXTRAenEspanol.us@SD" tvg-logo="https://i.imgur.com/V562tpO.png" group-title="SPORTS",beIN Sports XTRA en Espanol (1080p)
+#EXTGRP:SPORTS
+https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
+
+#EXTINF:-1 tvg-id="auto.dazn.ringside" group-title="SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKVJVdXD6NTy8nMOIOb_mqewV8NZMUjHdPog&s", DAZN RINGSIDE
+#EXTGRP:SPORTS
+https://aegis-cloudfront-1.tubi.video/bfad29e2-5bee-44f3-8256-127324e8b106/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk" tvg-name="FIFA+" tvg-country="UK" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/9c/FIFA%2B_%282025%29.svg" group-title="SPORTS" x-tier="community" x-status="verified" x-quality="720p",FIFA+
+#EXTGRP:SPORTS
+https://f7ccf7fc.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXB0X0ZJRkFQbHVzUG9ydHVndWVzZV9ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-id="fifa-us" tvg-logo="https://static.cdnlogo.com/logos/f/70/fifa_thumb.png",FIFA+ US
+#EXTGRP:SPORTS
+https://d2w9q46ikgrcwx.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-of5cbk3sav3w5/v1/sysdata_s_p_a_fifa_7/samsungheadend_us/latest/main/hls/playlist.m3u8
+
+#EXTINF:-1 tvg-id="FIFAPlus.uk@English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png" group-title="SPORTS",FIFA+ (English)
+#EXTGRP:SPORTS
+https://jmp2.uk/plu-660c29b5aec9680008f5b4a4.m3u8
+
+#EXTINF:-1 tvg-id="auto.golf.channel" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Golf_Channel_logo_2025.svg" group-title="SPORTS",Golf Channel
+#EXTGRP:SPORTS
+https://30a-tv.com/feeds/vidaa/golf.m3u8
+
+#EXTINF:-1 tvg-id="auto.africa24.sport" tvg-logo="https://i0.wp.com/africa24tv.com/wp-content/uploads/2023/12/LOGO-AFRICASPORT-4-HD-sans-fond.png?fit=512%2C107&ssl=1" group-title="SPORTS",Africa24 Sport
+#EXTGRP:SPORTS
+https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
+
+#EXTINF:-1 tvg-id="auto.dd.sports" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_DD_SPORTS/images/LOGO_HD/image.png" group-title="SPORTS",DD Sports
+#EXTGRP:SPORTS
+https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/b17adfe543354fdd8d189b110617cddd/index.m3u8
+
+#EXTINF:-1 tvg-id="FoxSports.us@SD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/FOX_Sports_logo.svg/960px-FOX_Sports_logo.svg.png" group-title="SPORTS",FOX Sports (1080p)
+#EXTGRP:SPORTS
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
+
+#EXTINF:-1 tvg-id="RealMadridTVEnglish.es@SD" tvg-name="Real Madrid TV English" tvg-country="ES" tvg-language="English" tvg-logo="https://i.imgur.com/5pMo7dL.png" group-title="SPORTS" x-tier="community" x-status="verified" x-quality="sd",Real Madrid TV English
+#EXTGRP:SPORTS
+https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/bitrate_3.m3u8
+
+#EXTINF:-1 tvg-id="KozoomTV.fr@SD" tvg-name="Kozoom TV" tvg-country="FR" tvg-language="French;English" tvg-logo="https://i.imgur.com/M1Ee79b.png" group-title="SPORTS" x-tier="community" x-status="verified" x-quality="1080p",Kozoom TV
+#EXTGRP:SPORTS
+https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/fdd6f243-f971-4a1a-9510-97ac01d6b37f/manifest.m3u8
+
+#EXTINF:-1 tvg-id="AmericanNinjaWarrior.us@SD" tvg-name="American Ninja Warrior" tvg-country="US" tvg-language="English" tvg-logo="https://www.realityblurred.com/realitytv/images/2022/06/american-ninja-warrior-logo.jpg" group-title="SPORTS",American Ninja Warrior
+#EXTGRP:SPORTS
+https://xumo-drct-ch812-n4996.fast.nbcuni.com/live/master.m3u8
+
+#EXTINF:-1 tvg-id="DWEnglish" tvg-name="DW English" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Deutsche_Welle_Logo.svg" group-title="SPORTS",DW English (1080p)
+#EXTGRP:SPORTS
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+
+#EXTINF:-1 tvg-id="DWSpanish" tvg-name="DW Español" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/Deutsche_Welle_Logo.svg" group-title="SPORTS",DW Español (1080p)
+#EXTGRP:SPORTS
+https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8
+
+#EXTINF:-1 tvg-id="CNASingapore" tvg-name="CNA Singapore" tvg-logo="https://commons.wikimedia.org/wiki/Special:FilePath/CNA_logo.svg" group-title="SPORTS",CNA Singapore (1080p)
+#EXTGRP:SPORTS
+https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+
+#EXTINF:-1 tvg-id="MQTV.id" tvg-name="MQTV" tvg-logo="https://www.mqtv.co.id/wp-content/uploads/2024/06/Logo_MQTV_Original-768x194.webp",MQTV
+#EXTGRP:REALIGI
+https://5bf7b725107e5.streamlock.net/mqtv/mqtv/chunklist_w1120365025.m3u8
+
+#EXTINF:-1 tvg-id="rodjatv" tvg-logo="https://rodja.tv/site/wp-content/uploads/2023/02/cropped-logo-RodjaTV-300x87.png",RodjaTV
+#EXTGRP:REALIGI
+http://op-flashcon-digdayahd-1.dens.tv/h/h233/index.m3u8
+
+#EXTINF:-1 tvg-id="AlQuran.Kareem.id" tvg-name="AlQuran Kareem" tvg-logo="https://aloula.faulio.com/storage/mediagallery/da/6c/fullhd_7eaf7e165c4cad5b3a45eff65d2011e18be5d670.png",AL QURAN KAREEM (Makkah live)
+#EXTGRP:REALIGI
+http://op-flashcon-digdayahd-1.dens.tv/h/h15/index.m3u8
+
+#EXTINF:-1 tvg-id="EBSFamily.kr" tvg-name="EBS Korea Family" tvg-country="KR" tvg-language="Korean" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/EBS_Logo.svg/512px-EBS_Logo.svg.png" group-title="kids channels",EBS Korea Family
+#EXTGRP:kids channels
+https://ebsonair.ebs.co.kr/ebsufamilypc/familypc1m/playlist.m3u8
+
+#EXTINF:-1 tvg-id="MentariTV.id" tvg-logo="https://iptv.urfan.web.id/logo/mentari.png" group-title="Kids Channel",Mentari TV
+#EXTGRP:Kids Channel
+https://cdn08jtedge.indihometv.com/dassdvr/134/mentaritv/manifest.mpd
+
+#EXTINF:-1 tvg-id="MyKidz.id" tvg-logo="https://iptv.urfan.web.id/logo/mykidz.png" group-title="Kids Channel",My Kidz
+#EXTGRP:Kids Channel
+https://op-group1-swiftservehd-1.dens.tv/h/h191/index.m3u8
+
+#EXTINF:-1 tvg-id="aniplus.id" tvg-logo="https://iptv.urfan.web.id/logo/aniplus.png" group-title="Kids Channel",ANIPLUS
+#EXTGRP:Kids Channel
+http://op-group1-swiftservehd-1.dens.tv/h/h201/02.m3u8
+
+#EXTINF:-1 cuid="163" tvg-name="Ducktv" tvg-id="duck-tv" tvg-logo="https://github.com/eepunx/canlog/raw/refs/heads/main/Picsart_25-07-31_20-39-34-411.png" group-logo="" group-title="Kids Channel",Duck tv
+#EXTGRP:Kids Channel
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=7617
+
+#EXTINF:-1 tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_49.png" tvg-id="Nickelodeon.id",Nickelodeon (Maxstream)
+#EXTGRP:Kids Channel
+http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/1179169
+
+#EXTINF:-1 tvg-id="rajawali-tv" tvg-logo="https://object-streamo.emonaja.com/img/rtv.png",Rajawali TV
+#EXTGRP:Kids Channel
+https://op-flashcon-digdayahd-1.dens.tv/h/h10/index.m3u8
+
+#EXTINF:-1 tvg-id="auto.baby.shark.tv" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSk5u8qnZekBJlt1mpK1p4WqtmDfhTyPfABfWm7cN1BQ&s=10",Baby Shark TV
+#EXTGRP:Kids Channel
+https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Moonbug" tvg-logo="https://www.visionplus.id/images/repository/909/162909-LOGO-m.png",Moonbug Kids
+#EXTGRP:Kids Channel
+https://moonbug-rokuus.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="love-nature" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_463.png",Love Nature
+#EXTGRP:PENGETAHUAN
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00090-blueantllc-lovenature-lgus/playlist.m3u8
+
+#EXTINF:-1 tvg-id="real-wild" tvg-logo="https://raw.githubusercontent.com/windozalmi/Galery-Saya/refs/heads/Playlist/real%20wild.png",Real Wild
+#EXTGRP:PENGETAHUAN
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwildnz-samsungnz/playlist.m3u8
+
+#EXTINF:-1 tvg-id="wired-2-fish" tvg-logo="https://www.wired2fish.com/wp-content/uploads/2024/10/logo-wired2fish.png",Wired 2 Fish
+#EXTGRP:PENGETAHUAN
+https://linear-80.frequency.stream/dist/plex/80/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-id="the-big-4-2022" xui-id="54649" tvg-name="The Big 4 (2022)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLBzcHuCEcULPPlNkqcVAvu3iDxMaHjoKEuNbvBVOHOyI.jpg" group-title="INDONESIA™ VIP",The Big 4 (2022)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVfzc5zxHgrnhC64C0d4RPJcVQfQMPTLXsoMNmWCwO-Ku#.mp4
+
+#EXTINF:-1 tvg-id="pamali-dusun-pocong-2023" xui-id="54651" tvg-name="Pamali: Dusun Pocong (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLh_WKg5bzzr1sFvapi7VzXIil2P1mNytD-Xy0mbc32JI.jpg" group-title="INDONESIA™ VIP",Pamali: Dusun Pocong (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQzDy5RnWTZUq9AccR-7jatV957CffZSZlWA0qs1lrkp#.mp4
+
+#EXTINF:-1 tvg-id="agak-laen-2024" xui-id="54652" tvg-name="Agak Laen (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLaB6y-O1LMQz1EWzleQy_HCCPuN2WeM8enkGpuWBV5a4.jpg" group-title="INDONESIA™ VIP",Agak Laen (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQzDy5RnWTZUq9AccR-7jautxbjfWc8CJNsFczWqKNu0#.mp4
+
+#EXTINF:-1 tvg-id="kkn-di-desa-penari-2022" xui-id="54654" tvg-name="KKN di Desa Penari (2022)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLNd1zGJtS_SLURvQjz2uUOfwHB2rpM9zMV85b3AaAReA.jpg" group-title="INDONESIA™ VIP",KKN di Desa Penari (2022)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQzDy5RnWTZUq9AccR-7jatiKY9YCy1WXgPvEGUWJiqs#.mp4
+
+#EXTINF:-1 tvg-id="sewu-dino-2023" xui-id="54655" tvg-name="Sewu Dino (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL3uW7btmyhldE-BV7nXRnGmTYRTik5e1iql6OmPo7NeE.jpg" group-title="INDONESIA™ VIP",Sewu Dino (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQzDy5RnWTZUq9AccR-7jau1PRQuMzOa8Plo239HuPfj#.mp4
+
+#EXTINF:-1 tvg-id="hitmen-2023" xui-id="54656" tvg-name="Hitmen (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLd4qVr18yn2nYEjAW1Ue8weCxOAOVwEXCet74eQSVWw8.jpg" group-title="INDONESIA™ VIP",Hitmen (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQzDy5RnWTZUq9AccR-7jau4iOLF9InSsBVIo-IPzqBu#.mp4
+
+#EXTINF:-1 tvg-id="videoplayback" xui-id="54839" tvg-name="videoplayback" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLretdGHlZITQvCxI4q1y4uFGfhqT94KGH72Cz6Nb3X78.jpg" group-title="INDONESIA™ VIP",videoplayback
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVTkGv1I5VDbxME0cNF83Yp4CtJDfLyupK7yQvH9msnA5#.mp4
+
+#EXTINF:-1 tvg-id="f3552" xui-id="54840" tvg-name="f3552" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLretdGHlZITQvCxI4q1y4uFGfhqT94KGH72Cz6Nb3X78.jpg" group-title="INDONESIA™ VIP",f3552
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVeYrvWT88QkCZsRCYA4mnOwW6JBpQ2RgHSiesga9-Cje#.mp4
+
+#EXTINF:-1 tvg-id="my-sassy-girl-2022" xui-id="54841" tvg-name="My Sassy Girl (2022)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLuybtNrRpAYMiCD1RdiXRbB7ilYQlRFWktBWJGwDCnhc.jpg" group-title="INDONESIA™ VIP",My Sassy Girl (2022)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVeYrvWT88QkCZsRCYA4mnOwLr1IzO9i_nbaIqyrUM3UM#.mp4
+
+#EXTINF:-1 tvg-id="sinden-gaib-2024" xui-id="54842" tvg-name="Sinden Gaib (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLKi-pt04kOsRq_IVZGKJJjHpzGilVwoTSLnYaMwgIJAY.jpg" group-title="INDONESIA™ VIP",Sinden Gaib (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVeYrvWT88QkCZsRCYA4mnOw-io2msjnVBEmjmkQqXU6_#.mkv
+
+#EXTINF:-1 tvg-id="4-2005" xui-id="54843" tvg-name="4 (2005)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLtZGWX1iJwGKe2ZHSmnOy0Tjfp0Zq7yrPAFvORQ6oB3Y.jpg" group-title="INDONESIA™ VIP",4 (2005)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVeYrvWT88QkCZsRCYA4mnOxAjiMdmtqdK93izgH4s-5V#.mp4
+
+#EXTINF:-1 tvg-id="catatan-harian-menantu-sinting-2024" xui-id="54844" tvg-name="Catatan Harian Menantu Sinting (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLabciKjgHe-qDrmD1eFSjIdq6aVLX-YpTcaVd-VO8SDQ.jpg" group-title="INDONESIA™ VIP",Catatan Harian Menantu Sinting (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVeYrvWT88QkCZsRCYA4mnOykjysYR76OtIxLNEUe_rYs#.mp4
+
+#EXTINF:-1 tvg-id="aku-asperger-2024-tvg-logo-http-goldenid-online-80-images-1cx9hz1tpsr6jq-dgsnhkf7daayg-jnah-5zbvtz1m5mb5g6buiwnsoocdnyisylp6ulcgv6sop1hnx34tkcimrvx1uxp7w-cdqeqxst78-jpg-group-title-indonesia-vip-aku-jati-aku-asperger-2024" xui-id="54845" tvg-name="Aku Jati, Aku Asperger (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLp6uLCGv6SoP1hNX34tKCiMRVx1UXP7w--CdQEQxst78.jpg" group-title="INDONESIA™ VIP",Aku Jati, Aku Asperger (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVeYrvWT88QkCZsRCYA4mnOx8U1-wRsk5zRDUNVce3iIJ#.mp4
+
+#EXTINF:-1 tvg-id="bila-esok-ibu-tiada-2024" xui-id="54849" tvg-name="Bila Esok Ibu Tiada (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL6UKPU_yXUqGE995xPZmR1WYB1AA7wwMp9StMxXb6Ks4.jpg" group-title="INDONESIA™ VIP",Bila Esok Ibu Tiada (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVeYrvWT88QkCZsRCYA4mnOyP-F0V1oCoj-QqSNFcuRVI#.mp4
+
+#EXTINF:-1 tvg-id="di-balik-98-2015" xui-id="54850" tvg-name="Di Balik 98 (2015)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL0ckow-64YAqgLs6lUlW4VXY8Y-p2iX1fna1op0oSxHI.jpg" group-title="INDONESIA™ VIP",Di Balik 98 (2015)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQw01ptdTkF-rWattm0oETFfBsu4xGE1HbwC-imJ962P#.mp4
+
+#EXTINF:-1 tvg-id="waktu-maghrib-2023" xui-id="54851" tvg-name="Waktu Maghrib (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLsSMgJW6CNE5HBGBcZxEq4TmCr1fPSWLayLD0tYdwOgw.jpg" group-title="INDONESIA™ VIP",Waktu Maghrib (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQw01ptdTkF-rWattm0oETGyXmNWng5w7cXogixqKb02#.mp4
+
+#EXTINF:-1 tvg-id="kemah-terlarang-kesurupan-massal-2024" xui-id="54853" tvg-name="Kemah Terlarang: Kesurupan Massal (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLHcCK7eQJZe_1BP49kxprIhFPshSxM7cO4le6RxARaPA.jpg" group-title="INDONESIA™ VIP",Kemah Terlarang: Kesurupan Massal (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQw01ptdTkF-rWattm0oETGq9xwHdX1Qx2JgWxFAn_Li#.mp4
+
+#EXTINF:-1 tvg-id="perewangan-2024" xui-id="54852" tvg-name="Perewangan (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLZU2msmhNYPWauyR5lGJ8y2-6T34sFP1zvQQi9slHYDQ.jpg" group-title="INDONESIA™ VIP",Perewangan (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQw01ptdTkF-rWattm0oETEQ01emdOhgox4ic8iTCWw_#.mp4
+
+#EXTINF:-1 tvg-id="janji-darah-2024" xui-id="54856" tvg-name="Janji Darah (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLeVD81Uvb3QV1NBvBALLBgCfiTvOunckaLngNczi4kvA.jpg" group-title="INDONESIA™ VIP",Janji Darah (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQw01ptdTkF-rWattm0oETH_S-nMjIHrWIDIt9v_S-fg#.mp4
+
+#EXTINF:-1 tvg-id="pemandi-jenazah-2024" xui-id="54857" tvg-name="Pemandi Jenazah (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLq-MIieePnea5LvSogNb8XPFD8HJ_fVzUoxVeTZEh7hs.jpg" group-title="INDONESIA™ VIP",Pemandi Jenazah (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQw01ptdTkF-rWattm0oETEIBPO75MN_rrlleOS8u93a#.mp4
+
+#EXTINF:-1 tvg-id="kaka-boss-2024" xui-id="54858" tvg-name="Kaka Boss (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLuxQ-5F-BW0jZoHITLxFpz38nYx8y_5WySPfSFvqEv6c.jpg" group-title="INDONESIA™ VIP",Kaka Boss (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQw01ptdTkF-rWattm0oETHa0koBhRZRTzwyNq8XtVN3#.mp4
+
+#EXTINF:-1 tvg-id="sunan-kalijaga-1983" xui-id="54860" tvg-name="Sunan Kalijaga (1983)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLijTVAZw3iB8qDqL-MRZS5CKqdSriZuqJ8NC2L-g8OZI.jpg" group-title="INDONESIA™ VIP",Sunan Kalijaga (1983)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQZmwmYdv6OqJaX34dMLF12V013C2nFJ5RPmjJU0oWiL#.mp4
+
+#EXTINF:-1 tvg-id="warkop-dki-reborn-4-2020" xui-id="54861" tvg-name="Warkop DKI Reborn 4 (2020)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLEkhcfLEDJab8PixB_EW4ybIwTFSuJz03EXqt2TV0zF0.jpg" group-title="INDONESIA™ VIP",Warkop DKI Reborn 4 (2020)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQZmwmYdv6OqJaX34dMLF11oiyTY2BuwT_DcS4NcqzoD#.mp4
+
+#EXTINF:-1 tvg-id="pusaka-2019" xui-id="54862" tvg-name="Pusaka (2019)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLdr4Jpa8SvVhBiIwLkW5vizD9n_7bKjCz_c7efxhriso.jpg" group-title="INDONESIA™ VIP",Pusaka (2019)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQZmwmYdv6OqJaX34dMLF10UP5nEadmxYE6kTY7WGTlr#.mp4
+
+#EXTINF:-1 tvg-id="kisah-tanah-jawa-pocong-gundul-2023" xui-id="54863" tvg-name="Kisah Tanah Jawa: Pocong Gundul (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLYb0wK7qtcr_PbzIiknPHwtCohrfxKVkPqmp4N_t_IxY.jpg" group-title="INDONESIA™ VIP",Kisah Tanah Jawa: Pocong Gundul (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQZmwmYdv6OqJaX34dMLF13WYa1cZKBvmQsQomp73x2_#.mp4
+
+#EXTINF:-1 tvg-id="autobiography-2023" xui-id="54864" tvg-name="Autobiography (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLZeJgWbY8GzH2n6FchP9M9V8acWoFP1gwmO4LGgsxBbw.jpg" group-title="INDONESIA™ VIP",Autobiography (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVQZmwmYdv6OqJaX34dMLF10oiekKpLDEZuYRPUWqSRHj#.mp4
+
+#EXTINF:-1 tvg-id="rambut-kafan-2024" xui-id="54871" tvg-name="Rambut Kafan (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLXMXdx8g4fYpojPZGDd-Y8VQJFBvq0ErWdGSufunljew.jpg" group-title="INDONESIA™ VIP",Rambut Kafan (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVVlCPFrWwFBDcs0c8XFWuuV-LKWzWeMF_NjH8Uz8bM0S#.mp4
+
+#EXTINF:-1 tvg-id="lokananta-2024" xui-id="54872" tvg-name="Lokananta (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLsTCGlniUnl6apNGFfQOM3K0kYNrUZ5cAQXIDyCki5M8.jpg" group-title="INDONESIA™ VIP",Lokananta (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVVlCPFrWwFBDcs0c8XFWuuUWlKkxt3oiLKgeO4T96TN6#.mp4
+
+#EXTINF:-1 tvg-id="kisah-tanah-jawa-pocong-gundul-2023" xui-id="54873" tvg-name="Kisah Tanah Jawa: Pocong Gundul (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLYb0wK7qtcr_PbzIiknPHwtCohrfxKVkPqmp4N_t_IxY.jpg" group-title="INDONESIA™ VIP",Kisah Tanah Jawa: Pocong Gundul (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVVlCPFrWwFBDcs0c8XFWuuVS1aUuWcztuyAYyWCYgEHS#.mp4
+
+#EXTINF:-1 tvg-id="rambut-kafan-2024" xui-id="54874" tvg-name="Rambut Kafan (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLXMXdx8g4fYpojPZGDd-Y8VQJFBvq0ErWdGSufunljew.jpg" group-title="INDONESIA™ VIP",Rambut Kafan (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVVlCPFrWwFBDcs0c8XFWuuXtfO2w5CBNlC42HGdHNI17#.mp4
+
+#EXTINF:-1 tvg-id="satu-suro-2019" xui-id="54875" tvg-name="Satu Suro (2019)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLmYwim1to_ya5vfZ8uaeZLlvb9iVgmUgUh_ouCYCXAVs.jpg" group-title="INDONESIA™ VIP",Satu Suro (2019)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVVlCPFrWwFBDcs0c8XFWuuVXB61Sj8e3F2Z9p3r5JXfx#.mp4
+
+#EXTINF:-1 tvg-id="temurun-2024" xui-id="54876" tvg-name="Temurun (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLQGtl4uRJSbZauVIzDSmJj4JVZEqt69u75QPoYwcVMhA.jpg" group-title="INDONESIA™ VIP",Temurun (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVVlCPFrWwFBDcs0c8XFWuuW0Zc9iLjpYZaXr-DJVrmph#.mp4
+
+#EXTINF:-1 tvg-id="kang-mak-from-pee-mak-2024" xui-id="54877" tvg-name="Kang Mak (From Pee Mak) (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL1Kx6QzMb0m8VQ8GSKXTUBd9Pq0KBBR87uT8TSw2-D9Q.jpg" group-title="INDONESIA™ VIP",Kang Mak (From Pee Mak) (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVVlCPFrWwFBDcs0c8XFWuuULQSnPTg6HppaBEkJQo0sl#.mp4
+
+#EXTINF:-1 tvg-id="sri-asih-2022" xui-id="54878" tvg-name="Sri Asih (2022)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL72cVNJ8Q0XOJxcpMfYT1-ei8jtHx-n51VaHq-tlj-XA.jpg" group-title="INDONESIA™ VIP",Sri Asih (2022)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVVlCPFrWwFBDcs0c8XFWuuVmtu23Lq8DSXRpi7HOkmO_#.mp4
+
+#EXTINF:-1 tvg-id="the-shadow-strays-2024" xui-id="54879" tvg-name="The Shadow Strays (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL2kBRG0ODfBk_cljcSC-SXmKyGOWjAdKoQ0yztVkBg7w.jpg" group-title="INDONESIA™ VIP",The Shadow Strays (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVVlCPFrWwFBDcs0c8XFWuuVs_s5k1bt_6dHcHlsBmeBe#.mp4
+
+#EXTINF:-1 tvg-id="uang-panai-maha-r-l-2016" xui-id="54880" tvg-name="Uang Panai' Maha(r)l (2016)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL4OmkFFbc7KWWjMO_EISmH69zaoDjLLOl32nkjMSYhcw.jpg" group-title="INDONESIA™ VIP",Uang Panai' Maha(r)l (2016)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVRzBK3EYIPnlPUN5bT2sMGArNAe79UIVtokqOVMwvksF#.mp4
+
+#EXTINF:-1 tvg-id="cinta-subuh-2022" xui-id="54881" tvg-name="Cinta Subuh (2022)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLmuk7LM7nPHSxwiZi8pocqKzU4OSkZ0nrZGqyYNT0VyU.jpg" group-title="INDONESIA™ VIP",Cinta Subuh (2022)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVRzBK3EYIPnlPUN5bT2sMGBKPmtBPIUPnn9PK5vMGwCW#.mp4
+
+#EXTINF:-1 tvg-id="sorop-2024" xui-id="54882" tvg-name="Sorop (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLaOGQggRlatRtAAJAee4LyZlnChItCNOj9wlf2t3Pw0U.jpg" group-title="INDONESIA™ VIP",Sorop (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVRzBK3EYIPnlPUN5bT2sMGB_ypHKqhDoY-kLlfO1nUxU#.mp4
+
+#EXTINF:-1 tvg-id="ambyar-mak-byar-2025" xui-id="54883" tvg-name="Ambyar Mak Byar (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLvaQ46Jda5btgU9t1RtQo9k5mRQRJ52qVGVNTW8LNfjg.jpg" group-title="INDONESIA™ VIP",Ambyar Mak Byar (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVRzBK3EYIPnlPUN5bT2sMGD29xvN23K8urCfvyqchQXb#.mp4
+
+#EXTINF:-1 tvg-id="kutukan-calon-arang-2024" xui-id="54884" tvg-name="Kutukan Calon Arang (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL2PgDfeA99pXQFrmvrMHCbKQiT4JD3tLpgjwx064Q0A0.jpg" group-title="INDONESIA™ VIP",Kutukan Calon Arang (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVRzBK3EYIPnlPUN5bT2sMGDVZmEbz6CiyWVlN6Oj8BX6#.mp4
+
+#EXTINF:-1 tvg-id="ronggeng-kematian-2024" xui-id="54885" tvg-name="Ronggeng Kematian (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLXzxqHIcjbey9MFCRtTEODALJ7SYQPA5NvZHg5uh5Gbo.jpg" group-title="INDONESIA™ VIP",Ronggeng Kematian (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVRzBK3EYIPnlPUN5bT2sMGA1LLRpaLMv_QyEihUq3zft#.mp4
+
+#EXTINF:-1 tvg-id="sijjin-2023" xui-id="55288" tvg-name="Sijjin (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLaS51Ie4QKryhx0KiFCK3K8bpfLt9IucD_81oXUEZHrY.jpg" group-title="INDONESIA™ VIP",Sijjin (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVRXBPJ7aXC_dQID6Z3mGxSzBhOL2JqHCqM5yPXkXhyST#.mp4
+
+#EXTINF:-1 tvg-id="wanita-ahli-neraka-2024" xui-id="55289" tvg-name="Wanita Ahli Neraka (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLffGF_Ghi7oDoLUFsIyqZZKzkzesJaVNkVTcGdIuQ3b8.jpg" group-title="INDONESIA™ VIP",Wanita Ahli Neraka (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVRXBPJ7aXC_dQID6Z3mGxSxWZpNJsgnqKWtKKqYRSBFs#.mp4
+
+#EXTINF:-1 tvg-id="pengantin-setan-2025" xui-id="55292" tvg-name="Pengantin Setan (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLEfp0yrbJ6tefsibLwqKi9IA271GiwJGQd0GCsDwvgEY.jpg" group-title="INDONESIA™ VIP",Pengantin Setan (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVU3FeKvMI2Iaql_N6E7vTO-oqlSxJvpaytyLNjbc2pO8#.mp4
+
+#EXTINF:-1 tvg-id="hutang-nyawa-2024" xui-id="55293" tvg-name="Hutang Nyawa (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLLwY8VNzWiYetwDpLjF0aAeIi-ecv7VaxC9Dzls0wXfQ.jpg" group-title="INDONESIA™ VIP",Hutang Nyawa (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVU3FeKvMI2Iaql_N6E7vTO8A-skTB_8G-Gyen3X9UKtb#.mp4
+
+#EXTINF:-1 tvg-id="malam-pencabut-nyawa-2024" xui-id="55294" tvg-name="Malam Pencabut Nyawa (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLfyHQnKOl7KLPgHkdZ-_Xd74FHbH7-55XpnlFmkl7IPo.jpg" group-title="INDONESIA™ VIP",Malam Pencabut Nyawa (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVU3FeKvMI2Iaql_N6E7vTO8GIzYyOTaBOXIzn5K3koDH#.mp4
+
+#EXTINF:-1 tvg-id="si-juki-the-movie-harta-pulau-monyet-2024" xui-id="55295" tvg-name="Si Juki the Movie: Harta Pulau Monyet (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL910H1NuHPO_-SgpYVgkCUjjhyeXDZ5TDuBh9jLbMRoU.jpg" group-title="INDONESIA™ VIP",Si Juki the Movie: Harta Pulau Monyet (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVU3FeKvMI2Iaql_N6E7vTO_uqsQUjqVSU5lCD1QojydU#.mp4
+
+#EXTINF:-1 tvg-id="pengantin-iblis-2025" xui-id="55296" tvg-name="Pengantin Iblis (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLXDy9XyBEHJHJg6O3igzN0BFBNHixtGIRBO-0QtsV0PY.jpg" group-title="INDONESIA™ VIP",Pengantin Iblis (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVU3FeKvMI2Iaql_N6E7vTO9S1kwi0xVvpm3grVrLGmDp#.mp4
+
+#EXTINF:-1 tvg-id="janur-ireng-2025" xui-id="55297" tvg-name="Janur Ireng (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLxmKVeKbqS3JnscBZEjgO8_WMOMueoFljfyZqLGjwVgI.jpg" group-title="INDONESIA™ VIP",Janur Ireng (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVU3FeKvMI2Iaql_N6E7vTO-rFRb6IzTUCm_kJv6EDHIq#.mp4
+
+#EXTINF:-1 tvg-id="pengabdi-seta-2-communion-2022" xui-id="55298" tvg-name="Pengabdi Seta 2: Communion (2022)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLWY4EUuTX6NBUiAGozvAabb0Z-8tZS2t6CrFmDdnRMkQ.jpg" group-title="INDONESIA™ VIP",Pengabdi Seta 2: Communion (2022)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVU3FeKvMI2Iaql_N6E7vTO9xaW7JDWQlMR0_HIUDSvVv#.mp4
+
+#EXTINF:-1 tvg-id="kupu-kupu-kertas-2024" xui-id="55299" tvg-name="Kupu Kupu Kertas (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLyWkIXZ10MfHIvGb9j1grM7KzzAcHIYgQASzkfW8mw70.jpg" group-title="INDONESIA™ VIP",Kupu Kupu Kertas (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVU3FeKvMI2Iaql_N6E7vTO9MrktW23WeBo3gicEZ_xwF#.mp4
+
+#EXTINF:-1 tvg-id="jodoh-3-bujang-2025" xui-id="55300" tvg-name="Jodoh 3 Bujang (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLFVhj0JJY1rblGvjstb4h9XOJHQ3HQRyKc19ZNzEtCDU.jpg" group-title="INDONESIA™ VIP",Jodoh 3 Bujang (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVbPiSiUSBB5Ix-ualGrB9WMqWwJpZZbby6AUV7G5lcQg#.mp4
+
+#EXTINF:-1 tvg-id="siapa-dia-2025" xui-id="55301" tvg-name="Siapa Dia (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLdHP4MFAcqNssssvyc6Rj3xbniqS3uYw-uLE2ytVLLAo.jpg" group-title="INDONESIA™ VIP",Siapa Dia (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVbPiSiUSBB5Ix-ualGrB9WPmDr06YOmjgzfyth6LB768#.mp4
+
+#EXTINF:-1 tvg-id="dilanjutkan-salah-disudahi-perih-2025" xui-id="55302" tvg-name="Dilanjutkan Salah Disudahi Perih (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL5bQiJiU4JFvOtyyM7OOxM1xQSOb7l5dV3BgUJ-G7jUQ.jpg" group-title="INDONESIA™ VIP",Dilanjutkan Salah Disudahi Perih (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVbPiSiUSBB5Ix-ualGrB9WP5p7bzbKz8lWfF0wksGi4b#.mp4
+
+#EXTINF:-1 tvg-id="cek-toko-sebelah-2-2022" xui-id="55304" tvg-name="Cek Toko Sebelah 2 (2022)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLMLf3VPNaX6eJrdKxPICCOHMA2MHLg1F8OaR9uxPaSBo.jpg" group-title="INDONESIA™ VIP",Cek Toko Sebelah 2 (2022)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVbPiSiUSBB5Ix-ualGrB9WNgXk0x7jEUKxecoH-jAocA#.mp4
+
+#EXTINF:-1 tvg-id="labinak-mereka-ada-di-antara-kita-2025" xui-id="55305" tvg-name="Labinak: Mereka Ada di Antara Kita (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLSQwMKsTzq8rlPVYmFz3JcqCkujZSQLH4RORxw5vK88o.jpg" group-title="INDONESIA™ VIP",Labinak: Mereka Ada di Antara Kita (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVbPiSiUSBB5Ix-ualGrB9WMm3RrzCNaSvvAwt6c6Kv-j#.mp4
+
+#EXTINF:-1 tvg-id="semusim-setelah-kemarau-2025" xui-id="55307" tvg-name="Semusim Setelah Kemarau (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLGJxhdi0hbjdyuuyQtMmFub0v8qIZm0MplkLVsqW0Pr4.jpg" group-title="INDONESIA™ VIP",Semusim Setelah Kemarau (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVbPiSiUSBB5Ix-ualGrB9WNG52LxN3NF7EgFe9pJ61pO#.mp4
+
+#EXTINF:-1 tvg-id="sebelum-7-hari-2025" xui-id="55308" tvg-name="Sebelum 7 Hari (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLCXCj451JX3esQMx3VJq6HGWadaw0hGdoISFYOTGq1pg.jpg" group-title="INDONESIA™ VIP",Sebelum 7 Hari (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVbPiSiUSBB5Ix-ualGrB9WPw_UceTEwP2CZcmTejORBA#.mp4
+
+#EXTINF:-1 tvg-id="modal-nekad-2024" xui-id="55310" tvg-name="Modal Nekad (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL0is990EgfdfYyfUlfwGJUJdYK1_oZlq-kxlPOBnHL-w.jpg" group-title="INDONESIA™ VIP",Modal Nekad (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAZoPnEPa5S1-QJYUDRA0w1W#.mp4
+
+#EXTINF:-1 tvg-id="the-period-of-her-2025" xui-id="55311" tvg-name="The Period of Her (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLkQApeRdLQ9UsHxkEOUvaZH-NPJgbywTvgTAm4SOrUD4.jpg" group-title="INDONESIA™ VIP",The Period of Her (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAbYr1Nz8yIyoz0f-ngyMrBP#.mp4
+
+#EXTINF:-1 tvg-id="hidup-ini-terlalu-banyak-kamu-2024" xui-id="55312" tvg-name="Hidup Ini Terlalu Banyak Kamu (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLWn1jx1yoHRz_s3LrgaiEwpwj98bofjnNbaE1mbafdSc.jpg" group-title="INDONESIA™ VIP",Hidup Ini Terlalu Banyak Kamu (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAZ_yZSX90ckvDxCsPwPiV-H#.mp4
+
+#EXTINF:-1 tvg-id="keramat-2-caruban-larang-2022" xui-id="55313" tvg-name="Keramat 2: Caruban Larang (2022)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLC0NPHl3a5CWnNvw465DxJCs0k4GR18ZUgBLxjwNi0pA.jpg" group-title="INDONESIA™ VIP",Keramat 2: Caruban Larang (2022)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAbNc_jFsqGA93Xv7GCpNc-t#.mp4
+
+#EXTINF:-1 tvg-id="jakarta-vs-everybody-2020" xui-id="55314" tvg-name="Jakarta vs Everybody (2020)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLJCknm14nRJoyJreEZJBOttkBuvJoJ02yx6TI2J39Uw8.jpg" group-title="INDONESIA™ VIP",Jakarta vs Everybody (2020)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAYCnmS2HywB3lbzRTqwHna4#.mp4
+
+#EXTINF:-1 tvg-id="renoir-2025" xui-id="55315" tvg-name="Renoir (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLR6tonlRmoF91L8jph0iMI2Od6mhByZzouqrplrFa3qM.jpg" group-title="INDONESIA™ VIP",Renoir (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAb7UL5AXi9FgCpBSW5FWrAC#.mp4
+
+#EXTINF:-1 tvg-id="perayaan-mati-rasa-2025" xui-id="55316" tvg-name="Perayaan Mati Rasa (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLrUIZzA8vh6ijoiHd1NaSjKtr3IcuSO9lCGq2ffuDH20.jpg" group-title="INDONESIA™ VIP",Perayaan Mati Rasa (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAbFw8MjnCMu0OZsOtHXQutT#.mp4
+
+#EXTINF:-1 tvg-id="women-from-rote-island-2024" xui-id="55317" tvg-name="Women from Rote Island (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLZSIjIUNcsOOR08zj6LAQi6ZwnPiMRkNckBNX0gzu_B0.jpg" group-title="INDONESIA™ VIP",Women from Rote Island (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAYUOzs5m48iAet0F-TIMY9H#.mp4
+
+#EXTINF:-1 tvg-id="berebut-jenazah-2025" xui-id="55318" tvg-name="Berebut Jenazah (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLSWyX7Rba_vdDiEU534e2CGiVaCPNrusrHKKWWUKzbys.jpg" group-title="INDONESIA™ VIP",Berebut Jenazah (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAYGj7ktRkxgGzsTLAjnhSCc#.mp4
+
+#EXTINF:-1 tvg-id="pulau-hantu-3-2012" xui-id="55319" tvg-name="Pulau Hantu 3 (2012)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLWzEE-xHUYETj112QdufdpKzMpf7MCMSVWgfcBZnKL-0.jpg" group-title="INDONESIA™ VIP",Pulau Hantu 3 (2012)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc0pJtQAWpENo7h-cW2-KAb7tmG7eKkqTAK7uZG1GqRH#.mp4
+
+#EXTINF:-1 tvg-id="almarhum-2025" xui-id="55320" tvg-name="Almarhum (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLK-0T88GZQczhxFmPr6IpDgZyv4r7kimE7cg9IReh7DU.jpg" group-title="INDONESIA™ VIP",Almarhum (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVcM9n5dpkGCqyM2D7bEPcsbjlHMnm0bev47UYTZhHDdt#.mp4
+
+#EXTINF:-1 tvg-id="ozora-penganiayaan-brutal-penguasa-jaksel-2025" xui-id="55321" tvg-name="Ozora: Penganiayaan Brutal Penguasa Jaksel (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL-OJHtcT6FG6GrM7L15BOaX4uZ0EXAPwkBsRyZttYFtE.jpg" group-title="INDONESIA™ VIP",Ozora: Penganiayaan Brutal Penguasa Jaksel (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVcM9n5dpkGCqyM2D7bEPcsZ7dXSg7ivOW7x-TYEufJi4#.mp4
+
+#EXTINF:-1 tvg-id="a-business-proposal-2025" xui-id="55323" tvg-name="A Business Proposal (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLH1eB6mjdzNhzPgQUAgym2tf9kdq2kqcFBkswDsoX0nk.jpg" group-title="INDONESIA™ VIP",A Business Proposal (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVcM9n5dpkGCqyM2D7bEPcsYJojV2XwonQz1PdQV4gEI1#.mp4
+
+#EXTINF:-1 tvg-id="khanzab-2023" xui-id="55324" tvg-name="Khanzab (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLnaZJO3pBNGLmcv6L6zSV1lGzwYT3frzYTiLX8piIOu8.jpg" group-title="INDONESIA™ VIP",Khanzab (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVcM9n5dpkGCqyM2D7bEPcsZiXp_2pHzTon0WgKukW9gZ#.mp4
+
+#EXTINF:-1 tvg-id="santet-segoro-pitu-2024" xui-id="55325" tvg-name="Santet Segoro Pitu (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLUTnv68ElEpcJiRL5Zpylmmij3Hymz-LfHxYgrd2Ydu8.jpg" group-title="INDONESIA™ VIP",Santet Segoro Pitu (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVcM9n5dpkGCqyM2D7bEPcsYAKmW-SCfoRQ4FngacD2q_#.mp4
+
+#EXTINF:-1 tvg-id="menjelang-magrib-2-2025" xui-id="55326" tvg-name="Menjelang Magrib 2 (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLpni6TOBLayMKupLTv0WWmrkOFN7ksZkNNcvnDmzId4k.jpg" group-title="INDONESIA™ VIP",Menjelang Magrib 2 (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVcM9n5dpkGCqyM2D7bEPcsZ_1uFB-o6DeH1uD7QvBE6m#.mp4
+
+#EXTINF:-1 tvg-id="pulau-hantu-2-2008" xui-id="55328" tvg-name="Pulau Hantu 2 (2008)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLjgwy8xnxGPM3tO4wSMMVH6efkKgFzgG098wbp8ywmwc.jpg" group-title="INDONESIA™ VIP",Pulau Hantu 2 (2008)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVcM9n5dpkGCqyM2D7bEPcsaZK2TYxC7z5Qe3rHR0u80r#.mp4
+
+#EXTINF:-1 tvg-id="hanna-2024-tvg-logo-http-goldenid-online-80-images-1cx9hz1tpsr6jq-dgsnhkf7daayg-jnah-5zbvtz1m5mb5g6buiwnsoocdnyisyleekkzrtnjc2de0ciltziyooeujmorpftl8vvxxy-kxw-jpg-group-title-indonesia-vip-till-then-hanna-2024" xui-id="55329" tvg-name="Till Then, Hanna! (2024)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLEeKkzrTnjC2de0ciltziyooeuJMorPfTL8vvxXy_kxw.jpg" group-title="INDONESIA™ VIP",Till Then, Hanna! (2024)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVcM9n5dpkGCqyM2D7bEPcsb_3NcxaFQ8jDHwzMliIE-v#.mp4
+
+#EXTINF:-1 tvg-id="sleep-call-2023" xui-id="55330" tvg-name="Sleep Call (2023)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyL_qtacRPtVOqNStp0YGVOJQMB_EYyfABnk1tUoDAaDE4.jpg" group-title="INDONESIA™ VIP",Sleep Call (2023)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc78xN8LyyljzJ59n-XWHExIfQo3dJ98yN_CX0i-jDAF#.mp4
+
+#EXTINF:-1 tvg-id="telepon-yang-tak-pernah-berdering-2025" xui-id="55332" tvg-name="Telepon Yang Tak Pernah Berdering (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLKZ1ywZrxeqIbCNeHMWXxIe6wY_bhFv7v8-MySre47FQ.jpg" group-title="INDONESIA™ VIP",Telepon Yang Tak Pernah Berdering (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc78xN8LyyljzJ59n-XWHExaADJEaZepawumNNEwsdbL#.mp4
+
+#EXTINF:-1 tvg-id="cocote-tonggo-2025" xui-id="55333" tvg-name="Cocote Tonggo (2025)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLKql8PWhdt5LihWJAraTX8YBctu7u-d8YfJ9_RmqzApc.jpg" group-title="INDONESIA™ VIP",Cocote Tonggo (2025)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc78xN8LyyljzJ59n-XWHEzbJcvF6SR9SntFEBruQXcO#.mp4
+
+#EXTINF:-1 tvg-id="pulau-hantu-2008" xui-id="55334" tvg-name="Pulau Hantu (2008)" tvg-logo="http://goldenid.online:80/images/1CX9HZ1TpsR6jq_dGSnHkF7DaaYG-JnaH_5zbvTz1M5mB5g6BUIWNSoocDNYisyLdaq2DJOCeYqwwVbUED7kFSGJmGwHAN3S2UTEj0zxVRk.jpg" group-title="INDONESIA™ VIP",Pulau Hantu (2008)
+#EXTGRP:INDONESIA™ VIP
+http://goldenid.online:80/play/A1ABgBjvoAWn6QaUds_gVc78xN8LyyljzJ59n-XWHEyD-wxPdWwm9DMsjPMHb1bH#.mp4
+
+#EXTINF:-1 tvg-id="auto.13.bomb.di.jakarta" group-title="VOD INDO",13 Bomb Di Jakarta
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/ezqDwxkK?download
+
+#EXTINF:-1 tvg-id="auto.hamka.siti.raham.vol.2" group-title="VOD INDO",Hamka & Siti Raham Vol. 2
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/ZQVckcfF?download
+
+#EXTINF:-1 tvg-id="auto.layangan.putus.the.movie" group-title="VOD INDO",Layangan Putus: The Movie
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/6fwxFxx9?download
+
+#EXTINF:-1 tvg-id="auto.mohon.doa.restu" group-title="VOD INDO",Mohon Doa Restu
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/fNKYLoB8?download
+
+#EXTINF:-1 tvg-id="auto.surga.di.bawah.langit" group-title="VOD INDO",Surga Di Bawah Langit
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/wbFWgdQ1?download
+
+#EXTINF:-1 tvg-id="auto.agak.laen" group-title="VOD INDO",Agak Laen
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/st9vqZYF?download
+
+#EXTINF:-1 tvg-id="auto.algrafi" group-title="VOD INDO",Algrafi
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/QXa6Czx5?download
+
+#EXTINF:-1 tvg-id="auto.ali.topan" group-title="VOD INDO",Ali Topan
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/MkWPhQ5s?download
+
+#EXTINF:-1 tvg-id="auto.ancika" group-title="VOD INDO",Ancika
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/owtfAL5s?download
+
+#EXTINF:-1 tvg-id="auto.ayo.balikan" group-title="VOD INDO",Ayo Balikan
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/VxqRRQ1B?download
+
+#EXTINF:-1 tvg-id="auto.bu.tejo.sowan.jakarta" group-title="VOD INDO",Bu Tejo Sowan Jakarta
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/tzav6YZV?download
+
+#EXTINF:-1 tvg-id="auto.cek.ombak.lagi" group-title="VOD INDO",Cek Ombak ( Lagi )
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/zUBcXqQw?download
+
+#EXTINF:-1 tvg-id="auto.demi.si.buah.hati" group-title="VOD INDO",Demi Si Buah Hati
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/c57W6uEZ?download
+
+#EXTINF:-1 tvg-id="auto.dinda" group-title="VOD INDO",Dinda
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/j1HPSh9x?download
+
+#EXTINF:-1 tvg-id="auto.kereta" group-title="VOD INDO",Kereta
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/oCpSqqah?download
+
+#EXTINF:-1 tvg-id="auto.melukis.luka" group-title="VOD INDO",Melukis Luka
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/nXDb1hSE?download
+
+#EXTINF:-1 tvg-id="auto.mukidi" group-title="VOD INDO",Mukidi
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/xDtZjqYB?download
+
+#EXTINF:-1 tvg-id="auto.pasutri.gaje" group-title="VOD INDO",Pasutri Gaje
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/6sQfgr9z?download
+
+#EXTINF:-1 tvg-id="auto.perjalanan.pembuktian.cinta" group-title="VOD INDO",Perjalanan Pembuktian Cinta
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/xvpzbndd?download
+
+#EXTINF:-1 tvg-id="auto.petualangan.sherina.2" group-title="VOD INDO",Petualangan Sherina 2
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/iLy76oSv?download
+
+#EXTINF:-1 tvg-id="auto.sujud.terakhir.bapak" group-title="VOD INDO",Sujud Terakhir Bapak
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/dwi7mgXX?download
+
+#EXTINF:-1 tvg-id="auto.titip.surat.untuk.tuhan" group-title="VOD INDO",Titip Surat Untuk Tuhan
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/845PJ3Gb?download
+
+#EXTINF:-1 tvg-id="auto.kisah.tanah.jawa.pocong.gundul" group-title="VOD INDO",Kisah Tanah Jawa: Pocong Gundul
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/xTZuUgAW?download
+
+#EXTINF:-1 tvg-id="auto.kutukan.sembilan.setan" group-title="VOD INDO",Kutukan Sembilan Setan
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/smj56rTF?download
+
+#EXTINF:-1 tvg-id="auto.losmen.melati" group-title="VOD INDO",Losmen Melati
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/zBP5ULUD?download
+
+#EXTINF:-1 tvg-id="auto.malam.para.jahanam" group-title="VOD INDO",Malam Para Jahanam
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/a9Y8CEgx?download
+
+#EXTINF:-1 tvg-id="auto.monster" group-title="VOD INDO",Monster
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/kzy3h67F?download
+
+#EXTINF:-1 tvg-id="auto.saranjana.kota.ghaib" group-title="VOD INDO",Saranjana: Kota Ghaib
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/vUGDTTXc?download
+
+#EXTINF:-1 tvg-id="auto.siksa.neraka" group-title="VOD INDO",Siksa Neraka
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/Ya2YKE7h?download
+
+#EXTINF:-1 tvg-id="auto.kereta.berdarah" group-title="VOD INDO",Kereta Berdarah
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/tVDXN7EM?download
+
+#EXTINF:-1 tvg-id="auto.kuyang" group-title="VOD INDO",Kuyang
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/BPrv72bw?download
+
+#EXTINF:-1 tvg-id="auto.pemandi.jenazah" group-title="VOD INDO",Pemandi Jenazah
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/Zb5Seo99?download
+
+#EXTINF:-1 tvg-id="auto.pemukiman.setan" group-title="VOD INDO",Pemukiman Setan
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/gjPCoSJZ?download
+
+#EXTINF:-1 tvg-id="auto.ritual.tumbal.terakhir" group-title="VOD INDO",Ritual Tumbal Terakhir
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/f9HdvnRd?download
+
+#EXTINF:-1 tvg-id="auto.sehidup.semati" group-title="VOD INDO",Sehidup Semati
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/zSNxqv5q?download
+
+#EXTINF:-1 tvg-id="auto.sinden.gaib" group-title="VOD INDO",Sinden Gaib
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/ci2qdnsA?download
+
+#EXTINF:-1 tvg-id="auto.tanduk.setan" group-title="VOD INDO",Tanduk Setan
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/ocwVztMT?download
+
+#EXTINF:-1 tvg-id="auto.trinil" group-title="VOD INDO",Trinil
+#EXTGRP:VOD INDO
+https://pixeldrain.com/api/file/gu6tTkv4?download

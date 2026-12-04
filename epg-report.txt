@@ -1,0 +1,214 @@
+Live channel cocok: 171/209  (programme: 11612)
+
+=== COCOK ===
+[100] Indosiar HD                                   -> indosiar.manual                     (Indosiar.id)
+[100] MNCTV HD                                      -> mnctv.manual                        (MNCTV.id)
+[100] GTV                                           -> gtv                                 (GTV.id)
+[100] RCTI HD                                       -> rcti.manual                         (RCTI.id)
+[100] SCTV HD                                       -> sctv.manual                         (SCTV.id)
+[100] ANTV                                          -> ANTV.id                             (ANTV.id)
+[100] i News                                        -> i-news                              (iNews.id)
+[100] MetroTV HD                                    -> metrotv.manual                      (Metro.TV.id)
+[100] TransTV (Transmedia)                          -> TransTV.id                          (TRANS.TV.id)
+[100] Trans7 (Transmedia)                           -> Trans7.id                           (Trans7.id)
+[100] CNN Indonesia                                 -> CNNIndonesia.id                     (CNN.Indonesia.id)
+[100] CNBC Indonesia                                -> CNBCIndonesia.id                    (CNBC.Indonesia.id)
+[100] TV One                                        -> tvonenews.com                       (TVOne.id)
+[100] Kompas TV                                     -> KompasTV.id                         (Kompas.TV.id)
+[100] MOJI                                          -> moji                                (Moji.id)
+[100] TVRI NASIONAL                                 -> TVRI.id                             (TVRI.id)
+[100] MDTV NET                                      -> mdtv-net                            (MDTV.id)
+[100] BERITA SATU                                   -> berita-satu                         (Berita.Satu.id)
+[ 95] RO: Digi Sport 1 FHD                          -> ro-digi-sport-1-fhd                 (Digi.Sport.1.ro)
+[ 95] RO: Digi Sport 2 FHD                          -> ro-digi-sport-2-fhd                 (Digi.Sport.2.HD.ro)
+[ 95] RO: Digi Sport 3 FHD                          -> ro-digi-sport-3-fhd                 (Digi.Sport.3.ro)
+[ 90] ESPN HD                                       -> espn-hd                             (ESPN.nl)
+[ 90] ESPN 2 FHD                                    -> espn-2-fhd                          (ESPN.2.nl)
+[100] WWE HD                                        -> wwe-hd                              (WWE.Network.us2)
+[ 95] EX-YU: Eurosport 1                            -> eurosport1.uk                       (Eurosport.1.HD.rs)
+[ 95] EX-YU: Eurosport 2                            -> eurosport2.uk                       (Eurosport.2.HD.(RS).rs)
+[100] TSN 1 FHD                                     -> tsn-1-fhd                           (TSN.1.ca2)
+[100] TSN 2 FHD                                     -> tsn-2-fhd                           (TSN.2.HD.ca2)
+[100] TSN 3 FHD                                     -> tsn-3-fhd                           (TSN.3.HD.ca2)
+[ 90] Dazn F1                                       -> dazn-f1                             (DAZN.F1.es)
+[ 85] NL: ESPN 1 FHD                                -> espn.nl                             (ESPN.nl)
+[ 95] NL: ESPN 2 FHD                                -> espn2.nl                            (ESPN.2.nl)
+[ 95] NL: ESPN 3 FHD                                -> espn3.nl                            (ESPN.3.nl)
+[ 95] NL: ESPN 4 FHD                                -> espn4.nl                            (ESPN.4.nl)
+[ 90] ITV 1                                         -> itv-1                               (ITV1.HD.uk)
+[ 95] SR: Arena Sport 1 FHD                         -> arenasport1.hr                      (Arena.Sport.1.rs)
+[ 95] SR: Arena Sport 2 FHD                         -> arenasport2.hr                      (Arena.Sport.2.rs)
+[ 95] SR: Arena Sport 3 FHD                         -> arenasport3.hr                      (Arena.Sport.3.rs)
+[ 95] SR: Arena Sport 4 FHD                         -> arenasport4.hr                      (Arena.Sport.4.rs)
+[ 95] SR: Arena Sport 5 FHD                         -> arenasport5.hr                      (Arena.Sport.5.rs)
+[ 95] SR: Arena Sport 6 FHD                         -> arenasport6.hr                      (Arena.Sport.6.rs)
+[ 95] SR: Arena Sport 7 FHD                         -> sr-arena-sport-7-fhd                (Arena.Sport.7.rs)
+[ 95] SR: Arena Sport 8 FHD                         -> sr-arena-sport-8-fhd                (Arena.Sport.8.rs)
+[ 95] SR: Arena Sport 9 FHD                         -> sr-arena-sport-9-fhd                (Arena.Sport.9.rs)
+[ 95] SR: Arena Sport 10 FHD                        -> sr-arena-sport-10-fhd               (Arena.Sport.10.rs)
+[100] Sportv 1 FHD                                  -> SporTV.br                           (São.Paulo/SP..SporTV.HD.³.br)
+[100] Sportv 2 FHD                                  -> sportv-2-fhd                        (São.Paulo/SP..SporTV.2.HD.³.br)
+[100] Sportv 3 FHD                                  -> sportv-3-fhd                        (São.Paulo/SP..SporTV.3.HD.³.br)
+[100] Tenis Channel                                 -> tenis-channel                       (Tennis.Channel.HD.us2)
+[ 90] MU TV                                         -> mu-tv                               (MUTV.HD.uk)
+[100] TYC Sport                                     -> tyc-sport                           (Canal.TyC.Sports.ar)
+[ 95] HR: Arena Sport 1 FHD                         -> hr-arena-sport-1-fhd                (Arena.Sport.1.HD.hr)
+[ 95] HR: Arena Sport 2 FHD                         -> hr-arena-sport-2-fhd                (Arena.Sport.2.HD.hr)
+[ 95] HR: Arena Sport 3 FHD                         -> hr-arena-sport-3-fhd                (Arena.Sport.3.HD.hr)
+[ 95] HR: Arena Sport 4 FHD                         -> hr-arena-sport-4-fhd                (Arena.Sport.4.HD.hr)
+[ 95] HR: Arena Sport 5 FHD                         -> hr-arena-sport-5-fhd                (Arena.Sport.5.HD.hr)
+[ 95] HR: Arena Sport 6 FHD                         -> hr-arena-sport-6-fhd                (Arena.Sport.6.HD.hr)
+[ 95] HR: Arena Sport 7 FHD                         -> hr-arena-sport-7-fhd                (Arena.Sport.7.HD.hr)
+[ 95] HR: Arena Sport 8 FHD                         -> hr-arena-sport-8-fhd                (Arena.Sport.8.HD.hr)
+[ 95] RO: PRIMA SPORT 1 HD                          -> ro-prima-sport-1-hd                 (Prima.Sport.1.HD.ro)
+[ 95] RO: PRIMA SPORT 2 HD                          -> ro-prima-sport-2-hd                 (Prima.Sport.2.HD.ro)
+[ 95] RO: PRIMA SPORT 3 HD                          -> ro-prima-sport-3-hd                 (Prima.Sport.3.ro)
+[ 95] RO: PRIMA SPORT 4 HD                          -> ro-prima-sport-4-hd                 (Prima.Sport.4.ro)
+[ 90] RMC Sport 1 FHD                               -> rmc-sport-1-fhd                     (RMC.Sport.1.fr)
+[ 90] ESPN Deportes HD                              -> espn-deportes-hd                    (ESPN.Deportes.HD.us2)
+[ 90] LFC TV                                        -> lfc-tv                              (LFCTV.rs)
+[ 90] Milan TV                                      -> milan-tv                            (Milan.TV.it)
+[100] Real Madrid TV                                -> real-madrid-tv                      (Real.Madrid.TV.id)
+[ 90] TUDN                                          -> tudn                                (TUDN.us2)
+[100] CBS Sports Network                            -> cbs-sports-network                  (CBS.Sports.Network.HD.us2)
+[100] DSTV: SuperSport Grandstand                   -> dstv-supersport-grandstand          (GRANDSTAND.za)
+[100] DSTV: SuperSport Maximo                       -> dstv-supersport-maximo              (MAXIMO.1.za)
+[100] Sky Sports F1                                 -> sky-sports-f1                       (SkySp.F1.HD.uk)
+[ 90] SPORT TV 1ⓧ FHD                               -> sporttv1.pt                         (SPORT.TV1.HD.pt)
+[ 90] SPORT TV 2ⓧ FHD                               -> sporttv2.pt                         (SPORT.TV2.HD.pt)
+[ 90] SPORT TV 3ⓧ FHD                               -> sporttv3.pt                         (SPORT.TV3.HD.pt)
+[ 90] SPORT TV 4ⓧ FHD                               -> sporttv4.pt                         (SPORT.TV4.HD.pt)
+[ 90] SPORT TV 5ⓧ FHD                               -> sporttv5.pt                         (SPORT.TV5.HD.pt)
+[100] Arena Sport 1 Premium FHD                     -> arena-sport-1-premium-fhd           (Arena.PREMIUM.1.rs)
+[100] Arena Sport 2 Premium FHD                     -> arena-sport-2-premium-fhd           (Arena.PREMIUM.2.rs)
+[100] Arena Sport 3 Premium FHD                     -> arena-sport-3-premium-fhd           (Arena.PREMIUM.3.rs)
+[100] UK: Sky Sports Arena FHD                      -> uk-sky-sports-arena-fhd             (SkySp+.uk)
+[100] UK: Sky Sports Football FHD                   -> uk-sky-sports-football-fhd          (SkySp.Fball.HD.uk)
+[100] UK: Sky Sports Main Event FHD                 -> uk-sky-sports-main-event-fhd        (SkySpMainEvHD.uk)
+[100] UK: Sky Sports Premier League FHD             -> uk-sky-sports-premier-league-fhd    (SkySp.PL.HD.uk)
+[100] Fox Sport 1                                   -> fox-sport-1                         (FS1.Fox.Sports.1.HD.us2)
+[100] Fox Sport 2                                   -> fox-sport-2                         (FS2.Fox.Sports.2.HD.us2)
+[ 95] IT: DAZN 1 FHD                                -> it-dazn-1-fhd                       (DAZN.1.it.it)
+[ 95] IT: DAZN 2 FHD                                -> it-dazn-2-fhd                       (DAZN.2.it.it)
+[ 95] DE : DAZN 1 HD                                -> de-dazn-1-hd                        (DAZN.1.de)
+[ 95] DE : DAZN 2 HD                                -> de-dazn-2-hd                        (DAZN.2.de)
+[ 95] ES: DAZN 1 FHD                                -> es-dazn-1-fhd                       (DAZN.1.es)
+[ 95] ES: DAZN 2 FHD                                -> es-dazn-2-fhd                       (DAZN.2.es)
+[ 95] ES: DAZN 3 FHD                                -> es-dazn-3-fhd                       (DAZN.3.es)
+[ 95] ES: DAZN 4 FHD                                -> es-dazn-4-fhd                       (DAZN.4.es)
+[100] CBS Sport Network                             -> cbs-sport-network                   (CBS.Sports.Network.HD.us2)
+[100] PL: Eleven Sport 1 FHD                        -> pl-eleven-sport-1-fhd               (Eleven.Sports.1.pl)
+[100] PL: Eleven Sport 2 FHD                        -> pl-eleven-sport-2-fhd               (Eleven.Sports.2.pl)
+[100] PL: Eleven Sport 3 FHD                        -> pl-eleven-sport-3-fhd               (Eleven.Sports.3.pl)
+[100] PL: Eleven Sport 4 FHD                        -> pl-eleven-sport-4-fhd               (Eleven.Sports.4.pl)
+[100] UK: Sky Sports Golf FHD                       -> uk-sky-sports-golf-fhd              (SkySp.Golf.HD.uk)
+[100] UK: Sky Sports Cricket FHD                    -> uk-sky-sports-cricket-fhd           (SkySp.Cricket.uk)
+[ 95] IT: Sky Sport Tennis FHD                      -> it-sky-sport-tennis-fhd             (Sky.Sport.Tennis.it)
+[ 95] IT: Sky Sport NBA FHD                         -> it-sky-sport-nba-fhd                (Sky.Sport.NBA.it)
+[ 95] IT: Sky Sport Arena FHD                       -> it-sky-sport-arena-fhd              (Sky.Sport.Arena.it)
+[ 95] IT: Sky Sport F1 FHD                          -> it-sky-sport-f1-fhd                 (Sky.Sport.F1.it)
+[ 95] IT: Sky Sport Max FHD                         -> it-sky-sport-max-fhd                (Sky.Sport.Max.it)
+[ 95] IT: Sky Sport MotoGP FHD                      -> it-sky-sport-motogp-fhd             (Sky.Sport.MotoGP.it)
+[ 95] IT: Sky Sport Golf FHD                        -> it-sky-sport-golf-fhd               (Sky.Sport.Golf.it)
+[ 95] IT: Sky Sport Uno FHD                         -> it-sky-sport-uno-fhd                (Sky.Sport.Uno.it)
+[ 95] CZ: NOVA SPORT 1 HD                           -> cz-nova-sport-1-hd                  (Nova.Sport.1.cz)
+[ 95] CZ: NOVA SPORT 2 HD                           -> cz-nova-sport-2-hd                  (Nova.Sport.2.cz)
+[100] USA Network East                              -> usa-network-east                    (USA.Network.HD.us2)
+[100] TNT Sports 1 FHD                              -> tnt-sports-1-fhd                    (TNT.Sports.1.HD.uk)
+[100] TNT Sports 2 FHD                              -> tnt-sports-2-fhd                    (TNT.Sports.2.HD.uk)
+[100] TNT Sports 3 FHD                              -> tnt-sports-3-fhd                    (TNT.Sports.3.HD.uk)
+[100] TNT SPORT 4 FHD                               -> tnt-sport-4-fhd                     (TNT.Sports.4.HD.uk)
+[100] TNT SPORTS ULTIMATE UHD 4K                    -> tnt-sports-ultimate-uhd-4k          (TNT.Sports.Ultimate.HD.uk)
+[ 90] Hub Premier 1                                 -> hub-premier-1                       (Hub.Premier.1.sg)
+[ 90] Hub Premier 2                                 -> hub-premier-2                       (Hub.Premier.2.sg)
+[ 90] Hub Premier 3                                 -> hub-premier-3                       (Hub.Premier.3.sg)
+[ 90] Hub Premier 4                                 -> hub-premier-4                       (Hub.Premier.4.sg)
+[100] GR: NOVA SPORT 1 FHD                          -> gr-nova-sport-1-fhd                 (Novasports1.gr)
+[100] GR: NOVA SPORT 2 FHD                          -> gr-nova-sport-2-fhd                 (Novasports2.gr)
+[100] GR: NOVA SPORT 3 FHD                          -> gr-nova-sport-3-fhd                 (Novasports3.gr)
+[100] GR: NOVA SPORT 4 FHD                          -> gr-nova-sport-4-fhd                 (Novasports4.gr)
+[100] GR: NOVA SPORT 5 FHD                          -> gr-nova-sport-5-fhd                 (Novasports5.gr)
+[100] GR: Nova SPORT 6 FHD                          -> gr-nova-sport-6-fhd                 (Novasports6.gr)
+[100] GR: Nova Sports Premier League FHD            -> gr-nova-sports-premier-league-fhd   (Novasports.Premier.League..gr)
+[100] USA Network West                              -> usa-network-west                    (USA.Network.HD.(Pacific).us2)
+[100] Spo TV 1                                      -> SPOTV                               (SPOTV.id)
+[100] Spo TV 2                                      -> spo-tv-2                            (SPOTV.2.id)
+[ 90] NBA TV                                        -> nba-tv                              (NBA.TV.HD.us2)
+[ 95] ID: Bein 1                                    -> id-bein-1                           (Bein.1.id)
+[ 95] ID: Bein 3                                    -> id-bein-3                           (Bein.3.id)
+[100] Soccer Channel                                -> SoccerChannel.Id                    (Soccer.Channel.id)
+[100] Astro Arena 1                                 -> astro-arena-1                       (Astro.Arena.my)
+[ 95] ID: Bein 2                                    -> id-bein-2                           (Bein.2.id)
+[100] SportStars 1                                  -> sportstars-1                        (Sportstars.id)
+[100] SportStars 2                                  -> sportstars-2                        (Sportstars.2.id)
+[100] Astro Badminton 1                             -> astro-badminton-1                   (Astro.Badminton.my)
+[100] Astro Badminton 2                             -> astro-badminton-2                   (Astro.Badminton.my)
+[100] TR: beIN Sport 3 FHD                          -> tr-bein-sport-3-fhd                 (beIN.SPORTS.3.tr)
+[100] Bein Sport 1 FHD                              -> bein-sport-1-fhd                    (Bein.1.id)
+[100] Bein Sport 2 FHD                              -> bein-sport-2-fhd                    (Bein.2.id)
+[100] Bein Sport 3 FHD                              -> bein-sport-3-fhd                    (Bein.3.id)
+[100] Bein Sport 1 English FHD                      -> bein-sport-1-english-fhd            (Bein.1.id)
+[100] Bein Sport 2 English FHD                      -> bein-sport-2-english-fhd            (Bein.2.id)
+[100] Bein Sport 3 English FHD                      -> bein-sport-3-english-fhd            (Bein.3.id)
+[ 95] FR: BeIN SPORTS 1 FHD                         -> fr-bein-sports-1-fhd                (beIN.SPORTS.1.fr)
+[ 95] FR: BeIN SPORTS 2 FHD                         -> fr-bein-sports-2-fhd                (beIN.SPORTS.2.fr)
+[ 95] FR: BeIN SPORTS 3 FHD                         -> fr-bein-sports-3-fhd                (beIN.SPORTS.3.fr)
+[ 90] RedBull TV                                    -> redbull-tv                          (Red.Bull.TV.cz)
+[ 90] beIN Sports USA                               -> beINSportsUSA.us@SD                 (beIN.Sports.USA.HD.us2)
+[ 90] beIN SPORTS XTRA (1080p)                      -> beINSPORTSXTRA.us@SD                (beINSportsXtra.au)
+[ 90] Golf Channel                                  -> auto.golf.channel                   (Golf.Channel.pl)
+[ 90] FOX Sports (1080p)                            -> FoxSports.us@SD                     (FOX.SPORTS.HD.tr)
+[100] Real Madrid TV English                        -> RealMadridTVEnglish.es@SD           (Real.Madrid.TV.id)
+[ 90] DW English (1080p)                            -> DWEnglish                           (DW.English.my)
+[100] CNA Singapore (1080p)                         -> CNASingapore                        (CNA.(HD).sg)
+[ 90] MQTV                                          -> MQTV.id                             (MQTV.id)
+[100] RodjaTV                                       -> rodjatv                             (Rodja.TV.id)
+[100] AL QURAN KAREEM (Makkah live)                 -> AlQuran.Kareem.id                   (Al.Quran.Al.Kareem.id)
+[100] Mentari TV                                    -> MentariTV.id                        (Mentari.TV.id)
+[100] My Kidz                                       -> MyKidz.id                           (My.Kidz.id)
+[ 90] ANIPLUS                                       -> aniplus.id                          (ANIPLUS.HD.sg)
+[ 90] Duck tv                                       -> duck-tv                             (ducktv.pl)
+[100] Nickelodeon (Maxstream)                       -> Nickelodeon.id                      (Nickelodeon.id)
+[100] Rajawali TV                                   -> rajawali-tv                         (Rajawali.TV.id)
+[100] Moonbug Kids                                  -> Moonbug                             (Moonbug.id)
+[100] Love Nature                                   -> love-nature                         (Love.Nature.id)
+
+=== BELUM COCOK (live) ===
+      TVRI World                                    [Indonesia Channels]
+      Lingkar TV                                    [Indonesia Channels]
+      RMC Sport 2 FHD                               [SPORTS™ FHD²]
+      RMC Sport 3 FHD                               [SPORTS™ FHD²]
+      DSTV: SuperSport Golf                         [SPORTS™ FHD¹]
+      DSTV: SuperSport LaLiga                       [SPORTS™ FHD¹]
+      DSTV: Supersport Premiere League              [SPORTS™ FHD¹]
+      DSTV: SuperSport Football                     [SPORTS™ FHD¹]
+      IT: DAZN 3 FHD                                [SPORTS™ FHD¹]
+      Tring Sport 1                                 [SPORTS™ FHD¹]
+      Tring Sport 2                                 [SPORTS™ FHD¹]
+      String Sport 3                                [SPORTS™ FHD¹]
+      IT: Sky Sport Serie A                         [SPORTS™ FHD¹]
+      IT: Sky Sport Football FHD                    [SPORTS™ FHD¹]
+      IT: Sky Sport Serie A                         [SPORTS™ FHD¹]
+      ARG: DirecTV Sports FHD                       [SPORTS VIP™ FHD]
+      ARG: DirecTV Sports 2 FHD                     [SPORTS VIP™ FHD]
+      TVRI Sport                                    [SPORT INDO™]
+      Voli TV                                       [SPORT INDO™]
+      TR: BEIN SERIES 1 FHD                         [BEIN SPORTS CONNECT™]
+      TR: BEIN SERIES 2 FHD                         [BEIN SPORTS CONNECT™]
+      Bein Sport 4 FHD                              [BEIN SPORTS CONNECT™]
+      TVRI Sport                                    [SPORTS]
+      beIN Sports ENG 1 (720p)                      [SPORTS]
+      beIN Sports XTRA en Espanol (1080p)           [SPORTS]
+      DAZN RINGSIDE                                 [SPORTS]
+      FIFA+                                         [SPORTS]
+      FIFA+ US                                      [SPORTS]
+      FIFA+ (English)                               [SPORTS]
+      Africa24 Sport                                [SPORTS]
+      DD Sports                                     [SPORTS]
+      Kozoom TV                                     [SPORTS]
+      American Ninja Warrior                        [SPORTS]
+      DW Español (1080p)                            [SPORTS]
+      EBS Korea Family                              [kids channels]
+      Baby Shark TV                                 [Kids Channel]
+      Real Wild                                     [PENGETAHUAN]
+      Wired 2 Fish                                  [PENGETAHUAN]
