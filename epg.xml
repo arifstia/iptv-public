@@ -25955,6 +25955,11 @@
     <desc lang="pl">Dzielny klaun poszukuje zaginionych zwierząt, które zniknęły z obrazów w muzeum.</desc>
     <category lang="pl">serial animowany</category>
   </programme>
+  <programme start="20261206194200 -0600" stop="20261206194500 -0600" channel="duck-tv">
+    <title lang="pl">Sunville</title>
+    <desc lang="pl">Codzienne życie sympatycznych mieszkańców wsi.</desc>
+    <category lang="pl">program dla dzieci</category>
+  </programme>
   <programme start="20261203203000 +0100" stop="20261203205000 +0100" channel="es-dazn-1-fhd">
     <title lang="es">DAZN 1</title>
     <desc lang="es">DAZN 1.</desc>
