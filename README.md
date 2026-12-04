@@ -28,7 +28,7 @@ Playlist utama berisi 327 entri: 209 channel live dan 118 entri film/VOD.
 
 | File | Keterangan |
 |---|---|
-| [epg.xml](epg.xml) | EPG XMLTV, 171 dari 209 channel live, sekitar 11.600 program |
+| [epg.xml](epg.xml) | EPG XMLTV, 171 dari 209 channel live, sekitar 11.900 program |
 | [playlist.epg.m3u](playlist.epg.m3u) | Playlist dengan `tvg-id` yang sudah cocok dengan EPG |
 | [epg-report.txt](epg-report.txt) | Daftar channel yang sudah dan belum mendapat jadwal |
 

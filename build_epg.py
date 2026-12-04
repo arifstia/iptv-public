@@ -13,6 +13,7 @@ Butuh:    Python 3.9+ (tanpa dependensi luar)
 """
 
 import gzip
+import json
 import os
 import re
 import sys
@@ -63,6 +64,23 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz",
     # EPG Indonesia tambahan (Trans7, TransTV, dll.)
     "https://raw.githubusercontent.com/AqFad2811/epg/main/indonesia.xml",
+]
+
+# Sumber tambahan: jadwal di-scrape langsung dari tivie.id.
+# Beberapa channel cuma terdaftar di feed publik tapi jadwalnya kosong.
+TIVIE_TARGETS = [
+    # (slug tivie, id EPG, nama tampil)
+    ("cnnindonesia", "CNNIndonesia.id", "CNN Indonesia"),
+    ("mentaritv", "MentariTV.id", "Mentari TV"),
+    ("rtv", "Rajawali.TV.id", "Rajawali TV"),
+]
+
+MAXSTREAM_TARGETS = [
+    # (site id Maxstream, id EPG, nama tampil)
+    ("0_do3tuwa9", "CNBC.Indonesia.id", "CNBC Indonesia"),
+    ("0_9km1pl2v", "Rodja.TV.id", "Rodja TV"),
+    ("0_voqn75wc", "MQTV.id", "MQTV"),
+    ("0_1qolvnju", "My.Kidz.id", "My Kidz"),
 ]
 
 # Group yang isinya film/VOD — memang nggak punya jadwal, dilewati.
@@ -503,6 +521,103 @@ def write_epg(path, channels, programmes):
         f.write('</tv>\n')
 
 
+def http_get_text(url, timeout=45):
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 EPG-builder"})
+    with urllib.request.urlopen(req, timeout=timeout) as r:
+        return r.read().decode("utf-8", "replace")
+
+
+def build_tivie_feed(dest):
+    """Ambil jadwal dari tivie.id lalu tulis sebagai feed XMLTV kecil."""
+    now = datetime.now(timezone(timedelta(hours=7)))
+    dates = [now - timedelta(days=1), now, now + timedelta(days=1)]
+    chans, programmes = [], []
+    for slug, epg_id, name in TIVIE_TARGETS:
+        chans.append({"epg_id": epg_id, "name": name, "tvg_name": "", "logo": ""})
+        seen = set()
+        for d in dates:
+            url = f"https://tivie.id/channel/{slug}/{d:%Y%m%d}"
+            try:
+                html = http_get_text(url)
+            except Exception as e:
+                log(f"  ! tivie {slug} {d:%Y%m%d}: {e}")
+                continue
+            for block in re.findall(
+                r'<script[^>]*type="application/ld\+json"[^>]*>(.*?)</script>', html, re.S
+            ):
+                try:
+                    data = json.loads(block)
+                except Exception:
+                    continue
+                for ev in data if isinstance(data, list) else [data]:
+                    if not isinstance(ev, dict) or ev.get("@type") != "BroadcastEvent":
+                        continue
+                    try:
+                        start = datetime.fromisoformat(ev["startDate"])
+                        stop = datetime.fromisoformat(ev["endDate"])
+                    except Exception:
+                        continue
+                    if (epg_id, start, stop) in seen:
+                        continue
+                    seen.add((epg_id, start, stop))
+                    info = [{"tag": "title", "text": (ev.get("name") or name).strip()}]
+                    desc = (ev.get("description") or "").strip()
+                    if desc:
+                        info.append({"tag": "desc", "text": desc})
+                    programmes.append((epg_id, start, stop, info))
+        log(f"      tivie {slug}: {sum(1 for p in programmes if p[0] == epg_id)} programme")
+    write_epg(dest, chans, programmes)
+    return dest
+
+
+def build_maxstream_feed(dest):
+    """Jadwal dari API Maxstream (CNBC Indonesia, Rodja TV, MQTV, My Kidz)."""
+    chans, programmes = [], []
+    for site_id, epg_id, name in MAXSTREAM_TARGETS:
+        chans.append({"epg_id": epg_id, "name": name, "tvg_name": "", "logo": ""})
+        url = f"https://vmp.maxstream.tv/api/v3/videos/{site_id}/schedules"
+        try:
+            data = json.loads(http_get_text(url))
+        except Exception as e:
+            log(f"  ! maxstream {name}: {e}")
+            continue
+        seen = set()
+        events = []
+        for day in data.get("data") or []:
+            for ev in day.get("metadata") or []:
+                if ev.get("parentId") not in (None, site_id):
+                    continue
+                try:
+                    # Maxstream menulis waktu WIB tapi diberi akhiran "Z".
+                    start = datetime.fromisoformat(
+                        (ev.get("startTime") or "").replace("Z", "+07:00"))
+                    stop = datetime.fromisoformat(
+                        (ev.get("endTime") or "").replace("Z", "+07:00"))
+                except Exception:
+                    continue
+                if (start, stop) in seen:
+                    continue
+                seen.add((start, stop))
+                info = [{"tag": "title", "text": (ev.get("tvProgram") or name).strip()}]
+                desc = (ev.get("description") or "").strip()
+                if desc:
+                    info.append({"tag": "desc", "text": desc})
+                events.append((start, stop, info))
+        # Beberapa channel punya dua versi jadwal yang tumpang tindih.
+        # Ambil satu urutan saja biar tidak dobel/overlap di player.
+        events.sort(key=lambda x: (x[0], x[1]))
+        last, kept = None, 0
+        for start, stop, info in events:
+            if last and start < last:
+                continue
+            programmes.append((epg_id, start, stop, info))
+            last = stop
+            kept += 1
+        log(f"      maxstream {name}: {kept} programme")
+    write_epg(dest, chans, programmes)
+    return dest
+
+
 def write_patched_playlist(src_channels, path):
     """Tulis ulang playlist dengan tvg-id yang sudah pasti cocok."""
     lines = [f'#EXTM3U x-tvg-url="{EPG_URL}"']
@@ -541,6 +656,21 @@ def main():
             local.append(fetch(url, os.path.join(CACHE_DIR, url.rsplit("/", 1)[-1])))
         except Exception as e:
             log(f"  ! skip {url}: {e}")
+
+    # Jadwal tambahan yang cuma ada di tivie.id / Maxstream.
+    for fname, builder, label in (
+        ("tivie.xml", build_tivie_feed, "tivie.id"),
+        ("maxstream.xml", build_maxstream_feed, "Maxstream"),
+    ):
+        fp = os.path.join(CACHE_DIR, fname)
+        if not (os.path.exists(fp) and time.time() - os.path.getmtime(fp) < 3600):
+            log(f"[2b/5] Ambil jadwal {label}…")
+            try:
+                builder(fp)
+            except Exception as e:
+                log(f"  ! gagal {label}: {e}")
+        if os.path.exists(fp):
+            local.append(fp)
 
     log("[3/5] Scan daftar channel EPG…")
     scanned = []

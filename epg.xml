@@ -1344,6 +1344,172 @@
     <title lang="en">Headline News</title>
     <desc lang="en">(Live) The latest top stories of the hour.</desc>
   </programme>
+  <programme start="20261204033000 +0700" stop="20261204040000 +0700" channel="CNBCIndonesia.id">
+    <title>Cuap Cuap Cuan</title>
+    <desc>Saksikan podcast yang dapat memberikan Anda banyak informasi mengenai dunia ekonomi, bisnis dan investasi dengan cara yang menyenangkan.</desc>
+  </programme>
+  <programme start="20261204040000 +0700" stop="20261204060000 +0700" channel="CNBCIndonesia.id">
+    <title>Closing Bell</title>
+    <desc>Closing Bell menyuguhkan informasi mengenai pasar keuangan satu jam sebelum penutupan bursa. Program ini juga menampilkan proyeksi pasar untuk sesi perdagangan berikutnya dengan meninjau beberapa opini dan ide pasar.</desc>
+  </programme>
+  <programme start="20261204060000 +0700" stop="20261204073000 +0700" channel="CNBCIndonesia.id">
+    <title>Evening Up</title>
+    <desc>Dalam Evening Up, redaksi CNBC Indonesia membahas secara mendalam isu-isu hangat yang sedang banyak dibicarakan.</desc>
+  </programme>
+  <programme start="20261204073000 +0700" stop="20261204080000 +0700" channel="CNBCIndonesia.id">
+    <title>Cuap Cuap Cuan</title>
+    <desc>Saksikan podcast yang dapat memberikan Anda banyak informasi mengenai dunia ekonomi, bisnis dan investasi dengan cara yang menyenangkan.</desc>
+  </programme>
+  <programme start="20261204080000 +0700" stop="20261204095000 +0700" channel="CNBCIndonesia.id">
+    <title>Squawk Box - Live</title>
+    <desc>Ikuti laporan langsung mengenai pembukaan sesi perdagangan dari BEI: Para analis pasar hadir sebagai bintang tamu dan membagikan pendapat mereka tentang perkembangan pasar.</desc>
+  </programme>
+  <programme start="20261204095000 +0700" stop="20261204103000 +0700" channel="CNBCIndonesia.id">
+    <title>Tech A Look</title>
+    <desc>Laporan Khusus CNBC Indonesia yang menyelidiki bagaimana inovasi teknologi memecahkan masalah utama dan mengubah bisnis besar.</desc>
+  </programme>
+  <programme start="20261204103000 +0700" stop="20261204110000 +0700" channel="CNBCIndonesia.id">
+    <title>Tech A Look</title>
+    <desc>Laporan Khusus CNBC Indonesia yang menyelidiki bagaimana inovasi teknologi memecahkan masalah utama dan mengubah bisnis besar.</desc>
+  </programme>
+  <programme start="20261204110000 +0700" stop="20261204113000 +0700" channel="CNBCIndonesia.id">
+    <title>Big Stories Of The Week</title>
+    <desc>CNBC Indonesia menyajikan berita terkini, riset, dan analisis mendalam seputar ekonomi, bisnis, pasar modal, bank, investasi, tech, dan ekonomi syariah.</desc>
+  </programme>
+  <programme start="20261204113000 +0700" stop="20261204120000 +0700" channel="CNBCIndonesia.id">
+    <title>Big Stories Of The Week</title>
+    <desc>CNBC Indonesia menyajikan berita terkini, riset, dan analisis mendalam seputar ekonomi, bisnis, pasar modal, bank, investasi, tech, dan ekonomi syariah.</desc>
+  </programme>
+  <programme start="20261204120000 +0700" stop="20261204140000 +0700" channel="CNBCIndonesia.id">
+    <title>Sharia Money: BPR Syariah Awards 2026 - Live</title>
+    <desc>CNBC Indonesia menyajikan berita terkini, riset, dan analisis mendalam seputar ekonomi, bisnis, pasar modal, bank, investasi, tech, dan ekonomi syariah.</desc>
+  </programme>
+  <programme start="20261204140000 +0700" stop="20261204143000 +0700" channel="CNBCIndonesia.id">
+    <title>Big Stories Of The Week</title>
+    <desc>CNBC Indonesia menyajikan berita terkini, riset, dan analisis mendalam seputar ekonomi, bisnis, pasar modal, bank, investasi, tech, dan ekonomi syariah.</desc>
+  </programme>
+  <programme start="20261204143000 +0700" stop="20261204150000 +0700" channel="CNBCIndonesia.id">
+    <title>Number's Bite</title>
+    <desc>Merupakan program unggulan CNBC Indonesia, Number's Bite menganalisis angka-angka statistik berserta dampaknya bagi perekonomian dunia.</desc>
+  </programme>
+  <programme start="20261204150000 +0700" stop="20261204170000 +0700" channel="CNBCIndonesia.id">
+    <title>Closing Bell - Live</title>
+    <desc>Closing Bell menyuguhkan informasi mengenai pasar keuangan satu jam sebelum penutupan bursa. Program ini juga menampilkan proyeksi pasar untuk sesi perdagangan berikutnya dengan meninjau beberapa opini dan ide pasar.</desc>
+  </programme>
+  <programme start="20261204170000 +0700" stop="20261204183000 +0700" channel="CNBCIndonesia.id">
+    <title>Evening Up - Live</title>
+    <desc>Dalam Evening Up, redaksi CNBC Indonesia membahas secara mendalam isu-isu hangat yang sedang banyak dibicarakan.</desc>
+  </programme>
+  <programme start="20261204183000 +0700" stop="20261204190000 +0700" channel="CNBCIndonesia.id">
+    <title>Cuap Cuap Cuan</title>
+    <desc>Saksikan podcast yang dapat memberikan Anda banyak informasi mengenai dunia ekonomi, bisnis dan investasi dengan cara yang menyenangkan.</desc>
+  </programme>
+  <programme start="20261204190000 +0700" stop="20261204210000 +0700" channel="CNBCIndonesia.id">
+    <title>Squawk Box</title>
+    <desc>Ikuti laporan langsung mengenai pembukaan sesi perdagangan dari BEI: Para analis pasar hadir sebagai bintang tamu dan membagikan pendapat mereka tentang perkembangan pasar.</desc>
+  </programme>
+  <programme start="20261204210000 +0700" stop="20261204230000 +0700" channel="CNBCIndonesia.id">
+    <title>Sharia Money: BPR Syariah Awards 2026</title>
+    <desc>CNBC Indonesia menyajikan berita terkini, riset, dan analisis mendalam seputar ekonomi, bisnis, pasar modal, bank, investasi, tech, dan ekonomi syariah.</desc>
+  </programme>
+  <programme start="20261204230000 +0700" stop="20261204233000 +0700" channel="CNBCIndonesia.id">
+    <title>Tech A Look</title>
+    <desc>Laporan Khusus CNBC Indonesia yang menyelidiki bagaimana inovasi teknologi memecahkan masalah utama dan mengubah bisnis besar.</desc>
+  </programme>
+  <programme start="20261204233000 +0700" stop="20261205000000 +0700" channel="CNBCIndonesia.id">
+    <title>Tech A Look</title>
+    <desc>Laporan Khusus CNBC Indonesia yang menyelidiki bagaimana inovasi teknologi memecahkan masalah utama dan mengubah bisnis besar.</desc>
+  </programme>
+  <programme start="20261204034500 +0700" stop="20261204041500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>Berita perkembangan terkini seputar berbagai peristiwa yang terjadi di Indonesia dan mancanegara.</desc>
+  </programme>
+  <programme start="20261204041500 +0700" stop="20261204044500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi</title>
+  </programme>
+  <programme start="20261204044500 +0700" stop="20261204053000 +0700" channel="CNNIndonesia.id">
+    <title>Gapai Kemuliaan</title>
+    <desc>Berbagai isu dan peristiwa yang dekat dengan pemirsa akan dibahas secara lugas dengan pengetahuan Islam yang penuh kesejukan.</desc>
+  </programme>
+  <programme start="20261204053000 +0700" stop="20261204063000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Pagi</title>
+  </programme>
+  <programme start="20261204063000 +0700" stop="20261204073000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia New Day</title>
+  </programme>
+  <programme start="20261204073000 +0700" stop="20261204083000 +0700" channel="CNNIndonesia.id">
+    <title>Good Morning</title>
+    <desc>Simak informasi-informasi terkini dari berbagai bidang, seperti politik, ekonomi, sosial dan budaya.</desc>
+  </programme>
+  <programme start="20261204083000 +0700" stop="20261204090000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Pagi</title>
+  </programme>
+  <programme start="20261204090000 +0700" stop="20261204093000 +0700" channel="CNNIndonesia.id">
+    <title>Lacak Kriminal</title>
+    <desc>Sajian berita hukum dan kriminal meliputi korupsi, narkoba, kronologi hingga persidangan terbaru dan terkini.</desc>
+  </programme>
+  <programme start="20261204093000 +0700" stop="20261204100000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Today</title>
+  </programme>
+  <programme start="20261204100000 +0700" stop="20261204110000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Business</title>
+  </programme>
+  <programme start="20261204110000 +0700" stop="20261204124500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Hour</title>
+  </programme>
+  <programme start="20261204124500 +0700" stop="20261204131500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia World Now</title>
+  </programme>
+  <programme start="20261204131500 +0700" stop="20261204141500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia New Day</title>
+  </programme>
+  <programme start="20261204141500 +0700" stop="20261204144500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi</title>
+  </programme>
+  <programme start="20261204144500 +0700" stop="20261204153000 +0700" channel="CNNIndonesia.id">
+    <title>Lacak Kriminal</title>
+    <desc>Sajian berita hukum dan kriminal meliputi korupsi, narkoba, kronologi hingga persidangan terbaru dan terkini.</desc>
+  </programme>
+  <programme start="20261204153000 +0700" stop="20261204160000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia World Now</title>
+  </programme>
+  <programme start="20261204160000 +0700" stop="20261204163000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>Berita perkembangan terkini seputar berbagai peristiwa yang terjadi di Indonesia dan mancanegara.</desc>
+  </programme>
+  <programme start="20261204163000 +0700" stop="20261204181500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Newsroom</title>
+  </programme>
+  <programme start="20261204181500 +0700" stop="20261204184500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi</title>
+  </programme>
+  <programme start="20261204184500 +0700" stop="20261204190000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>Berita perkembangan terkini seputar berbagai peristiwa yang terjadi di Indonesia dan mancanegara.</desc>
+  </programme>
+  <programme start="20261204190000 +0700" stop="20261204203000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Prime News</title>
+  </programme>
+  <programme start="20261204203000 +0700" stop="20261204210000 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi Malam</title>
+  </programme>
+  <programme start="20261204210000 +0700" stop="20261204214500 +0700" channel="CNNIndonesia.id">
+    <title>Lacak Kriminal</title>
+    <desc>Sajian berita hukum dan kriminal meliputi korupsi, narkoba, kronologi hingga persidangan terbaru dan terkini.</desc>
+  </programme>
+  <programme start="20261204214500 +0700" stop="20261204221500 +0700" channel="CNNIndonesia.id">
+    <title>Redaksi</title>
+  </programme>
+  <programme start="20261204221500 +0700" stop="20261204224500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia News Update</title>
+    <desc>Berita perkembangan terkini seputar berbagai peristiwa yang terjadi di Indonesia dan mancanegara.</desc>
+  </programme>
+  <programme start="20261204224500 +0700" stop="20261205000000 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Prime News</title>
+  </programme>
+  <programme start="20261205000000 +0700" stop="20261205001500 +0700" channel="CNNIndonesia.id">
+    <title>CNN Indonesia Prime News</title>
+  </programme>
   <programme start="20261204033000 +0700" stop="20261204040000 +0700" channel="DWEnglish">
     <title lang="id">The Day: News In Review</title>
   </programme>
@@ -2367,6 +2533,168 @@
   <programme start="20261206233000 +0700" stop="20261207000000 +0700" channel="KompasTV.id">
     <title lang="id">Kompas TV</title>
   </programme>
+  <programme start="20261204030000 +0700" stop="20261204040000 +0700" channel="MQTV.id">
+    <title>Menggapai Cinta Allah Buya Yahya</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204040000 +0700" stop="20261204050000 +0700" channel="MQTV.id">
+    <title>Colour Bar: Murottal Al Quran</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204050000 +0700" stop="20261204060000 +0700" channel="MQTV.id">
+    <title>Kajian Mq Pagi Kh. Abdullah Gymnastiar</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204060000 +0700" stop="20261204070000 +0700" channel="MQTV.id">
+    <title>Menggapai Cinta Allah Buya Yahya</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204070000 +0700" stop="20261204073000 +0700" channel="MQTV.id">
+    <title>Ka Amy &amp; Sahabat</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204073000 +0700" stop="20261204080000 +0700" channel="MQTV.id">
+    <title>Kopontren Daarut Tauhiid</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204080000 +0700" stop="20261204090000 +0700" channel="MQTV.id">
+    <title>Difabel Bisa Berkarya</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204090000 +0700" stop="20261204100000 +0700" channel="MQTV.id">
+    <title>Ustadz Jaga</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204100000 +0700" stop="20261204110000 +0700" channel="MQTV.id">
+    <title>Cerita Muslimah</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204110000 +0700" stop="20261204120000 +0700" channel="MQTV.id">
+    <title>Menggapai Cinta Allah Aa Gym</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204120000 +0700" stop="20261204123000 +0700" channel="MQTV.id">
+    <title>Adzan Dzuhur - Murrotal</title>
+    <desc>Kumandang adzan dan murrotal Al Quran</desc>
+  </programme>
+  <programme start="20261204123000 +0700" stop="20261204133000 +0700" channel="MQTV.id">
+    <title>Power Of Soul</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204133000 +0700" stop="20261204140000 +0700" channel="MQTV.id">
+    <title>Bunda Menjawab</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204140000 +0700" stop="20261204143000 +0700" channel="MQTV.id">
+    <title>Blocking Time Klinik Anta Syifa</title>
+    <desc>Program yang berkaitan dengan dunia kesehatan yang akan memberi alternatif informasi yang dibutuhkan masyarakat</desc>
+  </programme>
+  <programme start="20261204143000 +0700" stop="20261204150000 +0700" channel="MQTV.id">
+    <title>Smartmom</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204150000 +0700" stop="20261204153000 +0700" channel="MQTV.id">
+    <title>Kajian Singkat Aagym</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204153000 +0700" stop="20261204160000 +0700" channel="MQTV.id">
+    <title>Dzikir Al Masurot</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204160000 +0700" stop="20261204170000 +0700" channel="MQTV.id">
+    <title>Inspirasi Pendidikan</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204170000 +0700" stop="20261204180000 +0700" channel="MQTV.id">
+    <title>Berita Petang Brtv</title>
+    <desc>Program informasi terkini peristiwa-peristiwa penting terjadi di masyakat</desc>
+  </programme>
+  <programme start="20261204180000 +0700" stop="20261204190000 +0700" channel="MQTV.id">
+    <title>Adzan Maghrib: Maghrib Mengaji</title>
+    <desc>Kumandang adzan dan murrotal Al Quran</desc>
+  </programme>
+  <programme start="20261204190000 +0700" stop="20261204200000 +0700" channel="MQTV.id">
+    <title>Adzan Isya: Power Of Soul</title>
+    <desc>Kumandang adzan dan murrotal Al Quran</desc>
+  </programme>
+  <programme start="20261204200000 +0700" stop="20261204210000 +0700" channel="MQTV.id">
+    <title>Ustadz Jaga Ustadz Suherman</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204210000 +0700" stop="20261204220000 +0700" channel="MQTV.id">
+    <title>Kajian Tauhiid (Assatidz Daarut Tauhiid)</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204220000 +0700" stop="20261204223000 +0700" channel="MQTV.id">
+    <title>Murottal Al Quran</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204223000 +0700" stop="20261204233000 +0700" channel="MQTV.id">
+    <title>Menggapai Cinta Allah Aa Gym</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204233000 +0700" stop="20261205000000 +0700" channel="MQTV.id">
+    <title>Murottal Al Quran</title>
+    <desc>MQTV berfokus utama pada konten-konten dengan nuansa dan sudut pandang ke-Islaman, -dakwah, kajian, pendidikan, pengajaran Al-Quran, sosial, kesehatan dan hiburan- tetapi tetap dikemas secara menarik</desc>
+  </programme>
+  <programme start="20261204030000 +0700" stop="20261204040000 +0700" channel="MentariTV.id">
+    <title>Just for Laughs Gags</title>
+  </programme>
+  <programme start="20261204040000 +0700" stop="20261204050000 +0700" channel="MentariTV.id">
+    <title>Go Jetters</title>
+  </programme>
+  <programme start="20261204050000 +0700" stop="20261204053000 +0700" channel="MentariTV.id">
+    <title>Little Angel</title>
+  </programme>
+  <programme start="20261204053000 +0700" stop="20261204060000 +0700" channel="MentariTV.id">
+    <title>Cocomelon</title>
+  </programme>
+  <programme start="20261204060000 +0700" stop="20261204070000 +0700" channel="MentariTV.id">
+    <title>Numberblocks &amp;amp; Colourblocks</title>
+  </programme>
+  <programme start="20261204070000 +0700" stop="20261204080000 +0700" channel="MentariTV.id">
+    <title>Pinkfong &amp;amp; Friends</title>
+  </programme>
+  <programme start="20261204080000 +0700" stop="20261204093000 +0700" channel="MentariTV.id">
+    <title>Tayo The Little Bus</title>
+  </programme>
+  <programme start="20261204093000 +0700" stop="20261204110000 +0700" channel="MentariTV.id">
+    <title>Katuri</title>
+    <desc>Serial edukasi tentang empat anak ayam yang tumbuh di hutan alam di bawah kasih sayang dan kelembutan induknya.</desc>
+  </programme>
+  <programme start="20261204110000 +0700" stop="20261204130000 +0700" channel="MentariTV.id">
+    <title>Pororo The Little Penguin</title>
+  </programme>
+  <programme start="20261204130000 +0700" stop="20261204140000 +0700" channel="MentariTV.id">
+    <title>Bing</title>
+  </programme>
+  <programme start="20261204140000 +0700" stop="20261204150000 +0700" channel="MentariTV.id">
+    <title>Shuke &amp;amp; Beita</title>
+  </programme>
+  <programme start="20261204150000 +0700" stop="20261204160000 +0700" channel="MentariTV.id">
+    <title>Rainbow Bubblegem</title>
+  </programme>
+  <programme start="20261204160000 +0700" stop="20261204170000 +0700" channel="MentariTV.id">
+    <title>TianTian</title>
+  </programme>
+  <programme start="20261204170000 +0700" stop="20261204173000 +0700" channel="MentariTV.id">
+    <title>Cipung Abubu</title>
+  </programme>
+  <programme start="20261204173000 +0700" stop="20261204180000 +0700" channel="MentariTV.id">
+    <title>Bluey</title>
+  </programme>
+  <programme start="20261204180000 +0700" stop="20261204183000 +0700" channel="MentariTV.id">
+    <title>Magic 5 the Animation</title>
+  </programme>
+  <programme start="20261204183000 +0700" stop="20261204190000 +0700" channel="MentariTV.id">
+    <title>Chick &amp;#039;N Chik</title>
+  </programme>
+  <programme start="20261204200000 +0700" stop="20261204230000 +0700" channel="MentariTV.id">
+    <title>Bioskop Keluarga Indonesia</title>
+  </programme>
+  <programme start="20261204230000 +0700" stop="20261205000000 +0700" channel="MentariTV.id">
+    <title>Pokémon</title>
+  </programme>
   <programme start="20261204033100 +0700" stop="20261204040000 +0700" channel="Moonbug">
     <title lang="id">KiiYii</title>
   </programme>
@@ -2829,8 +3157,81 @@
   <programme start="20261207093000 +0700" stop="20261207100000 +0700" channel="Moonbug">
     <title lang="id">CoComelon</title>
   </programme>
-  <programme start="20261204032500 +0700" stop="20261204035000 +0700" channel="Nickelodeon.id">
-    <title lang="id">iCarly</title>
+  <programme start="20261204033000 +0700" stop="20261204040000 +0700" channel="MyKidz.id">
+    <title>Winx Club S7 - Eps. 4</title>
+    <desc>Para Winx menemukan bahwa setiap Fairy Animal punya kekuatan penting bagi keseimbangan semesta. Mereka melawan Kalshara dan Brafilius sambil menyelamatkan hewan langka dan mengungkap kekuatan terbesar Fairy Animals.</desc>
+  </programme>
+  <programme start="20261204040000 +0700" stop="20261204050000 +0700" channel="MyKidz.id">
+    <title>Highlight Sunday - Monday</title>
+    <desc>Highlight Sunday - Monday</desc>
+  </programme>
+  <programme start="20261204050000 +0700" stop="20261204053000 +0700" channel="MyKidz.id">
+    <title>Vicky and Johnny - Eps. 28</title>
+    <desc>dua anak yang bersemangat yang terlibat dalam beberapa pertandingan anak laki-laki dan perempuan.</desc>
+  </programme>
+  <programme start="20261204053000 +0700" stop="20261204060000 +0700" channel="MyKidz.id">
+    <title>Vicky and Johnny - Eps. 29</title>
+    <desc>dua anak yang bersemangat yang terlibat dalam beberapa pertandingan anak laki-laki dan perempuan.</desc>
+  </programme>
+  <programme start="20261204060000 +0700" stop="20261204063000 +0700" channel="MyKidz.id">
+    <title>Oscar Oasis - Eps. 72</title>
+    <desc>Oscar adalah seekor kadal yang hidup di padang pasir. Karena lingkungan tempat tinggalnya yang keras dan sulitnya mencari makanan dan air, Oscar bersaing dengan hewan-hewan lainnya.</desc>
+  </programme>
+  <programme start="20261204063000 +0700" stop="20261204070000 +0700" channel="MyKidz.id">
+    <title>Oscar Oasis - Eps. 73</title>
+    <desc>Oscar adalah seekor kadal yang hidup di padang pasir. Karena lingkungan tempat tinggalnya yang keras dan sulitnya mencari makanan dan air, Oscar bersaing dengan hewan-hewan lainnya.</desc>
+  </programme>
+  <programme start="20261204070000 +0700" stop="20261204073000 +0700" channel="MyKidz.id">
+    <title>GON - Eps. 11</title>
+    <desc>Dinosaurus kecil bernama Gon, punya sifat yang lucu, oportunis dan kuat. Dia membuat teman-temannya senang tapi juga sebal terhadapnya.</desc>
+  </programme>
+  <programme start="20261204073000 +0700" stop="20261204080000 +0700" channel="MyKidz.id">
+    <title>GON - Eps. 12</title>
+    <desc>Dinosaurus kecil bernama Gon, punya sifat yang lucu, oportunis dan kuat. Dia membuat teman-temannya senang tapi juga sebal terhadapnya.</desc>
+  </programme>
+  <programme start="20261204080000 +0700" stop="20261204083000 +0700" channel="MyKidz.id">
+    <title>GON - Eps. 13</title>
+    <desc>Dinosaurus kecil bernama Gon, punya sifat yang lucu, oportunis dan kuat. Dia membuat teman-temannya senang tapi juga sebal terhadapnya.</desc>
+  </programme>
+  <programme start="20261204083000 +0700" stop="20261204090000 +0700" channel="MyKidz.id">
+    <title>GON - Eps. 14</title>
+    <desc>Dinosaurus kecil bernama Gon, punya sifat yang lucu, oportunis dan kuat. Dia membuat teman-temannya senang tapi juga sebal terhadapnya.</desc>
+  </programme>
+  <programme start="20261204090000 +0700" stop="20261204093000 +0700" channel="MyKidz.id">
+    <title>GON - Eps. 15</title>
+    <desc>Dinosaurus kecil bernama Gon, punya sifat yang lucu, oportunis dan kuat. Dia membuat teman-temannya senang tapi juga sebal terhadapnya.</desc>
+  </programme>
+  <programme start="20261204093000 +0700" stop="20261204100000 +0700" channel="MyKidz.id">
+    <title>GON - Eps. 16</title>
+    <desc>Dinosaurus kecil bernama Gon, punya sifat yang lucu, oportunis dan kuat. Dia membuat teman-temannya senang tapi juga sebal terhadapnya.</desc>
+  </programme>
+  <programme start="20261204100000 +0700" stop="20261204120000 +0700" channel="MyKidz.id">
+    <title>Pororo Dragon Castle Adventure</title>
+    <desc>Penyihir misterius muncul dan berusaha menjadi raja dengan merebut &quot;Hati Naga&quot; namun Crong tidak sengaja menyerapnya. Untuk menyelamatkannya, Pororo dan teman-temannya pun siap beraksi</desc>
+  </programme>
+  <programme start="20261204120000 +0700" stop="20261204140000 +0700" channel="MyKidz.id">
+    <title>Pororo Dinosaurs Adventure</title>
+    <desc>Pesawat angkasa berbentuk  telur menculik Alo dan Krong. Pororo dan teman-temannya pergi ke pulau dinosaurus untuk menyelamatkan mereka.</desc>
+  </programme>
+  <programme start="20261204140000 +0700" stop="20261204160000 +0700" channel="MyKidz.id">
+    <title>Animals United</title>
+    <desc>Di sebuah padang rumput mengalami kekeringan saat musim kemarau. Para hewan disana pergi menyelidiki penyebab kekeringan itu.</desc>
+  </programme>
+  <programme start="20261204160000 +0700" stop="20261204180000 +0700" channel="MyKidz.id">
+    <title>Seefood</title>
+    <desc>Hiu bamboo bernama Pup melihat nelayan yang membawa pergi saudara-saudaranya. Dia lalu pergi untuk menyelamatkan mereka. Namun, sahabatnya Julius merasa khawatir dan pergi menyusulnya.</desc>
+  </programme>
+  <programme start="20261204180000 +0700" stop="20261204200000 +0700" channel="MyKidz.id">
+    <title>Ploey</title>
+    <desc>Seekor burung plover terpisah dari kawanannya karena belum bisa terbang. Dia harus berjuang melewati berbagai rintangan dalam perjalanannya mencari kawanannya.</desc>
+  </programme>
+  <programme start="20261204200000 +0700" stop="20261204220000 +0700" channel="MyKidz.id">
+    <title>Quakerz</title>
+    <desc>Ada legenda di antara bebek mandarin, suatu hari akan ada bebek terpilih yang bisa meminjam tenaga matahari. Pangeran Longway di sebuah pulau. Satu hari pulau mereka kedatangan tamu yang mengubah kehidupan mereka.</desc>
+  </programme>
+  <programme start="20261204220000 +0700" stop="20261205000000 +0700" channel="MyKidz.id">
+    <title>Monkey Business</title>
+    <desc>Edward, anak sulung dari Raja Kera, diasingkan karena ukuran tubuhnya kecil. Seraya dia bertumbuh besar, dia sadar dia bukan kera biasa. Sambil mencari jati dirinya, dia menciptakan berbagai penemuan yang hebat.</desc>
   </programme>
   <programme start="20261204035000 +0700" stop="20261204041500 +0700" channel="Nickelodeon.id">
     <title lang="id">Victorious</title>
@@ -3330,6 +3731,9 @@
   <programme start="20261207093000 +0700" stop="20261207095500 +0700" channel="Nickelodeon.id">
     <title lang="id">Henry Danger</title>
   </programme>
+  <programme start="20261207095500 +0700" stop="20261207102000 +0700" channel="Nickelodeon.id">
+    <title lang="id">The Loud House</title>
+  </programme>
   <programme start="20261204024500 +0700" stop="20261204045000 +0700" channel="RealMadridTVEnglish.es@SD">
     <title lang="id">Youth League: Real Madrid U19 vs RB Leipzig</title>
     <desc lang="id">Matchday 3 of theYouth League Real Madrid host RB Leipzig in the Estadio Alfredo Di Stefano.</desc>
@@ -3709,10 +4113,6 @@
   </programme>
   <programme start="20261206232500 +0700" stop="20261207013000 +0700" channel="SoccerChannel.Id">
     <title lang="id">Bundesliga: ELV Vs VFB (L)</title>
-  </programme>
-  <programme start="20261203173000 -0300" stop="20261203175500 -0300" channel="SporTV.br">
-    <title lang="pt">VT</title>
-    <sub-title lang="pt">Internacional x Bragantino</sub-title>
   </programme>
   <programme start="20261203175500 -0300" stop="20261203180000 -0300" channel="SporTV.br">
     <title lang="pt">Pílula Futebol Feminino: Olho Nelas</title>
@@ -5438,12 +5838,6 @@
     <category lang="sr">Košarka</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-02de9d134753485b87e8fa785847f35b.jpg?context=bWFzdGVyfHJvb3R8MjQ4MjZ8aW1hZ2UvanBlZ3xhRGt5TDJnM09TODJPVGN4TVRJeU5UYzBPVFV6TkM4MVh6QXlaR1U1WkRFek5EYzFNelE0TldJNE4yVTRabUUzT0RVNE5EZG1NelZpTG1wd1p3fDI1ZGQ2NmVhYmU0NjMwZmEzZDc2NmYzMTMwYWQ0MzliZDA1MWFmZjkwNjU3MjhiYzYxOTJjZTE4NDExNzljMzY" />
   </programme>
-  <programme start="20261203193000 +0100" stop="20261203214500 +0100" channel="arena-sport-2-premium-fhd">
-    <title lang="sr">Košarka - Euroleague: Efes - Valencia</title>
-    <desc lang="sr">Euroliga je takmičenje koje je svoj put u svet evropske košarke započelo pod nazivom Kup evropskih prvaka davne 1958. godine, a prvi trofej je osvojila ekipa ASK Rige iz tadašnjeg SSSR-a odnosno današnje Letonije. FIBA je vodila glavnu reč u ovom takmičenju sve do 2000. godine kada su klubovi preuzeli kontrolu nad takmičenjem preko svog udruženja Eurolegaue Basketball. Format takmičenja se kroz istoriju menjao te je sadržavao deo po grupama nakon kojeg su usledile eliminacije u plejofu. Pobednik ovog takmičenja se odlučuje na završnom turniru koji se naziva Final Four. Najuspešniji klubovi ovog takmičenja su Real Madrid, CSKA Moskva, Makabi Tel-Aviv, Panatinajkos, Vareze, Olimpijakos.</desc>
-    <category lang="sr">Košarka</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-d0bd9d7808a641d5bcb3f6d871ede034.jpg?context=bWFzdGVyfHJvb3R8MjgxMjB8aW1hZ2UvanBlZ3xhRFpqTDJnMlppODJPVGN4TVRJeU5UUTFORFl5TWk4MVgyUXdZbVE1WkRjNE1EaGhOalF4WkRWaVkySXpaalprT0RjeFpXUmxNRE0wTG1wd1p3fDhhMzUyMmJhZGY0YTg0YTdlNTI1YzNkYWUyYjU0NzU0NzlhNmQwMDA0Yzg4MDJmMTg0YzNlMDZmOGQ3OTVkNGQ" />
-  </programme>
   <programme start="20261203214500 +0100" stop="20261204000000 +0100" channel="arena-sport-2-premium-fhd">
     <title lang="sr">Košarka - Euroleague: Real Madrid - Barcelona</title>
     <desc lang="sr">Euroliga je takmičenje koje je svoj put u svet evropske košarke započelo pod nazivom Kup evropskih prvaka davne 1958. godine, a prvi trofej je osvojila ekipa ASK Rige iz tadašnjeg SSSR-a odnosno današnje Letonije. FIBA je vodila glavnu reč u ovom takmičenju sve do 2000. godine kada su klubovi preuzeli kontrolu nad takmičenjem preko svog udruženja Eurolegaue Basketball. Format takmičenja se kroz istoriju menjao te je sadržavao deo po grupama nakon kojeg su usledile eliminacije u plejofu. Pobednik ovog takmičenja se odlučuje na završnom turniru koji se naziva Final Four. Najuspešniji klubovi ovog takmičenja su Real Madrid, CSKA Moskva, Makabi Tel-Aviv, Panatinajkos, Vareze, Olimpijakos.</desc>
@@ -6284,12 +6678,6 @@
     <category lang="sr">Fudbal</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-80da509cd74a40c8a596aeb890c9d093.jpg?context=bWFzdGVyfHJvb3R8NzA5Njl8aW1hZ2UvanBlZ3xhRGs0TDJoaFpTODJPVGN4TVRFNE16UXhNekkzT0M4MVh6Z3daR0UxTURsalpEYzBZVFF3WXpoaE5UazJZV1ZpT0Rrd1l6bGtNRGt6TG1wd1p3fDA0OTdmYmE3ZThiYmVlYzdkNDU0ZWQ0ZjI0ZDY0ZTdhMWE5NjZhMzZhYmE0MTlkOWI1ZTI5M2IzNDhlMTI1ZGI" />
   </programme>
-  <programme start="20261203194500 +0100" stop="20261203214500 +0100" channel="arenasport2.hr">
-    <title lang="sr">Fudbal - Italijanski kup: Como - Cremonese</title>
-    <desc lang="sr">Italijanski kup svoju istoriju kroji od 1922. godine i svog prvog izdanja. Za naredni trofej ekipe sa Apeninskog poluostrva trebali su pričekati do 1936. godine kada se takmičenje opet počelo održavati i održava se svake godine. Pomalo kuriozitetan podatak je slabija posećenost stadiona u odnosu na Serie A zbog tradicije odmaranja ponajboljih igrača najjačih italijanskih ekipa.</desc>
-    <category lang="sr">Fudbal</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-f8a1ab21610542aab2bf2722e70a93e5.jpg?context=bWFzdGVyfHJvb3R8MTk0NDZ8aW1hZ2UvanBlZ3xhR1ppTDJnMFpDODJPVGN4TVRBeE5qSTVOalEzT0M4MVgyWTRZVEZoWWpJeE5qRXdOVFF5WVdGaU1tSm1NamN5TW1VM01HRTVNMlUxTG1wd1p3fDQ0MzQzZTgwYjAyZGQ4OGYyMGU2ZTY2MWVlNTk1MGE2MjViMGY0MDIzNTE4MjQ4MzFlNmQzMmQwYjhiMGIzYmY" />
-  </programme>
   <programme start="20261203214500 +0100" stop="20261203233000 +0100" channel="arenasport2.hr">
     <title lang="sr">Rukomet - EHF Liga šampiona: Sporting - Barca</title>
     <desc lang="sr">Rukometna Liga šampiona svoje začetke ima još od 1955. godine kada je takmičenje osnovano pod nazivom Kup Prvaka. Prvog pobednika smo dobili u sezoni 1956.-1957. godine, a to je bila ekipa Praga jer u toj sezoni su nastupale samo gradske selekcije. Danas se taj klub zove Dukla Prag. Sve do 1993. godine takmičenje se održalo pod tim nazivom i igralo se po kup sistemu na ispadanje. Od 1993. godine osim promene naziva u Ligu šampiiona uvedena je i grupna faza takmičenja nakon koje slede eliminacije. Grupna faza se sa godinama menjala te je uveden i Fajnal for za četiri najbolje rukometne ekipe Evrope nakon koje se dobija prvak.</desc>
@@ -7111,12 +7499,6 @@
     <desc lang="sr">Od 2021. godine ljubitelji fudbala uživaju u Ligi konferencija koju organizuje UEFA. Ideja za nju pojavila se 2015. godine, a uključuje niže rangirane timove državnih prvenstava. Kvalifikacije su podeljene u dva dela, nakon kojih u takmičenje ulaze 32 tima koji su podeljeni u osam grupa po četiri. 16 timova napreduje u osminu finala, zatim četvrtfinale, polufinale i finale.</desc>
     <category lang="sr">Fudbal</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-09268f37638d46349d2f02d7ff279c53.jpg?context=bWFzdGVyfHJvb3R8NDQxNzJ8aW1hZ2UvanBlZ3xhRGxqTDJnMk9DODJPVGN4TVRJeU5USTFPREF4TkM4MVh6QTVNalk0WmpNM05qTTRaRFEyTXpRNVpESm1NREprTjJabU1qYzVZelV6TG1wd1p3fGViNmMyOTc3NzQ5YzE3YjUzOGIyYmFiYTBhNDZkY2Y2NGM5YjI5ODMyNzYyYzhlYjU3ZmIwNDgzNDZhNTdmMWY" />
-  </programme>
-  <programme start="20261203210000 +0100" stop="20261203214500 +0100" channel="arenasport5.hr">
-    <title lang="sr">Mi živimo za košarku</title>
-    <desc lang="sr">Pođite sa nama na putovanje i saznajte nešto više o domaćim košarkaškim klubovima koji daju sve od sebe kako bi ostvarili što bolji plasman u ligama u kojima se takmiče.</desc>
-    <category lang="sr">Magazin</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-458149075d0f486ebe4b8798a571d804.jpg?context=bWFzdGVyfHJvb3R8NjY4MDJ8aW1hZ2UvanBlZ3xhRFUwTDJnMFlpODJPVGN4TVRBeE5qTXlPVEkwTmk4MVh6UTFPREUwT1RBM05XUXdaalE0Tm1WaVpUUmlPRGM1T0dFMU56RmtPREEwTG1wd1p3fDRjMGE2MmViMDM4NmEyYWVhYzg2ZTdlYWYyYzYxMWI0MTE2Y2ZhYzA0MTliMDliN2JkNjJjN2EyMjJmMmFhMzA" />
   </programme>
   <programme start="20261203214500 +0100" stop="20261203234500 +0100" channel="arenasport5.hr">
     <title lang="sr">Odbojka - Italijanska liga (M): Piacenza - Monza</title>
@@ -8408,13 +8790,6 @@
     <category lang="en">Sports</category>
     <category lang="en">Badminton</category>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/KXPET.jpg" />
-  </programme>
-  <programme start="20261203140500 -0600" stop="20261203144500 -0600" channel="auto.golf.channel">
-    <title lang="pl">1992: Wielka Gra</title>
-    <desc lang="pl">Opowieść o sukcesie Polski podczas igrzysk w Barcelonie. Biało-Czerwoni przegrali w finale z Hiszpanami 2:3, ale wracali do kraju jako bohaterowie. W filmie wystąpią m.in. członkowie srebrnej drużyny.</desc>
-    <date>2024</date>
-    <category lang="pl">film dokumentalny</category>
-    <episode-num system="onscreen">E1</episode-num>
   </programme>
   <programme start="20261203144500 -0600" stop="20261203152500 -0600" channel="auto.golf.channel">
     <title lang="pl">1992: Wielka Gra</title>
@@ -9806,10 +10181,6 @@
     <category lang="en">Action sports</category>
     <icon src="http://dtil.tmsimg.com/assets/p16782375_b_h10_ae.jpg?w=960&amp;h=540" />
   </programme>
-  <programme start="20261204015000 +0700" stop="20261204034000 +0700" channel="bein-sport-1-english-fhd">
-    <title lang="id">Real Sociedad vs Real Madrid : LaLiga 2026/27</title>
-    <desc lang="id">Real Sociedad vs Real Madrid.</desc>
-  </programme>
   <programme start="20261204034000 +0700" stop="20261204044000 +0700" channel="bein-sport-1-english-fhd">
     <title lang="id">Coppa Shell AM World Final Race : Ferrari Challenge Europe Race 2026</title>
     <desc lang="id">Coppa Shell AM World Final Race.</desc>
@@ -10116,10 +10487,6 @@
   <programme start="20261206235000 +0700" stop="20261207002500 +0700" channel="bein-sport-1-english-fhd">
     <title lang="id">Jarama : FIA European Truck Racing Championship Highlights 2026</title>
     <desc lang="id">Jarama.</desc>
-  </programme>
-  <programme start="20261204015000 +0700" stop="20261204034000 +0700" channel="bein-sport-1-fhd">
-    <title lang="id">Real Sociedad vs Real Madrid : LaLiga 2026/27</title>
-    <desc lang="id">Real Sociedad vs Real Madrid.</desc>
   </programme>
   <programme start="20261204034000 +0700" stop="20261204044000 +0700" channel="bein-sport-1-fhd">
     <title lang="id">Coppa Shell AM World Final Race : Ferrari Challenge Europe Race 2026</title>
@@ -13106,10 +13473,6 @@
     <category lang="en">Card games</category>
     <icon src="http://dtil.tmsimg.com/assets/p11340018_b_h10_ae.jpg?w=960&amp;h=540" />
   </programme>
-  <programme start="20261203210500 +0100" stop="20261203213500 +0100" channel="cz-nova-sport-1-hd">
-    <title lang="cs">DFB-Pokal Highlights</title>
-    <desc lang="cs">(3) Sestřih utkání 3. kola německého fotbalového poháru DFB-Pokal.</desc>
-  </programme>
   <programme start="20261203213500 +0100" stop="20261203223000 +0100" channel="cz-nova-sport-1-hd">
     <title lang="cs">King's Resort Events</title>
     <desc lang="cs">(48) To nejlepší z main eventu Dutch Poker Masters v King’s Resortu v Rozvadově.</desc>
@@ -14058,11 +14421,6 @@
     <title lang="de">Sendepause</title>
     <category lang="de">Verschiedenes</category>
     <icon src="https://epg-image.tvdigital.de/780x468/13135553.jpg" />
-  </programme>
-  <programme start="20261203211500 +0100" stop="20261203215000 +0100" channel="de-dazn-2-hd">
-    <title lang="de">Google Pixel Frauen-Bundesliga Highlightshow 26/27</title>
-    <category lang="de">Magazin</category>
-    <icon src="https://epg-image.hoerzu.de/780x468/359.jpg" />
   </programme>
   <programme start="20261203215000 +0100" stop="20261203234000 +0100" channel="de-dazn-2-hd">
     <title lang="de">LaLiga 26/27</title>
@@ -15683,50 +16041,6 @@
     <category lang="en">Football</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/776119_PL_Feature.png" />
     <episode-num system="onscreen">S26E64</episode-num>
-  </programme>
-  <programme start="20261203143300 -0600" stop="20261203143500 -0600" channel="duck-tv">
-    <title lang="pl">Dźwięki wokół nas</title>
-    <desc lang="pl">Świat jest pełen zabawnych, ekscytujących i dziwnych dźwięków. Liza i Ben, czarodziejskie bliźnięta, pomogą nam zidentyfikować źródła dźwięków, które słyszymy każdego dnia.</desc>
-    <category lang="pl">program dla dzieci</category>
-  </programme>
-  <programme start="20261203143500 -0600" stop="20261203143800 -0600" channel="duck-tv">
-    <title lang="pl">Zack i Ziggy</title>
-    <title lang="xx">Zack \u0026 Ziggy</title>
-    <desc lang="pl">Seria Zack \u0026 Ziggy poprzez przygody małego kujonka imieniem Zack oraz jego lojalnego psa- przyjaciela, Ziggy pozwala dzieciom przyswoić koncepcję rozmiarów.Razem mierzą, grupują i porównują.</desc>
-    <category lang="pl">serial dla dzieci</category>
-  </programme>
-  <programme start="20261203143800 -0600" stop="20261203144100 -0600" channel="duck-tv">
-    <title lang="pl">Im wyżej tym lepiej!/lub/Daj mi spojrzeć</title>
-    <desc lang="pl">Żyrafa Kiteko i surykatka Umi są przyjaciółmi. Obserwują życie maluchów. Od dzieci uczą się bardzo wiele, np. jak wykonywać codzienne obowiązki. Dzięki nim także odkrywają świat podczas wycieczek.</desc>
-    <category lang="pl">program dla dzieci</category>
-  </programme>
-  <programme start="20261203144100 -0600" stop="20261203144400 -0600" channel="duck-tv">
-    <title lang="pl">Świat zwierząt</title>
-    <title lang="xx">The World of animals</title>
-    <desc lang="pl">Dzieci poznają domowe oraz dzikie zwierzęta i dzięki temu będą mogły je rozpoznać w zoo i na wsi.</desc>
-    <category lang="pl">serial animowany</category>
-  </programme>
-  <programme start="20261203144400 -0600" stop="20261203144600 -0600" channel="duck-tv">
-    <title lang="pl">Pojazdy</title>
-    <title lang="xx">Vehicles</title>
-    <desc lang="pl">Samochody, łodzie, balony i statki kosmiczne ożywają i opowiadają małym widzom o swoich tajemnicach.</desc>
-    <category lang="pl">serial animowany</category>
-  </programme>
-  <programme start="20261203144600 -0600" stop="20261203144900 -0600" channel="duck-tv">
-    <title lang="pl">Kolorowe koło</title>
-    <desc lang="pl">Mały szczeniak używa kolorowego koła, żeby znaleźć swojego małego przyjaciela w lesie.</desc>
-    <category lang="pl">program dla dzieci</category>
-  </programme>
-  <programme start="20261203144900 -0600" stop="20261203145200 -0600" channel="duck-tv">
-    <title lang="pl">Miyu i Litto</title>
-    <title lang="xx">Miyu and Litto</title>
-    <desc lang="pl">Kolorowe koło zawsze wskaże Miyu i Litto właściwą drogę.</desc>
-    <category lang="pl">serial dla dzieci</category>
-  </programme>
-  <programme start="20261203145200 -0600" stop="20261203145500 -0600" channel="duck-tv">
-    <title lang="pl">Kolorowe koło</title>
-    <desc lang="pl">Mały szczeniak używa kolorowego koła, żeby znaleźć swojego małego przyjaciela w lesie.</desc>
-    <category lang="pl">program dla dzieci</category>
   </programme>
   <programme start="20261203145500 -0600" stop="20261203145800 -0600" channel="duck-tv">
     <title lang="pl">Mimo i Bobo</title>
@@ -25523,6 +25837,57 @@
     <desc lang="pl">Warzywa i owoce pokazują najmłodszym widzom swoją prawdziwą osobowość.</desc>
     <category lang="pl">serial animowany</category>
   </programme>
+  <programme start="20261206203600 -0600" stop="20261206203800 -0600" channel="duck-tv">
+    <title lang="pl">Teraz się bawimy</title>
+    <title lang="xx">We are playing now</title>
+    <desc lang="pl">Zabawa z tymi, których znamy najlepiej: mamą i tatą oraz dziećmi z podwórka. W programie dużo rysowania i malowania.</desc>
+    <category lang="pl">serial animowany</category>
+  </programme>
+  <programme start="20261206203800 -0600" stop="20261206204100 -0600" channel="duck-tv">
+    <title lang="pl">Jaki jest twój zawód</title>
+    <title lang="xx">What's your job?</title>
+    <desc lang="pl">W zabawny sposób prezentowane są różne rodzaje zawodów.</desc>
+    <category lang="pl">serial dla dzieci</category>
+  </programme>
+  <programme start="20261206204100 -0600" stop="20261206204400 -0600" channel="duck-tv">
+    <title lang="pl">Teraz się bawimy</title>
+    <title lang="xx">We are playing now</title>
+    <desc lang="pl">Zabawa z tymi, których znamy najlepiej: mamą i tatą oraz dziećmi z podwórka. W programie dużo rysowania i malowania.</desc>
+    <category lang="pl">serial animowany</category>
+  </programme>
+  <programme start="20261206204400 -0600" stop="20261206204600 -0600" channel="duck-tv">
+    <title lang="pl">Wstawaj</title>
+    <desc lang="pl">Wstań i ruszaj się z nami! Uroczy nauczyciele wuefu oraz ich przyjaciele pokażą Wam podstawowe ćwiczenia, dzięki którym maluchy pozostaną w formie!</desc>
+    <category lang="pl">program dla dzieci</category>
+  </programme>
+  <programme start="20261206204600 -0600" stop="20261206204900 -0600" channel="duck-tv">
+    <title lang="pl">Urocze miejsca</title>
+    <title lang="xx">Enchanting sights</title>
+    <desc lang="pl">Kolorowe kształty geometryczne kręcą się i wirują w rytmie granej w tle łagodnej muzyki.</desc>
+    <category lang="pl">serial animowany</category>
+  </programme>
+  <programme start="20261206204900 -0600" stop="20261206205100 -0600" channel="duck-tv">
+    <title lang="pl">Świat zwierząt</title>
+    <title lang="xx">The World of animals</title>
+    <desc lang="pl">Dzieci poznają domowe oraz dzikie zwierzęta i dzięki temu będą mogły je rozpoznać w zoo i na wsi.</desc>
+    <category lang="pl">serial animowany</category>
+  </programme>
+  <programme start="20261206205100 -0600" stop="20261206205300 -0600" channel="duck-tv">
+    <title lang="pl">Wstawaj</title>
+    <desc lang="pl">Wstań i ruszaj się z nami! Uroczy nauczyciele wuefu oraz ich przyjaciele pokażą Wam podstawowe ćwiczenia, dzięki którym maluchy pozostaną w formie!</desc>
+    <category lang="pl">program dla dzieci</category>
+  </programme>
+  <programme start="20261206205300 -0600" stop="20261206205500 -0600" channel="duck-tv">
+    <title lang="pl">Teraz się bawimy</title>
+    <title lang="xx">We are playing now</title>
+    <desc lang="pl">Zabawa z tymi, których znamy najlepiej: mamą i tatą oraz dziećmi z podwórka. W programie dużo rysowania i malowania.</desc>
+    <category lang="pl">serial animowany</category>
+  </programme>
+  <programme start="20261206205500 -0600" stop="20261206205900 -0600" channel="duck-tv">
+    <title lang="pl">Ding Dang Dong</title>
+    <desc lang="pl">Program prezentuje tańce z różnych części świata.</desc>
+    <category lang="pl">serial dla dzieci</category>
+  </programme>
   <programme start="20261203205000 +0100" stop="20261203231000 +0100" channel="es-dazn-1-fhd">
     <title lang="es">Premier League</title>
     <sub-title lang="es">Tottenham-Fulham</sub-title>
@@ -25954,14 +26319,6 @@
     <desc lang="es">DAZN 4.</desc>
     <date>2026</date>
     <icon src="https://cdn.sincroguia.tv/storage/49786/593_5.jpg" />
-  </programme>
-  <programme start="20261203203000 +0000" stop="20261203204400 +0000" channel="espn-2-fhd">
-    <title lang="nl">ESPN Top 25 Goals</title>
-    <desc lang="nl">De 25 mooiste goals van afgelopen week uit alle competities die op ESPN worden uitgezonden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Voetbal</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p19305883_b_v12_aa.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261203204400 +0000" stop="20261203205900 +0000" channel="espn-2-fhd">
     <title lang="nl">VriendenLoterij Eredivisie Hoogtepunten</title>
@@ -29228,14 +29585,6 @@
     <category lang="nl">Sporttalkshow</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p15826108_b_v8_ae.jpg?supportsTransparency=false" />
     <episode-num system="onscreen">E128</episode-num>
-  </programme>
-  <programme start="20261203203000 +0000" stop="20261203204400 +0000" channel="espn2.nl">
-    <title lang="nl">ESPN Top 25 Goals</title>
-    <desc lang="nl">De 25 mooiste goals van afgelopen week uit alle competities die op ESPN worden uitgezonden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Voetbal</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p19305883_b_v12_aa.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261203204400 +0000" stop="20261203205900 +0000" channel="espn2.nl">
     <title lang="nl">VriendenLoterij Eredivisie Hoogtepunten</title>
@@ -34406,15 +34755,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/7/8/16714874.jpg" />
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/8/4/1/15693148.jpg" />
   </programme>
-  <programme start="20261203190000 +0000" stop="20261203204500 +0000" channel="fr-bein-sports-3-fhd">
-    <title lang="fr">Handball : Euro féminin</title>
-    <desc lang="fr">Retransmission de matchs de l'Euro féminin de handball.</desc>
-    <category lang="fr">Handball</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/6/7/16476765.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/6/7/16476764.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/6/7/16476766.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/5/7/16476752.jpg" />
-  </programme>
   <programme start="20261203204500 +0000" stop="20261203213000 +0000" channel="fr-bein-sports-3-fhd">
     <title lang="fr">NFL Extra</title>
     <category lang="fr">Magazine sportif</category>
@@ -35066,13 +35406,6 @@
     <category lang="el">Ποδόσφαιρο</category>
     <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/12/01/a6de323c_80f0_420a_8994_ed06267cbb11_xl.jpg" />
   </programme>
-  <programme start="20261203124500 -0600" stop="20261203144500 -0600" channel="gr-nova-sport-3-fhd">
-    <title lang="el">Χάποελ Τελ Αβίβ - Αρμάνι Μιλάνο (Ζ) : EuroLeague 2026/27</title>
-    <desc lang="el">EuroLeague 2026/27. H Χάποελ (7-7), που γνώρισε την ήττα με 104-79 από τον Ολυμπιακό στην Αθήνα, και η Αρμάνι Μιλάνο (4-10), που προέρχεται από τρεις συνεχόμενες νίκες, έρχονται αντιμέτωπες για τη 15η αγωνιστική. Περιγραφή: Γ. Βαλαβάνης.</desc>
-    <date>2026</date>
-    <category lang="el">Μπάσκετ</category>
-    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/11/28/f9e97a33_0b6a_47a3_8f18_c34c6f1c185a_stb_xl.jpg" />
-  </programme>
   <programme start="20261203144500 -0600" stop="20261203164500 -0600" channel="gr-nova-sport-3-fhd">
     <title lang="el">Πάντερμπορν - Σάλκε : Bundesliga 2026/27</title>
     <desc lang="el">Bundesliga 2026/27. Το γερμανικό πρωτάθλημα της Bundesliga αποτελεί ένα από τα θεαματικότερα πρωταθλήματα της Ευρώπης και χαρακτηρίζεται από τον δυναμισμό, τα μεγάλα σκορ και τις αμφίρροπες αναμετρήσεις. Απολαύστε όλους τους αγώνες στα κανάλια Novasports!</desc>
@@ -35532,13 +35865,6 @@
     <date>2026</date>
     <category lang="el">Ποδόσφαιρο</category>
     <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/12/01/5babdc60_bd55_414d_a8dc_6ba8ece35473_xl.jpg" />
-  </programme>
-  <programme start="20261203141500 -0600" stop="20261203144500 -0600" channel="gr-nova-sport-6-fhd">
-    <title lang="el">Ο Κόσμος των Freesports : Αθλητικό Μαγκαζίνο</title>
-    <desc lang="el">Αθλητικό Μαγκαζίνο. Από το σέρφινγκ και το kitesurfing, το σκι και την χιονοσανίδα, ως τους αγώνες εντούρο και κανόε-καγιάκ, ο κόσμος των freestyle-extreme σπορ είναι κάθε εβδομάδα κοντά σας, γεμάτος ένταση και εκτοξεύοντας την αδρεναλίνη στα ύψη!</desc>
-    <category lang="el">Extreme Sports</category>
-    <category lang="el">Περιπετειώδη Σπορ</category>
-    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/05/6f0d736c-80dd-4dae-b670-4c1e6a1634eb_stb_xl.jpg" />
   </programme>
   <programme start="20261203144500 -0600" stop="20261203170000 -0600" channel="gr-nova-sport-6-fhd">
     <title lang="el">Τένις: WTA 1000 2026 : Μαϊάμι, Τελικός</title>
@@ -38497,10 +38823,6 @@
   <programme start="20261207090000 +0700" stop="20261207100000 +0700" channel="i-news">
     <title lang="id">Breaking News (L)</title>
   </programme>
-  <programme start="20261204015000 +0700" stop="20261204034000 +0700" channel="id-bein-1">
-    <title lang="id">Real Sociedad vs Real Madrid : LaLiga 2026/27</title>
-    <desc lang="id">Real Sociedad vs Real Madrid.</desc>
-  </programme>
   <programme start="20261204034000 +0700" stop="20261204044000 +0700" channel="id-bein-1">
     <title lang="id">Coppa Shell AM World Final Race : Ferrari Challenge Europe Race 2026</title>
     <desc lang="id">Coppa Shell AM World Final Race.</desc>
@@ -40037,15 +40359,6 @@
     <category lang="it">Altri Canali</category>
     <icon src="https://guidatv.sky.it/uuid/304fda0e-2bca-4e43-a450-0185e3091f91/cover?cgid=90&amp;territory=IT&amp;md5ChecksumParam=290baf03a80c7aec58d960086d34c9bc&amp;sid=535.it" />
   </programme>
-  <programme start="20261203201000 +0000" stop="20261203204000 +0000" channel="it-sky-sport-arena-fhd">
-    <title lang="it">Walter Zenga</title>
-    <desc lang="it">Reload.</desc>
-    <date>2026</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Motori</category>
-    <icon src="https://guidatv.sky.it/uuid/486ec7bc-2c08-4e86-b0ec-96b107ee3ea3/COVER_TITLE_TALL?territory=IT&amp;version=14150d40-273b-3b51-9672-bec5438e7c70&amp;w=600&amp;h=800&amp;md5ChecksumParam=b150c51c47f6fb49208c7cf68429a8e4" />
-    <episode-num system="onscreen">S1 E5</episode-num>
-  </programme>
   <programme start="20261203204000 +0000" stop="20261203211000 +0000" channel="it-sky-sport-arena-fhd">
     <title lang="it">Ep.39</title>
     <desc lang="it">Regate, grandi eventi, saloni nautici e tutto il nuovo che arriva dal mondo della cantieristica, a vela e a motore. In ogni occasione, un personaggio del mondo della nautica si racconta al pubblico.</desc>
@@ -40732,13 +41045,15 @@
     <icon src="https://guidatv.sky.it/uuid/e603e4e9-7711-48d3-a630-5a22e3062c53/cover?territory=IT&amp;md5ChecksumParam=1cf4070f6588be420749d109a8c2494f" />
     <episode-num system="onscreen">S2026 E12</episode-num>
   </programme>
-  <programme start="20261203200000 +0000" stop="20261203204000 +0000" channel="it-sky-sport-f1-fhd">
-    <title lang="it">F1 Conf. Stampa Piloti</title>
-    <desc lang="it">Comincia il weekend con le parole dei protagonisti: le aspettative dei piloti prima di infilarsi il casco e scendere in pista.</desc>
-    <date>2024</date>
+  <programme start="20261207025500 +0000" stop="20261207035500 +0000" channel="it-sky-sport-arena-fhd">
+    <title lang="it">Aces: I numeri 1 del tennis</title>
+    <sub-title lang="it">Senza Rivali</sub-title>
+    <desc lang="it">Solo 29 giocatori hanno raggiunto il numero uno del ranking ATP: da Ilie Nastase a Jannik Sinner, le generazioni che hanno fatto la storia del tennis, tra rivalità e sacrifici.</desc>
+    <date>2026</date>
+    <category lang="it">Mondo e Tendenze</category>
     <category lang="it">Sport</category>
-    <category lang="it">Motori</category>
-    <icon src="https://guidatv.sky.it/uuid/deeb270a-0b94-4c65-923d-307dd2070ff2/cover?territory=IT&amp;md5ChecksumParam=16bb5aafc154b94a92e342e5a98f565e" />
+    <icon src="https://guidatv.sky.it/uuid/84552f33-2b8b-4249-8ea5-b0752d970d0d/COVER_TITLE_TALL?territory=IT&amp;version=5dc76db0-6f70-339d-a7cb-c41867e34ded&amp;w=600&amp;h=800&amp;md5ChecksumParam=4375423d7dcc087ffb884e15409bbeca" />
+    <episode-num system="onscreen">S1 E3</episode-num>
   </programme>
   <programme start="20261203204000 +0000" stop="20261203210000 +0000" channel="it-sky-sport-f1-fhd">
     <title lang="it">F1 Paddock Live Pit Walk</title>
@@ -44553,15 +44868,6 @@
     <category lang="it">Tennis</category>
     <icon src="https://guidatv.sky.it/uuid/2fd40648-bbc5-472c-9ce5-71d595b30f02/cover?territory=IT&amp;md5ChecksumParam=9ad7a1e7a6d48b9015c2f9723bd80fb4" />
     <episode-num system="onscreen">S2026 E2</episode-num>
-  </programme>
-  <programme start="20261203184000 +0000" stop="20261203204000 +0000" channel="it-sky-sport-uno-fhd">
-    <title lang="it">Hapoel IBI Tel Aviv - Armani Olimpia Milano</title>
-    <desc lang="it">I ragazzi di coach Banchi, reduci da tre vittorie di fila in Eurolega, si mettono alla prova in Bulgaria, alla Botevgrad Arena, casa europea degli ambiziosi israeliani. Telecronaca: Solaini-Pessina.</desc>
-    <date>2026</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Basket</category>
-    <icon src="https://guidatv.sky.it/uuid/4129a998-200f-4e7b-9d7b-1f3370ecc0cb/cover?territory=IT&amp;md5ChecksumParam=c4d22707b951262d8b78dbd96bc6caaa" />
-    <episode-num system="onscreen">S2026 E54</episode-num>
   </programme>
   <programme start="20261203204000 +0000" stop="20261203220000 +0000" channel="it-sky-sport-uno-fhd">
     <title lang="it">Virtus Bologna - Partizan Belgrado</title>
@@ -50485,6 +50791,75 @@
     <desc lang="pl">Biografie postaci, które trwale zapisały się w historii niemieckiej Bundesligi. W programie m.in. wywiady z zasłużonymi piłkarzami oraz klubowymi działaczami, a także wypowiedzi ekspertów piłkarskich.</desc>
     <category lang="pl">magazyn piłkarski</category>
   </programme>
+  <programme start="20261206204000 -0600" stop="20261206210000 -0600" channel="pl-eleven-sport-4-fhd">
+    <title lang="pl">Najlepsi dryblerzy Bundesligi</title>
+    <desc lang="pl">Napastnicy mijający obrońców niczym slalomowe tyczki to nie tylko domena ligi hiszpańskiej. W historii Bundesligi także nie brakowało snajperów, którzy zasługiwali na miano czarodziejów dryblingu.</desc>
+    <category lang="pl">magazyn piłkarski</category>
+  </programme>
+  <programme start="20261204033000 +0700" stop="20261204050000 +0700" channel="rajawali-tv">
+    <title>Super Wings</title>
+    <desc>Jett yang suka bersenang-senang Jett mengantarkan paket untuk anak-anak di seluruh dunia dalam serial animasi ini. Jett bekerja sama dengan Super Wings, sekelompok pesawat yang dapat berubah menjadi robot, untuk mengatasi tantangan baru dan mengatasi masalah yang mengajarkan keterampilan pemecahan masalah dan pentingnya keanekaragaman budaya. Awak Super Wings termasuk direktur misi Jimbo, helikopter penyelamat Dizy, guru gadget Donnie, dan ahli navigator Jerome - bagian penting dari grup karena pesawat melakukan perjalanan ke 52 kota di 45 negara dalam petualangan mereka, membutuhkan seseorang yang dapat membantu navigasi .</desc>
+  </programme>
+  <programme start="20261204050000 +0700" stop="20261204093000 +0700" channel="rajawali-tv">
+    <title>Bread Barbershop</title>
+    <desc>Serial animasi dengan basic cerita antropomorfis jenis-jenis kue dan makanan-makanan ringan yang saling berhubungan. Tokoh utama dalam program ini yakni Master Bread, seorang pemangkas rambut handal di kota yang penuh dengan makanan, Ia akan melakukan make over penampilan setiap pelanggannya.</desc>
+  </programme>
+  <programme start="20261204093000 +0700" stop="20261204114500 +0700" channel="rajawali-tv">
+    <title>Adit Sopo Jarwo</title>
+    <desc>Animasi Indonesia, berisikan kisah kehidupan sehari-hari masyarakat Indonesia yang dipenuhi dengan pengetahuan, kelucuan, kisah persahabatan, serta nilai persatuan, kesatuan, dan kebudayaan. Tokoh dalam cerita ini diantaranya Adit, Adelya, Dennis, Mitha, Devi, Bang Sopo &amp;amp; Bang Jarwo, serta masih banyak lagi</desc>
+  </programme>
+  <programme start="20261204114500 +0700" stop="20261204124500 +0700" channel="rajawali-tv">
+    <title>Blox Buster</title>
+  </programme>
+  <programme start="20261204124500 +0700" stop="20261204131500 +0700" channel="rajawali-tv">
+    <title>On Fire</title>
+  </programme>
+  <programme start="20261204131500 +0700" stop="20261204151500 +0700" channel="rajawali-tv">
+    <title>SpongeBob SquarePants</title>
+  </programme>
+  <programme start="20261204151500 +0700" stop="20261204160000 +0700" channel="rajawali-tv">
+    <title>Boboiboy Galaxy</title>
+    <desc>BoBoiBoy Galaxy merupakan sebuah kisah tentang robot-robot Power Sphera yang dibuat untuk memberikan kekuasaan besar kepada pemiliknya. Namun, proyek Power Sphera akhirnya dianggap sebagai proyek yang berbahaya dan dibatalkan, sedangkan Power Sphera yang lain melarikan diri dan bersembunyi di berbagai pelosok galaksi.</desc>
+  </programme>
+  <programme start="20261204160000 +0700" stop="20261204173000 +0700" channel="rajawali-tv">
+    <title>Bread Barbershop</title>
+    <desc>Serial animasi dengan basic cerita antropomorfis jenis-jenis kue dan makanan-makanan ringan yang saling berhubungan. Tokoh utama dalam program ini yakni Master Bread, seorang pemangkas rambut handal di kota yang penuh dengan makanan, Ia akan melakukan make over penampilan setiap pelanggannya.</desc>
+  </programme>
+  <programme start="20261204173000 +0700" stop="20261204183000 +0700" channel="rajawali-tv">
+    <title>Adit Sopo Jarwo</title>
+    <desc>Animasi Indonesia, berisikan kisah kehidupan sehari-hari masyarakat Indonesia yang dipenuhi dengan pengetahuan, kelucuan, kisah persahabatan, serta nilai persatuan, kesatuan, dan kebudayaan. Tokoh dalam cerita ini diantaranya Adit, Adelya, Dennis, Mitha, Devi, Bang Sopo &amp;amp; Bang Jarwo, serta masih banyak lagi</desc>
+  </programme>
+  <programme start="20261204183000 +0700" stop="20261204203000 +0700" channel="rajawali-tv">
+    <title>SpongeBob SquarePants</title>
+  </programme>
+  <programme start="20261204203000 +0700" stop="20261204213000 +0700" channel="rajawali-tv">
+    <title>Shinbi&amp;#039;s House</title>
+    <desc>Perjalanan penuh misteri kakak beradik yang ditemani Shinbi, goblin berusia 102 tahun, di sebuah apartemen berhantu.</desc>
+  </programme>
+  <programme start="20261204213000 +0700" stop="20261204220000 +0700" channel="rajawali-tv">
+    <title>MTLB Goo!</title>
+    <desc>Sebuah program talkshow yang menghadirkan berbagai narasumber inspiratif &amp;amp; berkontribusi bagi negeri melalui apa yang mereka lakukan, serta mengedepankan kisah-kisah LUAR BIASA seseorang dengan nilai-nilai luhur bangsa Indonesia.</desc>
+  </programme>
+  <programme start="20261204220000 +0700" stop="20261204223000 +0700" channel="rajawali-tv">
+    <title>D&amp;#039;Hangout</title>
+    <desc>Waktunya recharge energi biar mood makin happy! Yuk, nimbrung bareng komunitas, ngulik hobi unik sampai games seru!</desc>
+  </programme>
+  <programme start="20261204223000 +0700" stop="20261204230000 +0700" channel="rajawali-tv">
+    <title>Lensa Indonesia Malam</title>
+    <desc>Program berita yang menghadirkan informasi terkini, rangkuman peristiwa yang terjadi dari malam hingga dini hari.</desc>
+  </programme>
+  <programme start="20261204230000 +0700" stop="20261204233000 +0700" channel="rajawali-tv">
+    <title>Ijin, Ndan!</title>
+    <desc>Laporan seputar peristiwa kriminal dengan pendekatan santai dan kontekstual. Menghadirkan fakta aktual kejahatan dari sudut pandang yang lebih dekat dengan kehidupan sehari-hari.</desc>
+  </programme>
+  <programme start="20261204233000 +0700" stop="20261205000000 +0700" channel="rajawali-tv">
+    <title>BOBA - Bombastis Banget</title>
+    <desc>Sajian video-video kejadian yang tidak biasa ataupun yang sedang viral. Video-video tersebut akan dikomentari dengan menggunakan VO (voice over) dan dikemas dengan editing yang kekinian.</desc>
+  </programme>
+  <programme start="20261205000000 +0700" stop="20261205003000 +0700" channel="rajawali-tv">
+    <title>BOBA - Bombastis Banget</title>
+    <desc>Sajian video-video kejadian yang tidak biasa ataupun yang sedang viral. Video-video tersebut akan dikomentari dengan menggunakan VO (voice over) dan dikemas dengan editing yang kekinian.</desc>
+  </programme>
   <programme start="20261204020000 +0700" stop="20261204040000 +0700" channel="rcti.manual">
     <title lang="id">Roman Picisan</title>
   </programme>
@@ -50642,16 +51017,6 @@
   </programme>
   <programme start="20261204020000 +0100" stop="20261204040000 +0100" channel="redbull-tv">
     <title lang="cs">Program Red Bull TV</title>
-  </programme>
-  <programme start="20261203200000 +0000" stop="20261203204500 +0000" channel="rmc-sport-1-fhd">
-    <title lang="fr">Les films RMC Sport</title>
-    <sub-title lang="fr">Taylor Lapilus</sub-title>
-    <desc lang="fr">Le 19 décembre 2026, Taylor Lapilus combattra pour la 30e fois de sa carrière, face à Mitch McKee. A 34 ans, il tentera de devenir le premier Français champion du PFL.</desc>
-    <category lang="fr">Documentaire</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/2/6/15187626.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/1/6/15187616.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/9/0/6/15187609.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/2/6/15187622.jpg" />
   </programme>
   <programme start="20261203204500 +0000" stop="20261203214500 +0000" channel="rmc-sport-1-fhd">
     <title lang="fr">Le Vestiaire : Spécial PFL Lyon</title>
@@ -53285,6 +53650,78 @@
     <title lang="ro">Tenis Atp</title>
     <category lang="ro">Sport</category>
   </programme>
+  <programme start="20261204033000 +0700" stop="20261204053000 +0700" channel="rodjatv">
+    <title>Sign Off</title>
+    <desc>Sign Off</desc>
+  </programme>
+  <programme start="20261204053000 +0700" stop="20261204070000 +0700" channel="rodjatv">
+    <title>Kajian Ilmiah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204070000 +0700" stop="20261204073000 +0700" channel="rodjatv">
+    <title>Fatawa</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204073000 +0700" stop="20261204080000 +0700" channel="rodjatv">
+    <title>Tilawah Al Quran terjemah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204080000 +0700" stop="20261204100000 +0700" channel="rodjatv">
+    <title>Kajian Ilmiah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204100000 +0700" stop="20261204113000 +0700" channel="rodjatv">
+    <title>Tilawah Al Quran terjemah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204113000 +0700" stop="20261204130000 +0700" channel="rodjatv">
+    <title>Khutbah dan Nasihat</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204130000 +0700" stop="20261204143000 +0700" channel="rodjatv">
+    <title>Kajian Ilmiah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204143000 +0700" stop="20261204150000 +0700" channel="rodjatv">
+    <title>Ayat Dan Tafsir Pilihan</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204150000 +0700" stop="20261204153000 +0700" channel="rodjatv">
+    <title>Qola Rasul</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204153000 +0700" stop="20261204163000 +0700" channel="rodjatv">
+    <title>Untaian Mutiara Nasihat</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204163000 +0700" stop="20261204173000 +0700" channel="rodjatv">
+    <title>Kajian Ilmiah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204173000 +0700" stop="20261204183000 +0700" channel="rodjatv">
+    <title>Tilawah Al Quran terjemah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204183000 +0700" stop="20261204193000 +0700" channel="rodjatv">
+    <title>Kajian Ilmiah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204193000 +0700" stop="20261204200000 +0700" channel="rodjatv">
+    <title>Qola Rasul</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204200000 +0700" stop="20261204220000 +0700" channel="rodjatv">
+    <title>Kajian Ilmiah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204220000 +0700" stop="20261204233000 +0700" channel="rodjatv">
+    <title>Kajian Ilmiah</title>
+    <desc>Rodja TV hadir sebagai saluran tilawah Al-Qur’an dan kajian Islam ilmiah, berfokus pada penyajian ceramah, tilawah (bacaan Al-Qur’an), kajian agama, dan pembahasan seputar aqidah, fiqh, hadits, serta aspek kehidupan Islami.</desc>
+  </programme>
+  <programme start="20261204233000 +0700" stop="20261205013000 +0700" channel="rodjatv">
+    <title>Sign Off</title>
+    <desc>Sign Off</desc>
+  </programme>
   <programme start="20261204030000 +0700" stop="20261204050000 +0700" channel="sctv.manual">
     <title lang="id">Pacar Baru Ternyata Pacar Kakak</title>
   </programme>
@@ -53446,14 +53883,6 @@
   </programme>
   <programme start="20261207080000 +0700" stop="20261207100000 +0700" channel="sctv.manual">
     <title lang="id">SCTV</title>
-  </programme>
-  <programme start="20261203202000 +0000" stop="20261203205500 +0000" channel="sky-sports-f1">
-    <title lang="en">F1 Drivers' Press Conference</title>
-    <desc lang="en">Ahead of the season-ending Abu Dhabi Grand Prix, the drivers sit down to answer questions from the world's media.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Motor Sports</category>
-    <icon src="https://images.metadata.sky.com/pd-image/3d08297c-7504-4b4b-a688-1d73fd9e754e/16-9" />
-    <episode-num system="xmltv_ns">.42.</episode-num>
   </programme>
   <programme start="20261203205500 +0000" stop="20261203213500 +0000" channel="sky-sports-f1">
     <title lang="en">F1 Paddock Uncut: Abu Dhabi</title>
@@ -55215,12 +55644,6 @@
     <title lang="pt">Pausa na programação</title>
     <category lang="pt">Variedades</category>
     <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI.pt" />
-  </programme>
-  <programme start="20261203195000 +0000" stop="20261203204500 +0000" channel="sporttv4.pt">
-    <title lang="pt">MotoGP Highlights</title>
-    <date>2026</date>
-    <category lang="pt">Motociclismo</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Faa4408f2f4834f95a7f16e30d65f65f3&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI.pt" />
   </programme>
   <programme start="20261203204500 +0000" stop="20261203215900 +0000" channel="sporttv4.pt">
     <title lang="pt">Campeonato do Mundo de BTT - Madrid - Qualificação 1</title>
@@ -63110,14 +63533,6 @@
     <category lang="en">American Football</category>
     <icon src="https://images.metadata.sky.com/pd-image/39596e73-2841-42f0-b369-acaba1298a03/16-9" />
     <episode-num system="xmltv_ns">.12.</episode-num>
-  </programme>
-  <programme start="20261203203000 +0000" stop="20261203204500 +0000" channel="uk-sky-sports-football-fhd">
-    <title lang="en">EFL 26/27: West Ham v Stoke City</title>
-    <desc lang="en">West Ham play host to Stoke City at the London Stadium in the Sky Bet Championship. (28.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <icon src="https://images.metadata.sky.com/pd-image/6760afc8-f132-4f49-b092-5449100f8d6e/16-9" />
-    <episode-num system="onscreen">11</episode-num>
   </programme>
   <programme start="20261203204500 +0000" stop="20261203210000 +0000" channel="uk-sky-sports-football-fhd">
     <title lang="en">EFL 26/27: Wrexham v Portsmouth</title>
