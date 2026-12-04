@@ -902,10 +902,6 @@
   <programme start="20261206220000 +0700" stop="20261207000000 +0700" channel="AlQuran.Kareem.id">
     <title lang="id">Live From Mekkah</title>
   </programme>
-  <programme start="20261204030000 +0800" stop="20261204040000 +0800" channel="CNASingapore">
-    <title lang="en">Limitless S2</title>
-    <desc lang="en">Following a family legacy, 15-year-old Leomhar Lobrido fights his way from Bago City to an international boxing tournament in Jordan, carrying the hopes and history of his late mum and country.</desc>
-  </programme>
   <programme start="20261204040000 +0800" stop="20261204050000 +0800" channel="CNASingapore">
     <title lang="en">Asia Tonight</title>
     <desc lang="en">News and views from around the region, delivered with uniquely Asian perspectives.</desc>
@@ -1329,13 +1325,6 @@
   <programme start="20261206230000 +0800" stop="20261206230300 +0800" channel="CNASingapore">
     <title lang="en">Headline News</title>
     <desc lang="en">(Live) The latest top stories of the hour.</desc>
-  </programme>
-  <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="DWEnglish">
-    <title lang="en">Focus on Europe</title>
-    <desc lang="en">What drives people in Europe? How do Europeans lead their lives? What are their views, hopes and fears? Focus on Europe provides the answers: up close, exciting and balanced.</desc>
-    <category lang="en">News</category>
-    <category lang="en">Magazine</category>
-    <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000317X373588.jpg" />
   </programme>
   <programme start="20261203200000 +0000" stop="20261203203000 +0000" channel="DWEnglish">
     <title lang="en">DW News</title>
@@ -2597,9 +2586,6 @@
     <category lang="en">Others (TV Shows)</category>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/10000317X424706.jpg" />
   </programme>
-  <programme start="20261203220000 +0300" stop="20261203230000 +0300" channel="FoxSports.us@SD">
-    <title lang="tr">Gece Yarısı</title>
-  </programme>
   <programme start="20261203230000 +0300" stop="20261204000000 +0300" channel="FoxSports.us@SD">
     <title lang="tr">Gece Yarısı</title>
   </programme>
@@ -2903,9 +2889,6 @@
   <programme start="20261205230000 +0300" stop="20261206000000 +0300" channel="FoxSports.us@SD">
     <title lang="tr">Çevre Kontrolü</title>
   </programme>
-  <programme start="20261204023000 +0700" stop="20261204030000 +0700" channel="KompasTV.id">
-    <title lang="id">Jurnal Merah Putih</title>
-  </programme>
   <programme start="20261204030000 +0700" stop="20261204040000 +0700" channel="KompasTV.id">
     <title lang="id">Kalam Hati</title>
   </programme>
@@ -3109,9 +3092,6 @@
   </programme>
   <programme start="20261206233000 +0700" stop="20261207000000 +0700" channel="KompasTV.id">
     <title lang="id">Kompas TV</title>
-  </programme>
-  <programme start="20261204022900 +0700" stop="20261204030000 +0700" channel="Moonbug">
-    <title lang="id">The Sharksons</title>
   </programme>
   <programme start="20261204030000 +0700" stop="20261204033100 +0700" channel="Moonbug">
     <title lang="id">KiiYii</title>
@@ -3526,9 +3506,6 @@
   </programme>
   <programme start="20261206234500 +0700" stop="20261207000600 +0700" channel="Moonbug">
     <title lang="id">T-Rex Ranch</title>
-  </programme>
-  <programme start="20261204023500 +0700" stop="20261204030000 +0700" channel="Nickelodeon.id">
-    <title lang="id">Danger Force</title>
   </programme>
   <programme start="20261204030000 +0700" stop="20261204032500 +0700" channel="Nickelodeon.id">
     <title lang="id">iCarly</title>
@@ -4324,10 +4301,6 @@
   <programme start="20261206232500 +0700" stop="20261207013000 +0700" channel="SoccerChannel.Id">
     <title lang="id">Bundesliga: ELV Vs VFB (L)</title>
   </programme>
-  <programme start="20261203163000 -0300" stop="20261203170000 -0300" channel="SporTV.br">
-    <title lang="pt">VT</title>
-    <sub-title lang="pt">Vitória x Santos</sub-title>
-  </programme>
   <programme start="20261203170000 -0300" stop="20261203173000 -0300" channel="SporTV.br">
     <title lang="pt">VT</title>
     <sub-title lang="pt">Fluminense x Cruzeiro</sub-title>
@@ -4933,10 +4906,6 @@
   <programme start="20261206220000 +0700" stop="20261207000000 +0700" channel="TransTV.id">
     <title lang="id">Bioskop Trans TV</title>
     <icon src="https://thumbor.prod.vidiocdn.com/SC_eckbE3BOyQ_fqIHd_Ob8pKvU=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/tv_program/thumbnail/543/94c2f3.png" />
-  </programme>
-  <programme start="20261204033000 +0800" stop="20261204040000 +0800" channel="aniplus.id">
-    <title lang="en">Sacrificial Princess and the King of Beasts</title>
-    <desc lang="en">Sariphi struggles with her first task as the queen's representative due to the Queen of Sabre, Karkala's interference. Just then, the Fourth Princess, Tetra, appears with a solution.</desc>
   </programme>
   <programme start="20261204040000 +0800" stop="20261204043000 +0800" channel="aniplus.id">
     <title lang="en">Tune In to the Midnight Heart</title>
@@ -6872,12 +6841,6 @@
     <category lang="sr">Hokej na ledu</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-87c52c7343b647f08611286c57200db9.jpg?context=bWFzdGVyfHJvb3R8NTE5Mzd8aW1hZ2UvanBlZ3xhRFExTDJnMk9DODJPVGN4TVRJeU5USXlOVEkwTmk4MVh6ZzNZelV5WXpjek5ETmlOalEzWmpBNE5qRXhNamcyWXpVM01qQXdaR0k1TG1wd1p3fDNiNWYwMTVhZDkwMzg1MjE0YTBmNjIwNWVkMDZmODE1YzYwOGVjNTMyYzdlZTBlNjY4ZTY1ZTZhMjJiZDhhZmI" />
   </programme>
-  <programme start="20261203200000 +0100" stop="20261203210000 +0100" channel="arenasport3.hr">
-    <title lang="sr">Pregled Bundeslige</title>
-    <desc lang="sr">Uz sve ono što nam je Nemačka podarila kroz istoriju ponosno stoji i Bundesliga. Najviši rang fudbalskog takmičenja osnovanog 1963. godine broji 18 ekipa koje svakog avgusta kreću u trku za popularnim tanjirom. Najviše puta ga je osvajao minhenski Bajern, čak 33 puta. Kultura navijanja, pune tribine i vrhunski fudbal je ono što krasi Bundesligu od njenih početaka, pa sve do danas.</desc>
-    <category lang="sr">Fudbal</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-3537b7da599248b1926bf89fb696c2e7.jpg?context=bWFzdGVyfHJvb3R8MjEzNzl8aW1hZ2UvanBlZ3xhRE16TDJnM01DODJPVGN4TVRFeU16TTRNak13TWk4MVh6TTFNemRpTjJSaE5UazVNalE0WWpFNU1qWmlaamc1Wm1JMk9UWmpNbVUzTG1wd1p3fGVmODNjNWI2ZjNkMmVmMzIwY2M5ZTM1MjAwNWFkNjllMTJjMmJiZTk1ZDAyZTMzMmRlNGYxMDliZGE2MmI5MzY" />
-  </programme>
   <programme start="20261203210000 +0100" stop="20261203230000 +0100" channel="arenasport3.hr">
     <title lang="sr">Rukomet - Evropsko prvenstvo (ž): Mađarska - Crna Gora</title>
     <desc lang="sr">Evropsko, rukometno prvenstvo u ženskoj konkurenciji igra se od 1994. godine i isto kao i ovo takmičenje za muškarce, igra se na svake dve godine. Takmičenje se održava u organizaciji Evropske rukometne federacije. Pored nadmetanja za osvajanje titule prvaka Evrope, ovo prvenstvo služi i kao kvalifikacioni turnir za Letnje olimpijske igre i za Svetsko prvenstvo.</desc>
@@ -7436,12 +7399,6 @@
     <category lang="sr">Fudbal</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-09268f37638d46349d2f02d7ff279c53.jpg?context=bWFzdGVyfHJvb3R8NDQxNzJ8aW1hZ2UvanBlZ3xhRGxqTDJnMk9DODJPVGN4TVRJeU5USTFPREF4TkM4MVh6QTVNalk0WmpNM05qTTRaRFEyTXpRNVpESm1NREprTjJabU1qYzVZelV6TG1wd1p3fGViNmMyOTc3NzQ5YzE3YjUzOGIyYmFiYTBhNDZkY2Y2NGM5YjI5ODMyNzYyYzhlYjU3ZmIwNDgzNDZhNTdmMWY" />
   </programme>
-  <programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="arenasport5.hr">
-    <title lang="sr">Košarka - Grčka liga: PAOK - Aris</title>
-    <desc lang="sr">Pratite prenose Grčke lige, prestižnog takmičenja čije je prvo izdanje održano u sezoni 1927/1928. Takmičenje svake sezone okuplja 12 klubova, a ubedljivo najuspešnija ekipa od osnivanja lige je Panatinaikos.</desc>
-    <category lang="sr">Košarka</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-76a3f01b997a4715ab03860efb28535b.jpg?context=bWFzdGVyfHJvb3R8MzEzNTR8aW1hZ2UvanBlZ3xhRFU1TDJnM1lTODJPVGN4TVRFeU16WTNOekl4TkM4MVh6YzJZVE5tTURGaU9UazNZVFEzTVRWaFlqQXpPRFl3WldaaU1qZzFNelZpTG1wd1p3fGQ4OWE5YWRmNWE5NzRmZDMwYzllYWYzODNiNmFiMDczNjUyN2JkNTdhNzE1Mjg0Nzg5ZjJiNTBhMTM0OGU2OGI" />
-  </programme>
   <programme start="20261203210000 +0100" stop="20261203214500 +0100" channel="arenasport5.hr">
     <title lang="sr">Mi živimo za košarku</title>
     <desc lang="sr">Pođite sa nama na putovanje i saznajte nešto više o domaćim košarkaškim klubovima koji daju sve od sebe kako bi ostvarili što bolji plasman u ligama u kojima se takmiče.</desc>
@@ -7675,12 +7632,6 @@
     <desc lang="sr">Takmičenje najvišeg ranga klupske košarke u Francuskoj naziva se LNB Pro A. Liga je osnovana 1921. godine koja je kroz istoriju više puta menjala svoj naziv. U ligi se takmiči 18 ekipa koje u regularnom delu sezone međusobno odigraju po dve utakmice. Nakon 34 odigrana kola osam najboljih ekipa ulazi u plej of i borbu za titulu prvaka Francuske. Ekipa sa najviše osvojenih titula je ASVEL.</desc>
     <category lang="sr">Košarka</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-45504bc820df4856b957baef7246d498.jpg?context=bWFzdGVyfHJvb3R8MTYyNTR8aW1hZ2UvanBlZ3xhR1F6TDJnM05TODJPVGN4TVRJeU5UWXhPRFEyTWk4MVh6UTFOVEEwWW1NNE1qQmtaalE0TlRaaU9UVTNZbUZsWmpjeU5EWmtORGs0TG1wd1p3fDU5YTJkODY0ZjA5OTMwOTAxNTljMGQ1N2IyZmM4ZjU5NDlkNDI5Yjg1OTBmYTMwMWY4OTgyYjYzYWY4MTBmMjI" />
-  </programme>
-  <programme start="20261203193000 +0100" stop="20261203210000 +0100" channel="arenasport6.hr">
-    <title lang="sr">Umetničko klizanje: ISU GP NHK Trophy: Muškarci - slobodni program</title>
-    <desc lang="sr">ISU Grand Prix serija je međunarodnih natjecanja umjetničkog klizanja koje organizira Međunarodni klizački savez. Natjecanje je oformljeno 1995. godine spajanjem već postojećih natjecanja. Trenutačno Grand Prix broji sedam natjecanja po cijelome svijetu. Posljednje natjecanje je velika završnica u kojoj pravo nastupa imaju samo šest najboljih natjecatelja s prijašnjih šest natjecanja sezone. Lokacija završnice mijenja se svake godine. Medalje najboljima dijele se u četiri discipline, a one su individualni muški i ženski program te parovi i ples.</desc>
-    <category lang="sr">Umetničko klizanje</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-48422560d95e4939acdd89a3607a68f9.jpg?context=bWFzdGVyfHJvb3R8NTAwNzF8aW1hZ2UvanBlZ3xhREk0TDJnMlpDODJPVGN4TVRBeU1URTNPRGt4TUM4MVh6UTROREl5TlRZd1pEazFaVFE1TXpsaFkyUmtPRGxoTXpZd04yRTJPR1k1TG1wd1p3fDg4YTc0MjAyMjZmY2ZmMDY2ZGNkOTIyNzMzNTA1MDJjZmVjMTk0Mjk1NmI2MjRjOTBlZjhlYjgwNjZjZjFjYWU" />
   </programme>
   <programme start="20261203210000 +0100" stop="20261203213000 +0100" channel="arenasport6.hr">
     <title lang="sr">Buduće zvezde Arene</title>
@@ -11513,10 +11464,6 @@
     <desc lang="id">Nonton streaming pertandingan seru Athletic Club vs Real Madrid - LaLiga. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/K_FAjVZs17Jb9_IIOIkVZ9YXpLA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479011/d11f81.jpg" />
   </programme>
-  <programme start="20261204010000 +0700" stop="20261204030000 +0700" channel="bein-sport-3-english-fhd">
-    <title lang="id">Raja CA vs ASKO Kara : TotalEnergies CAF Confederation Cup 2026/27</title>
-    <desc lang="id">Raja CA vs ASKO Kara.</desc>
-  </programme>
   <programme start="20261204030000 +0700" stop="20261204050000 +0700" channel="bein-sport-3-english-fhd">
     <title lang="id">Dinamo Zagreb vs Leverkusen - MD5 : UEFA Europa League 2026/27</title>
     <desc lang="id">Dinamo Zagreb vs Leverkusen - MD5.</desc>
@@ -11759,10 +11706,6 @@
     <title lang="id">Trabzonspor vs Corum : Super Lig 2026/27</title>
     <desc lang="id">Trabzonspor vs Corum.</desc>
   </programme>
-  <programme start="20261204010000 +0700" stop="20261204030000 +0700" channel="bein-sport-3-fhd">
-    <title lang="id">Raja CA vs ASKO Kara : TotalEnergies CAF Confederation Cup 2026/27</title>
-    <desc lang="id">Raja CA vs ASKO Kara.</desc>
-  </programme>
   <programme start="20261204030000 +0700" stop="20261204050000 +0700" channel="bein-sport-3-fhd">
     <title lang="id">Dinamo Zagreb vs Leverkusen - MD5 : UEFA Europa League 2026/27</title>
     <desc lang="id">Dinamo Zagreb vs Leverkusen - MD5.</desc>
@@ -12004,10 +11947,6 @@
   <programme start="20261206225500 +0700" stop="20261207010000 +0700" channel="bein-sport-3-fhd">
     <title lang="id">Trabzonspor vs Corum : Super Lig 2026/27</title>
     <desc lang="id">Trabzonspor vs Corum.</desc>
-  </programme>
-  <programme start="20261204023000 +0700" stop="20261204030000 +0700" channel="berita-satu">
-    <title lang="id">Berita Kriminal</title>
-    <desc lang="id">Kumpulan Berita Kriminal Yang Dikemas Secara Mendalam.</desc>
   </programme>
   <programme start="20261204030000 +0700" stop="20261204033000 +0700" channel="berita-satu">
     <title lang="id">Berita Satu Sore Recorded</title>
@@ -12930,6 +12869,14 @@
     <category lang="en">Card games</category>
     <icon src="http://dtil.tmsimg.com/assets/p11340018_b_h10_ae.jpg?w=960&amp;h=540" />
   </programme>
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="cbs-sport-network">
+    <title lang="en">World Poker Tour</title>
+    <desc lang="en">The WPT World Championship at Wynn Las Vegas wraps up Season 22 for the WPT.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Poker</category>
+    <category lang="en">Card games</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11340018_b_h10_ae.jpg?w=960&amp;h=540" />
+  </programme>
   <programme start="20261203190000 +0000" stop="20261203210000 +0000" channel="cbs-sports-network">
     <title lang="en">Live: CBS Sports HQ Spotlight</title>
     <desc lang="en">Sports news and highlights.</desc>
@@ -13458,6 +13405,14 @@
   <programme start="20261207010000 +0000" stop="20261207020000 +0000" channel="cbs-sports-network">
     <title lang="en">World Poker Tour</title>
     <desc lang="en">Professional poker action from a series of international tournaments.</desc>
+    <category lang="en">Sports</category>
+    <category lang="en">Poker</category>
+    <category lang="en">Card games</category>
+    <icon src="http://dtil.tmsimg.com/assets/p11340018_b_h10_ae.jpg?w=960&amp;h=540" />
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="cbs-sports-network">
+    <title lang="en">World Poker Tour</title>
+    <desc lang="en">The WPT World Championship at Wynn Las Vegas wraps up Season 22 for the WPT.</desc>
     <category lang="en">Sports</category>
     <category lang="en">Poker</category>
     <category lang="en">Card games</category>
@@ -16057,16 +16012,6 @@
     <category lang="en">Football</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/776119_PL_Feature.png" />
     <episode-num system="onscreen">S26E64</episode-num>
-  </programme>
-  <programme start="20261203135700 -0600" stop="20261203135900 -0600" channel="duck-tv">
-    <title lang="pl">Lola i Liczby</title>
-    <desc lang="pl">Lola, zabawna dziewczynka, która wiecznie jest w ruchu, jest zawsze gotowa do wspólnej zabawy ze swoimi przyjaciółmi liczbami od 1 do 10. liczmy razem!</desc>
-    <category lang="pl">program dla dzieci</category>
-  </programme>
-  <programme start="20261203135900 -0600" stop="20261203140000 -0600" channel="duck-tv">
-    <title lang="pl">Co rośnie na drzewie</title>
-    <desc lang="pl">Twórcy przybliżają dzieciom, jak rosną m.in. warzywa i kwiaty. Liście i owoce tańczą dla najmłodszych i pokazują, jak ludzie mogą cieszyć się ich zapachem i smakiem.</desc>
-    <category lang="pl">program dla dzieci</category>
   </programme>
   <programme start="20261203140000 -0600" stop="20261203140300 -0600" channel="duck-tv">
     <title lang="pl">Mimo i Bobo</title>
@@ -25905,6 +25850,11 @@
     <desc lang="pl">Dzielny klaun poszukuje zaginionych zwierząt, które zniknęły z obrazów w muzeum.</desc>
     <category lang="pl">serial animowany</category>
   </programme>
+  <programme start="20261206195900 -0600" stop="20261206200200 -0600" channel="duck-tv">
+    <title lang="pl">Kolorowe koło</title>
+    <desc lang="pl">Mały szczeniak używa kolorowego koła, żeby znaleźć swojego małego przyjaciela w lesie.</desc>
+    <category lang="pl">program dla dzieci</category>
+  </programme>
   <programme start="20261203205000 +0100" stop="20261203231000 +0100" channel="es-dazn-1-fhd">
     <title lang="es">Premier League</title>
     <sub-title lang="es">Tottenham-Fulham</sub-title>
@@ -26183,12 +26133,6 @@
     <date>2026</date>
     <icon src="https://cdn.sincroguia.tv/storage/49646/208_2.jpg" />
   </programme>
-  <programme start="20261203180000 +0100" stop="20261203210000 +0100" channel="es-dazn-3-fhd">
-    <title lang="es">DAZN 3</title>
-    <desc lang="es">DAZN 3.</desc>
-    <date>2026</date>
-    <icon src="https://cdn.sincroguia.tv/storage/49311/652_3.jpg" />
-  </programme>
   <programme start="20261203210000 +0100" stop="20261204010000 +0100" channel="es-dazn-3-fhd">
     <title lang="es">DAZN 3</title>
     <desc lang="es">DAZN 3.</desc>
@@ -26342,15 +26286,6 @@
     <desc lang="es">DAZN 4.</desc>
     <date>2026</date>
     <icon src="https://cdn.sincroguia.tv/storage/49786/593_5.jpg" />
-  </programme>
-  <programme start="20261203173500 +0000" stop="20261203200000 +0000" channel="espn-2-fhd">
-    <title lang="nl">Eurojackpot KNVB Beker</title>
-    <sub-title lang="nl">FC Emmen - FC Utrecht</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd FC Emmen - FC Utrecht uit de 2e ronde van de Eurojackpot KNVB Beker.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Voetbal</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p9223154_b_v8_ae.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261203200000 +0000" stop="20261203203000 +0000" channel="espn-2-fhd">
     <title lang="nl">ESPN DOC</title>
@@ -27313,14 +27248,6 @@
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p15826108_b_v8_ae.jpg?supportsTransparency=false" />
     <episode-num system="onscreen">E128</episode-num>
   </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="espn-deportes-hd">
-    <title lang="es">Live: Fútbol picante</title>
-    <desc lang="es">La mesa más picante discute las últimas novedades del fútbol mexicano y analiza la actuación de los futbolistas mexicanos en el exterior.</desc>
-    <date>2004</date>
-    <category lang="es">Sports talk</category>
-    <category lang="es">Soccer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p390567_b_h10_aa.jpg?w=960&amp;h=540" />
-  </programme>
   <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="espn-deportes-hd">
     <title lang="es">Live: Equipo F</title>
     <desc lang="es">El epicentro del análisis deportivo con entrevistas exclusivas a las figuras clave de la Liga MX con profundidad y perspectiva únicas.</desc>
@@ -27822,14 +27749,12 @@
     <category lang="es">Soccer</category>
     <icon src="http://dtil.tmsimg.com/assets/p390567_b_h10_aa.jpg?w=960&amp;h=540" />
   </programme>
-  <programme start="20261203191500 +0000" stop="20261203200000 +0000" channel="espn-hd">
-    <title lang="nl">ESPN Live</title>
-    <sub-title lang="nl">Ajax - FC Den Bosch Voorbeschouwing</sub-title>
-    <desc lang="nl">Voorbeschouwing op de wedstrijd Ajax - FC Den Bosch uit de 2e ronde van de Eurojackpot KNVB Beker.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Voetbal</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p20258230_b_v12_ae.jpg?supportsTransparency=false" />
+  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="espn-deportes-hd">
+    <title lang="es">Fútbol LaLiga</title>
+    <desc lang="es">Jornada 15 de la temporada 2026-27 de LaLiga. Athletic Club se enfrenta a Real Madrid. Desde el estadio de San Mamés.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003CGDXH.jpg?w=960&amp;h=540" />
   </programme>
   <programme start="20261203200000 +0000" stop="20261203215500 +0000" channel="espn-hd">
     <title lang="nl">Eurojackpot KNVB Beker</title>
@@ -28738,15 +28663,6 @@
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p15826108_b_v8_ae.jpg?supportsTransparency=false" />
     <episode-num system="onscreen">E128</episode-num>
   </programme>
-  <programme start="20261203191500 +0000" stop="20261203200000 +0000" channel="espn.nl">
-    <title lang="nl">ESPN Live</title>
-    <sub-title lang="nl">Ajax - FC Den Bosch Voorbeschouwing</sub-title>
-    <desc lang="nl">Voorbeschouwing op de wedstrijd Ajax - FC Den Bosch uit de 2e ronde van de Eurojackpot KNVB Beker.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Voetbal</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p20258230_b_v12_ae.jpg?supportsTransparency=false" />
-  </programme>
   <programme start="20261203200000 +0000" stop="20261203215500 +0000" channel="espn.nl">
     <title lang="nl">Eurojackpot KNVB Beker</title>
     <sub-title lang="nl">Ajax - FC Den Bosch</sub-title>
@@ -29653,15 +29569,6 @@
     <category lang="nl">Sporttalkshow</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p15826108_b_v8_ae.jpg?supportsTransparency=false" />
     <episode-num system="onscreen">E128</episode-num>
-  </programme>
-  <programme start="20261203173500 +0000" stop="20261203200000 +0000" channel="espn2.nl">
-    <title lang="nl">Eurojackpot KNVB Beker</title>
-    <sub-title lang="nl">FC Emmen - FC Utrecht</sub-title>
-    <desc lang="nl">Verslag van de wedstrijd FC Emmen - FC Utrecht uit de 2e ronde van de Eurojackpot KNVB Beker.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">Voetbal</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p9223154_b_v8_ae.jpg?supportsTransparency=false" />
   </programme>
   <programme start="20261203200000 +0000" stop="20261203203000 +0000" channel="espn2.nl">
     <title lang="nl">ESPN DOC</title>
@@ -33112,15 +33019,6 @@
     <category lang="sl">Biatlon</category>
     <icon src="https://images-web.ug-be.cdn.united.cloud/4762a8b8/2025/10/12/f6e42152-f69a-4b69-b370-feab12eeb583_stb_xl.jpg" />
   </programme>
-  <programme start="20261203170000 +0000" stop="20261203200000 +0000" channel="fox-sport-1">
-    <title lang="en">Live: The Herd With Colin Cowherd</title>
-    <desc lang="en">A thought-provoking, opinionated and topic-driven journey through the sports stories of the day with host Colin Cowherd.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Sports talk</category>
-    <icon src="http://dtil.tmsimg.com/assets/p299598_b_h8_ac.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">E238</episode-num>
-  </programme>
   <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="fox-sport-1">
     <title lang="en">Live: First Things First</title>
     <desc lang="en">Nick Wright, Chris Broussard and Kevin Wildes explore and offer their opinions on the biggest stories in sports.</desc>
@@ -35181,13 +35079,6 @@
     <category lang="fr">Football américain</category>
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/4/2/5/15825524.jpg" />
   </programme>
-  <programme start="20261203120000 -0600" stop="20261203140000 -0600" channel="gr-nova-sport-1-fhd">
-    <title lang="el">Σουηδία - Πολωνία : UEFA Nations League 2026/27</title>
-    <desc lang="el">UEFA Nations League 2026/27. 54 εθνικές ομάδες συμμετέχουν στη μεγάλη διοργάνωση που διεξάγεται για πέμπτη φορά και περιλαμβάνει τη φάση των ομίλων και την τελική φάση που ολοκληρώνεται τον Ιούνιο του 2027.</desc>
-    <date>2026</date>
-    <category lang="el">Ποδόσφαιρο</category>
-    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/09/23/96dac592_d4d8_40ef_93c0_c162460c33db_stb_xl.jpg" />
-  </programme>
   <programme start="20261203140000 -0600" stop="20261203160000 -0600" channel="gr-nova-sport-1-fhd">
     <title lang="el">Γιουβέντους - Σασουόλο (Ζ) : Coppa Italia 2026/27, Φάση των 16</title>
     <desc lang="el">Coppa Italia 2026/27, Φάση των 16. Η Γιουβέντους και η Σασουόλο αναμετρώνται στη φάση των 16 του θεσμού σε μία δυνατή μάχη επιπέδου Serie A. Το ματς είναι νοκ άουτ και σε περίπτωση ισοπαλίας ακολουθεί απευθείας η διαδικασία των πέναλτι. Περιγραφή: Μ. Κατσαφάδος.</desc>
@@ -35355,13 +35246,6 @@
     <date>2026</date>
     <category lang="el">Ποδόσφαιρο</category>
     <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/09/23/b60380f7_4012_4766_b214_5db5e4a2f210_xl.jpg" />
-  </programme>
-  <programme start="20261203114500 -0600" stop="20261203140000 -0600" channel="gr-nova-sport-2-fhd">
-    <title lang="el">Φενέρμπαχτσε - Ερυθρός Αστέρας (Ζ) : EuroLeague 2026/27</title>
-    <desc lang="el">EuroLeague 2026/27. Η Φενέρμπαχτσε (9-5), η οποία επικράτησε εκτός έδρας της Μπαρτσελόνα με 83-77, και ο Ερυθρός Αστέρας (8-6), που γνώρισε εντός έδρας ήττα με 108-84 από τη Βίρτους, συναντιούνται για τη 15η αγωνιστική. Περιγραφή: Απ. Κορτιάνος.</desc>
-    <date>2026</date>
-    <category lang="el">Μπάσκετ</category>
-    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/11/28/4af5e5a8_3cdd_4942_8f70_f6de6fa8d179_stb_xl.jpg" />
   </programme>
   <programme start="20261203140000 -0600" stop="20261203161500 -0600" channel="gr-nova-sport-2-fhd">
     <title lang="el">Μπασκόνια - Μακάμπι Τελ Αβίβ (Ζ) : EuroLeague 2026/27</title>
@@ -35862,13 +35746,6 @@
     <category lang="el">Ποδόσφαιρο</category>
     <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/12/01/9003f56b_52ab_46ef_9f37_46c3e76857d1_stb_xl.jpg" />
   </programme>
-  <programme start="20261203133000 -0600" stop="20261203140000 -0600" channel="gr-nova-sport-5-fhd">
-    <title lang="el">Ο Κόσμος των Freesports : Αθλητικό Μαγκαζίνο</title>
-    <desc lang="el">Αθλητικό Μαγκαζίνο. Από το σέρφινγκ και το kitesurfing, το σκι και την χιονοσανίδα, ως τους αγώνες εντούρο και κανόε-καγιάκ, ο κόσμος των freestyle-extreme σπορ είναι κάθε εβδομάδα κοντά σας, γεμάτος ένταση και εκτοξεύοντας την αδρεναλίνη στα ύψη!</desc>
-    <category lang="el">Extreme Sports</category>
-    <category lang="el">Περιπετειώδη Σπορ</category>
-    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2021/10/05/6f0d736c-80dd-4dae-b670-4c1e6a1634eb_stb_xl.jpg" />
-  </programme>
   <programme start="20261203140000 -0600" stop="20261203160000 -0600" channel="gr-nova-sport-5-fhd">
     <title lang="el">Βίρτους Μπολόνια - Παρτίζαν (Ζ) : EuroLeague 2026/27</title>
     <desc lang="el">EuroLeague 2026/27. Η Βίρτους Μπολόνια (6-8) και η Παρτίζαν (8-6) συναντιούνται στη 15η αγωνιστική και προέρχονται από νίκες στα εκτός έδρας ματς κόντρα στον Ερυθρό Αστέρα με 108-84 και την Ντουμπάι με 84-71 αντίστοιχα. Περιγραφή: Ορ. Συντελής.</desc>
@@ -36168,12 +36045,6 @@
     <date>2026</date>
     <category lang="el">Τένις</category>
     <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2025/07/23/beb9c8c1-2d98-4e0e-bd6f-fd61c98262f0_stb_xl.jpg" />
-  </programme>
-  <programme start="20261203130000 -0600" stop="20261203140000 -0600" channel="gr-nova-sports-premier-league-fhd">
-    <title lang="el">Στιγμιότυπα Premier League 2026/27 : 12η Αγωνιστική</title>
-    <desc lang="el">12η Αγωνιστική. Τα κανάλια Novasports μάς ξεναγούν στα αγγλικά σαλόνια, όπου μερικές από τις καλύτερες ομάδες του κόσμου πρωταγωνιστούν στο πρωτάθλημα της Premier League. Απολαύστε τα γκολ και τις μεγάλες στιγμές της αγωνιστικής που προηγήθηκε.</desc>
-    <category lang="el">Ποδόσφαιρο</category>
-    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2022/08/08/1c9cfb4b-3445-4063-88e9-e6b7d78d3356_stb_xl.jpg" />
   </programme>
   <programme start="20261203140000 -0600" stop="20261203160000 -0600" channel="gr-nova-sports-premier-league-fhd">
     <title lang="el">Κρίσταλ Πάλας - Χαλ : Premier League 2026/27</title>
@@ -36504,11 +36375,6 @@
   <programme start="20261206230000 +0700" stop="20261207003000 +0700" channel="gtv">
     <title lang="id">GTV</title>
   </programme>
-  <programme start="20261203200000 +0100" stop="20261203210000 +0100" channel="hr-arena-sport-1-fhd">
-    <title lang="hr">Nogomet: Liga Prvaka</title>
-    <desc lang="hr">Sažetak. Pogledajte najzanimljivije trenutke utakmica svih faza najvećeg klupskog nogometnog natjecanja u Europi.</desc>
-    <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/9991f985112d4fbda302f37f84ee0ea8_thumb.jpg" />
-  </programme>
   <programme start="20261203210000 +0100" stop="20261203230000 +0100" channel="hr-arena-sport-1-fhd">
     <title lang="hr">Nogomet – Premier League: Tottenham – Fulham</title>
     <desc lang="hr">Tottenham Hotspur u utakmici 13. kola Premier League dočekuju Fulham.</desc>
@@ -36758,11 +36624,6 @@
     <title lang="hr">Nogomet – Talijanska Liga: Milan – Parma</title>
     <desc lang="hr">Nova sezona talijanske Serie A počinje 22. kolovoza 2026., a ljubitelje nogometa očekuje još jedna duga i neizvjesna borba za naslov prvaka Italije.</desc>
     <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/bbe6bf0247034ffda3c4aa3e73aea963_thumb.jpg" />
-  </programme>
-  <programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="hr-arena-sport-2-fhd">
-    <title lang="hr">Nogomet – Francuska Liga: Le Mans – Lille</title>
-    <desc lang="hr">Le Mans je slavio 3:2 protiv Marseillea nakon zaostatka od dva gola i prekinuo niz od pet utakmica bez pobjede. Lille stiže nakon slavlja protiv Bayerna, želi se vratiti pobjedama u prvenstvu.</desc>
-    <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/97879f03c54344cabe23b606f4f7ee3b_thumb.jpg" />
   </programme>
   <programme start="20261203210000 +0100" stop="20261203230000 +0100" channel="hr-arena-sport-2-fhd">
     <title lang="hr">Nogomet – Coppa Italia: Juventus – Sassuolo</title>
@@ -37583,11 +37444,6 @@
     <desc lang="hr">Donosimo isječke najboljih trenutaka iz NFL-a, najpopularnije lige američkog nogometa na svijetu.</desc>
     <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/42c99831e83f4844b20f143c5654ae29_thumb.jpg" />
   </programme>
-  <programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="hr-arena-sport-6-fhd">
-    <title lang="hr">Nogomet – Talijanska Liga: Venezia – Bologna</title>
-    <desc lang="hr">Venezia traži bodove za bijeg s dna lige, ali joj stiže Bologna u dobroj formi. Gosti su pod novim trenerom osvojili 17 bodova u osam utakmica i slavili u sva četiri gostovanja.</desc>
-    <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/d748eb1bc7a0493f8e0fc80f42bab02d_thumb.jpg" />
-  </programme>
   <programme start="20261203210000 +0100" stop="20261203230000 +0100" channel="hr-arena-sport-6-fhd">
     <title lang="hr">Košarka Sp (ž): Kina – Francuska</title>
     <desc lang="hr">Francuskinje su u Berlinu do četvrtfinala Svjetskog prventsva za košarkašice 2026 stigle kao prve u skupini sa savršenim učinkom, a mogu li protiv Kine konačno izboriti toliko željeno polufinale...</desc>
@@ -37737,11 +37593,6 @@
     <title lang="hr">Košarka – Aba Liga: Bosna – Cluj</title>
     <desc lang="hr">Nova sezona ABA lige donosi jedan od najvećih formata u povijesti natjecanja. 20 klubova, dvije skupine i potpuno novi put prema doigravanju znače da će svaka utakmica od početka imati svoju težinu.</desc>
     <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/f8c73fe92a244eeda08e76f3127adf8f_thumb.jpg" />
-  </programme>
-  <programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="hr-arena-sport-7-fhd">
-    <title lang="hr">Nogomet – Europa Liga: Dinamo – Bayer Leverkuse</title>
-    <desc lang="hr">Dinamo u Leverkusen stiže ohrabren dobrim europskim rezultatima i preporodom pod vodstvom Jerka Leke, koji je upisao tri pobjede u prve tri utakmice.</desc>
-    <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/aa75f4d6654345c8a5fc8025bf93ba79_thumb.jpg" />
   </programme>
   <programme start="20261203210000 +0100" stop="20261203230000 +0100" channel="hr-arena-sport-7-fhd">
     <title lang="hr">Nogomet – Konferencijska Liga: Borac – Atalanta</title>
@@ -37982,11 +37833,6 @@
     <title lang="hr">Nogomet – Europa Liga</title>
     <desc lang="hr">Sažetak. Drugo najprestižnije klupsko nogometno natjecanje u Europi je službeno pod okriljem UEFA-e od 1971. godine.</desc>
     <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/f4ef581b938b44aa969c005f9f58e362_thumb.jpg" />
-  </programme>
-  <programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="hr-arena-sport-8-fhd">
-    <title lang="hr">Košarka – Kvalifikacije Za Sp: Crna Gora – Španjolska</title>
-    <desc lang="hr">Crna Gora dočekuje Španjolsku u kvalifikacijskom susretu, ali oslabljena izostankom četvorice igrača zbog ozljeda.</desc>
-    <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/54a67e7eddca43bc9efd7105a3a6f6e2_thumb.jpg" />
   </programme>
   <programme start="20261203210000 +0100" stop="20261203230000 +0100" channel="hr-arena-sport-8-fhd">
     <title lang="hr">Nogomet – Copa Libertadores: Finale</title>
@@ -38470,12 +38316,6 @@
   <programme start="20261205180000 -0600" stop="20261205183000 -0600" channel="hub-premier-1">
     <title lang="en">MATCH HIGHLIGHTS 26/27 MW14 Manchester United v Coventry City</title>
     <desc lang="en">Live. Each Premier League game from the 2026/27 season condensed into an individual 26-minute highlights show.</desc>
-  </programme>
-  <programme start="20261203120000 -0600" stop="20261203140000 -0600" channel="hub-premier-2">
-    <title lang="en">Hull City vs Nottingham Forest (MW13) - Premier League 2026/27</title>
-    <sub-title lang="en">Premier League 2026/27</sub-title>
-    <desc lang="en">Live. Hull have won just two of their last nine league games against Nottingham Forest (D2 L5), most recently drawing 1-1 in May 2022. This is the first ever top-flight meeting between the sides.</desc>
-    <episode-num system="onscreen">E123</episode-num>
   </programme>
   <programme start="20261203140000 -0600" stop="20261203160000 -0600" channel="hub-premier-2">
     <title lang="en">Aston Villa vs Everton (MW13) - Premier League 2026/27</title>
@@ -39644,10 +39484,6 @@
     <title lang="id">Athletic Club vs Real Madrid - LaLiga</title>
     <desc lang="id">Nonton streaming pertandingan seru Athletic Club vs Real Madrid - LaLiga. Saksikan aksi-aksi terbaik dari tim yang bersaing ketat untuk meraih kemenangan. Dapatkan informasi lengkap mengenai jadwal pertandingan dan hasil pertandingan terbaru hanya di Vidio.</desc>
     <icon src="https://thumbor.prod.vidiocdn.com/K_FAjVZs17Jb9_IIOIkVZ9YXpLA=/287x162/filters:strip_icc():quality(70)/vidio-media-production/uploads/livestreaming/schedule/thumbnail/5479011/d11f81.jpg" />
-  </programme>
-  <programme start="20261204010000 +0700" stop="20261204030000 +0700" channel="id-bein-3">
-    <title lang="id">Raja CA vs ASKO Kara : TotalEnergies CAF Confederation Cup 2026/27</title>
-    <desc lang="id">Raja CA vs ASKO Kara.</desc>
   </programme>
   <programme start="20261204030000 +0700" stop="20261204050000 +0700" channel="id-bein-3">
     <title lang="id">Dinamo Zagreb vs Leverkusen - MD5 : UEFA Europa League 2026/27</title>
@@ -41208,15 +41044,6 @@
     <category lang="it">Rugby</category>
     <icon src="https://guidatv.sky.it/uuid/e603e4e9-7711-48d3-a630-5a22e3062c53/cover?territory=IT&amp;md5ChecksumParam=1cf4070f6588be420749d109a8c2494f" />
     <episode-num system="onscreen">S2026 E12</episode-num>
-  </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="it-sky-sport-f1-fhd">
-    <title lang="it">GP Abu Dhabi</title>
-    <desc lang="it">F1: GP Abu Dhabi. Gara - Nell'ultima gara della stagione si assegna il mondiale costruttori: e' sfida fra McLaren (avanti di 21 punti) e Ferrari. Telecronaca di Carlo Vanzini, Marc Gene' e Roberto Chinchero.</desc>
-    <date>2024</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Motori</category>
-    <icon src="https://guidatv.sky.it/uuid/a7cb9525-686a-43ac-a553-9ca4d9379639/cover?territory=IT&amp;md5ChecksumParam=b7d80a4c67bc3f3843b99c29903484e2" />
-    <episode-num system="onscreen">S2024 E126</episode-num>
   </programme>
   <programme start="20261203200000 +0000" stop="20261203204000 +0000" channel="it-sky-sport-f1-fhd">
     <title lang="it">F1 Conf. Stampa Piloti</title>
@@ -43984,6 +43811,15 @@
     <category lang="it">Motori</category>
     <icon src="https://guidatv.sky.it/uuid/20d18d62-ae9a-4f03-8749-197c4a56463c/cover?territory=IT&amp;md5ChecksumParam=2e352cd494489daa1ce621c262b7ede0" />
   </programme>
+  <programme start="20261207020000 +0000" stop="20261207033000 +0000" channel="it-sky-sport-motogp-fhd">
+    <title lang="it">2a Giornata</title>
+    <desc lang="it">La Champions Charity Race mette in sella piloti delle due ruote che si sfidano attraverso l'entusiasmante format che prevede duelli ad inseguimento, il tutto a scopo benefico.</desc>
+    <date>2026</date>
+    <category lang="it">Sport</category>
+    <category lang="it">Motori</category>
+    <icon src="https://guidatv.sky.it/uuid/443c402e-2895-4b3a-ade9-00e89fadc84d/cover?territory=IT&amp;md5ChecksumParam=9d991d5807739f5f5018e36429001eff" />
+    <episode-num system="onscreen">S2026 E2</episode-num>
+  </programme>
   <programme start="20261203194500 +0000" stop="20261203215000 +0000" channel="it-sky-sport-nba-fhd">
     <title lang="it">Virtus Bologna - Partizan Belgrado</title>
     <desc lang="it">Nella notte di Ale Pajola, per la prima volta a Bologna da avversario, la Virtus cerca di proseguire la sua rincorsa alle zone calde della classifica. Telecronaca di Geri De Rosa e Andrea Meneghin.</desc>
@@ -45697,13 +45533,14 @@
     <icon src="https://guidatv.sky.it/uuid/3b44e08d-db1e-4e64-80f5-9a28de824033/cover?territory=IT&amp;md5ChecksumParam=f034712916e46f950d8122959b53edd1" />
     <episode-num system="onscreen">S2 E6</episode-num>
   </programme>
-  <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="itv-1">
-    <title lang="en">Energy Squeeze: How To Cut Your Bills - Tonight</title>
-    <desc lang="en">With energy bills putting pressure on household budgets, and with further increases to come, could you be paying more than you need to? Adam Shaw investigates.</desc>
-    <category lang="en">News &amp; Documentary</category>
-    <category lang="en">Feature</category>
-    <icon src="https://images.metadata.sky.com/pd-image/14b763d2-8b0c-4a06-8321-58c95ffd2fc5/16-9" />
-    <episode-num system="xmltv_ns">27.20.</episode-num>
+  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="it-sky-sport-uno-fhd">
+    <title lang="it">GP Abu Dhabi: Gara</title>
+    <desc lang="it">Ultima gara della stagione: Red Bull e McLaren si giocano il 3° posto nei costruttori mentre la Ferrari cerca il riscatto. Telecronaca di Carlo Vanzini, Marc Gené e Roberto Chinchero.</desc>
+    <date>2026</date>
+    <category lang="it">Sport</category>
+    <category lang="it">Motori</category>
+    <icon src="https://guidatv.sky.it/uuid/9fb41005-d3ee-42b6-b90a-a8e04fb976fc/cover?territory=IT&amp;md5ChecksumParam=3d55ad02cbc17c7276427d401d4b45ef" />
+    <episode-num system="onscreen">S2026 E120</episode-num>
   </programme>
   <programme start="20261203200000 +0000" stop="20261203203000 +0000" channel="itv-1">
     <title lang="en">Emmerdale</title>
@@ -47288,9 +47125,6 @@
   </programme>
   <programme start="20261206235500 +0700" stop="20261207004500 +0700" channel="mdtv-net">
     <title lang="id">86</title>
-  </programme>
-  <programme start="20261204023000 +0700" stop="20261204030000 +0700" channel="metrotv.manual">
-    <title lang="id">Metro TV</title>
   </programme>
   <programme start="20261204030000 +0700" stop="20261204030500 +0700" channel="metrotv.manual">
     <title lang="id">Metro TV</title>
@@ -48897,15 +48731,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/9d602e17-0d0a-4b72-8264-39a9bde2ddfa/16-9" />
     <episode-num system="xmltv_ns">.448.</episode-num>
   </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="nba-tv">
-    <title lang="en">Basketcast</title>
-    <desc lang="en">Analysis and commentary from various voices covering the league.</desc>
-    <date>2026</date>
-    <category lang="en">Series</category>
-    <category lang="en">Basketball</category>
-    <icon src="http://dtil.tmsimg.com/assets/p31889632_b_h8_ab.jpg?w=960&amp;h=540" />
-    <episode-num system="onscreen">S2 E45</episode-num>
-  </programme>
   <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="nba-tv">
     <title lang="en">NBA Shot Clock: Games of the Night</title>
     <desc lang="en">Exciting action from the best NBA games of the night.</desc>
@@ -49705,6 +49530,15 @@
     <category lang="en">Basketball</category>
     <icon src="http://dtil.tmsimg.com/assets/p31444695_b_h10_ad.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S2 E6</episode-num>
+  </programme>
+  <programme start="20261207020000 +0000" stop="20261207040000 +0000" channel="nba-tv">
+    <title lang="en">Live: The Association</title>
+    <desc lang="en">&quot;The Association&quot; celebrates the game, players and the culture of the NBA; informing and entertaining viewers with league news, analysis and storylines; guiding fans to the action across the league in real time.</desc>
+    <date>2026</date>
+    <category lang="en">Series</category>
+    <category lang="en">Basketball</category>
+    <icon src="http://dtil.tmsimg.com/assets/p31467076_b_h8_aa.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S2 E44</episode-num>
   </programme>
   <programme start="20261203134000 -0600" stop="20261203154500 -0600" channel="pl-eleven-sport-1-fhd">
     <title lang="pl">Formuła 1: Grand Prix Kataru</title>
@@ -51088,11 +50922,6 @@
   <programme start="20261204020000 +0100" stop="20261204040000 +0100" channel="redbull-tv">
     <title lang="cs">Program Red Bull TV</title>
   </programme>
-  <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="rmc-sport-1-fhd">
-    <title lang="fr">Format MMA</title>
-    <category lang="fr">Magazine sportif</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/5/0/6/15187605.jpg" />
-  </programme>
   <programme start="20261203200000 +0000" stop="20261203204500 +0000" channel="rmc-sport-1-fhd">
     <title lang="fr">Les films RMC Sport</title>
     <sub-title lang="fr">Taylor Lapilus</sub-title>
@@ -51294,10 +51123,6 @@
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/4/6/15187641.jpg" />
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/2/6/15187623.jpg" />
     <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/4/6/15187643.jpg" />
-  </programme>
-  <programme start="20261203130000 -0600" stop="20261203135959 -0600" channel="ro-digi-sport-1-fhd">
-    <title lang="ro">Etapa 3 Cupa Romaniei: Universitatea Craiova â Dinamo Grupe</title>
-    <category lang="ro">Sport</category>
   </programme>
   <programme start="20261203140000 -0600" stop="20261203152959 -0600" channel="ro-digi-sport-1-fhd">
     <title lang="ro">LIVE Digi Sport Special</title>
@@ -51735,10 +51560,6 @@
     <title lang="ro">Superliga: Petrolul-Universitatea Craiova Etapa 18</title>
     <category lang="ro">Sport</category>
   </programme>
-  <programme start="20261203120000 -0600" stop="20261203135959 -0600" channel="ro-digi-sport-2-fhd">
-    <title lang="ro">etapa 3 Cupa Romaniei: FC Bacau-Voluntari Grupe</title>
-    <category lang="ro">Sport</category>
-  </programme>
   <programme start="20261203140000 -0600" stop="20261203155959 -0600" channel="ro-digi-sport-2-fhd">
     <title lang="ro">LIVE Cupa Spaniei: Real Jaen-Valencia Turul 2</title>
     <category lang="ro">Sport</category>
@@ -51961,10 +51782,6 @@
   </programme>
   <programme start="20261206193000 -0600" stop="20261206211459 -0600" channel="ro-digi-sport-2-fhd">
     <title lang="ro">Bundesliga: Schalke-Borussia Dortmund Etapa 12</title>
-    <category lang="ro">Sport</category>
-  </programme>
-  <programme start="20261203120000 -0600" stop="20261203135959 -0600" channel="ro-digi-sport-3-fhd">
-    <title lang="ro">Live Atlético Paso - Sevilla Turul 2</title>
     <category lang="ro">Sport</category>
   </programme>
   <programme start="20261203140000 -0600" stop="20261203142959 -0600" channel="ro-digi-sport-3-fhd">
@@ -52511,8 +52328,8 @@
     <title lang="ro">Stirile Digi Sport</title>
     <category lang="ro">Sport</category>
   </programme>
-  <programme start="20261203120000 -0600" stop="20261203135959 -0600" channel="ro-prima-sport-1-hd">
-    <title lang="ro">CS U Craiova – Dinamo</title>
+  <programme start="20261206200000 -0600" stop="20261206205959 -0600" channel="ro-digi-sport-3-fhd">
+    <title lang="ro">Stirile Digi Sport</title>
     <category lang="ro">Sport</category>
   </programme>
   <programme start="20261203140000 -0600" stop="20261203152959 -0600" channel="ro-prima-sport-1-hd">
@@ -52855,10 +52672,6 @@
     <title lang="ro">Botoșani – FC U Cluj</title>
     <category lang="ro">Sport</category>
   </programme>
-  <programme start="20261203120000 -0600" stop="20261203135959 -0600" channel="ro-prima-sport-2-hd">
-    <title lang="ro">Voluntari – Bacău</title>
-    <category lang="ro">Sport</category>
-  </programme>
   <programme start="20261203140000 -0600" stop="20261203142959 -0600" channel="ro-prima-sport-2-hd">
     <title lang="ro">Full impact</title>
     <category lang="ro">Sport</category>
@@ -53185,10 +52998,6 @@
   </programme>
   <programme start="20261206181500 -0600" stop="20261206201459 -0600" channel="ro-prima-sport-2-hd">
     <title lang="ro">Milan – Parma</title>
-    <category lang="ro">Sport</category>
-  </programme>
-  <programme start="20261203120000 -0600" stop="20261203135959 -0600" channel="ro-prima-sport-3-hd">
-    <title lang="ro">Atl Paso – Sevilla</title>
     <category lang="ro">Sport</category>
   </programme>
   <programme start="20261203140000 -0600" stop="20261203155959 -0600" channel="ro-prima-sport-3-hd">
@@ -53535,6 +53344,10 @@
     <title lang="ro">Știrile Prima Sport</title>
     <category lang="ro">Sport</category>
   </programme>
+  <programme start="20261206200000 -0600" stop="20261206215959 -0600" channel="ro-prima-sport-3-hd">
+    <title lang="ro">Juventus – Udinese</title>
+    <category lang="ro">Sport</category>
+  </programme>
   <programme start="20261203134500 -0600" stop="20261203151459 -0600" channel="ro-prima-sport-4-hd">
     <title lang="ro">Sporting – Barca</title>
     <category lang="ro">Sport</category>
@@ -53746,9 +53559,6 @@
   <programme start="20261206194500 -0600" stop="20261206214459 -0600" channel="ro-prima-sport-4-hd">
     <title lang="ro">Tenis Atp</title>
     <category lang="ro">Sport</category>
-  </programme>
-  <programme start="20261204013000 +0700" stop="20261204030000 +0700" channel="sctv.manual">
-    <title lang="id">Sinema Malam</title>
   </programme>
   <programme start="20261204030000 +0700" stop="20261204050000 +0700" channel="sctv.manual">
     <title lang="id">Pacar Baru Ternyata Pacar Kakak</title>
@@ -56108,12 +55918,6 @@
     <title lang="pt">VT</title>
     <sub-title lang="pt">NFL: Philadelphia Eagles x Dallas Cowboys</sub-title>
   </programme>
-  <programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="sr-arena-sport-10-fhd">
-    <title lang="sr">Košarka - KLS: Vojvodina - Sloboda</title>
-    <desc lang="sr">Srbija ima svoju prvu košarkašku ligu kao najviši rang profesionalne košarke u toj zemlji. Sama liga osnovana je 2006. godine i kao takva broji 14 timova. Takmičenje se odvija po dvokružnom bod sistemu te je u međusobnim susretima svaki klub jedan put domaćin i po jednom gost. Zanimljivost je što u ovom delu takmičenja ne nastupaju i srpski klubovi koji igraju regionalnu ABA ligu. Nakon prvog dela četiri najbolja kluba se plasiraju u Superligu u kojoj se tek tada priključuju klubovi koji su igrali regionalno takmičenje i u toj fazi se odlučuje o prvaku Srbije. Broj klubova koji će se plasirati u Superligu zavisi o broju predstavnika u regionalnoj ligi, no u tom delu takmičenja se uvek nalazi 8 timova.</desc>
-    <category lang="sr">Košarka</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-7c12a8c8ca24405981c31c211e0a8bd5.jpg?context=bWFzdGVyfHJvb3R8NjQ4MzJ8aW1hZ2UvanBlZ3xhRE5pTDJnM09TODJPVGN4TVRJeU5UY3hOamMyTmk4MVh6ZGpNVEpoT0dNNFkyRXlORFF3TlRrNE1XTXpNV015TVRGbE1HRTRZbVExTG1wd1p3fDQ1YTVhMmM3ZmZkNmQ4NmRhZDI2Nzg3OTA4Njk2OTIyYmEyZWFmZDJiY2IyMWZlN2YzM2E3MjY1OTgxMGZjZTc" />
-  </programme>
   <programme start="20261203210000 +0100" stop="20261203230000 +0100" channel="sr-arena-sport-10-fhd">
     <title lang="sr">Fudbal - Kup Srbije: Teleoptik - Partizan</title>
     <desc lang="sr">Kup Srbije je drugo po važnosti i snazi fudbalsko takmičenje u Srbiji koje se igra pod tim imenom od 2006. godine. Za vreme Jugoslavije srpski klubovi su igrali kupsko takmičenje sa ostalim republikama bivše države dok od 1991. do 2006. igrali su srpski i crnogorski klubovi. Nakon prestanka postojanja države Srbije i Crne Gore nastao je Kup Srbije. Ovo takmičenje je jedno vreme imalo naziv po sponzoru, a finale se igra na jednu dobijenu utakmicu. Grad domaćin i stadion finala su unapred poznati.</desc>
@@ -56396,12 +56200,6 @@
     <category lang="sr">Fudbal</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-0548709311ea41fe88c1812597fd5863.jpg?context=bWFzdGVyfHJvb3R8NTUxMzd8aW1hZ2UvanBlZ3xhR0l3TDJobE1DODJPVGN4TVRJeE9EVTNNek0wTWk4MVh6QTFORGczTURrek1URmxZVFF4Wm1VNE9HTXhPREV5TlRrM1ptUTFPRFl6TG1wd1p3fDgwMTZlMWU0MDcwNWE5YTYyMzc4MjY4NDY1NjUxMmM5MDEyZjM1ZTM0ZjgyZDBhMGJkMjZmZmVkNzBlYmY4ZWM" />
   </programme>
-  <programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="sr-arena-sport-7-fhd">
-    <title lang="sr">Fudbal - Ruska liga: CSKA - Zenit</title>
-    <desc lang="sr">Ruska fudbalska liga kao naslednik Sovjetskog saveza beleži svoje takmičarske početke od 1936. godine iako se fudbal na području saveza igrao još od 1900ih. Najuspješnija ekipa za to vreme je Moskovski Spartak iako od početka drugog dela veka uspješniji su klubovi poput CSKA Moskve i Zenita iz St. Petersburga. Liga se sve do sezone 2012./2013. igrala u terminu proleće - jesen zbog dugačke zime te se od tada igra klasično evropski jesen - proleće. Velika finansijska ulaganja u ruske fudbalske klubove jako su približili ligu na Uefinoj lestvici koeficijenata prvih liga po snazi u Evropi.</desc>
-    <category lang="sr">Fudbal</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-baa796e80f104bf69c97fd90757acf08.jpg?context=bWFzdGVyfHJvb3R8NDgzNDJ8aW1hZ2UvanBlZ3xhR1ZoTDJoaFpDODJPVGN4TVRFNE16UTNPRGd4TkM4MVgySmhZVGM1Tm1VNE1HWXhNRFJpWmpZNVl6azNabVE1TURjMU4yRmpaakE0TG1wd1p3fGY5YmMxNjMyMzIxMmM4MmMwM2ZmMzcyMGMwNzA4NGFkZmE3NjI2YWZmMGU0Njk1ZjVhOGRjYjkxZDY0NjEwNmU" />
-  </programme>
   <programme start="20261203210000 +0100" stop="20261203213000 +0100" channel="sr-arena-sport-7-fhd">
     <title lang="sr">Više od talenta</title>
     <desc lang="sr">Emisija dokumentarnog karaktera koja kroz zanimljive i opuštene razgovore, upoznaje gledaoce sa bivšim i sadašnjim sportskim profesionalcima, sportskim radnicima, trenerima, članovima stručnih štabova, menadžerima timova. Emisija obiluje pričama o karijerama, anegdotama, ličnim stavovima i otkriva ljude u surovom svetu profesionalizma.</desc>
@@ -56636,12 +56434,6 @@
     <category lang="sr">Košarka</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-11302bce3c984e6f8823fb1c0e2b25ed.jpg?context=bWFzdGVyfHJvb3R8MTg4NTJ8aW1hZ2UvanBlZ3xhREprTDJnME5DODJPVGN4TVRBeE5qVTFPRFl5TWk4MVh6RXhNekF5WW1ObE0yTTVPRFJsTm1ZNE9ESXpabUl4WXpCbE1tSXlOV1ZrTG1wd1p3fGVlOGNjYzllOWUxNWQ5MWEyNzllYmMxMTI2ODk0NTEyYjZkMDZkZTI2MTk4ZTBjMGJhNjhjNGJhMDIzNzQxYWI" />
   </programme>
-  <programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="sr-arena-sport-8-fhd">
-    <title lang="sr">Košarka - NBA liga: Cleveland - Indiana</title>
-    <desc lang="sr">Šesti dan juna meseca davne 1946. godine zauvek će promeniti košarkašku igru. Tog dana u Njujorku osnovano je najelitnije svetsko košarkaško takmičenje, NBA liga. 29 ekipa iz SAD-a i jedna iz Kanade svaku jesen počinje lov na legendarni prsten namenjen prvaku NBA lige. Ekipe su podeljene na istočnu i zapadnu konferenciju te kroz 82 utakmice regularne sezone love jednu od osam pozicija za doigravanje. Konferencijski prvaci ulaze u veliko NBA finale gde u seriji od maksimalno sedam utakmica odlučuju o novom prvaku. NBA finale je jedno od najpraćenijih sportskih događaja godine koje oduševljava sve košarkaške zaljubljenike.</desc>
-    <category lang="sr">Košarka</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-c2e1842aedef4e7d9a87dd10af4e0efa.jpg?context=bWFzdGVyfHJvb3R8MjM0MjR8aW1hZ2UvanBlZ3xhR0l5TDJneE55ODJPVGN4TVRBNU1UQTBNREk0Tmk4MVgyTXlaVEU0TkRKaFpXUmxaalJsTjJRNVlUZzNaR1F4TUdGbU5HVXdaV1poTG1wd1p3fDc2YTExNjk5MTBmMGUxZWRiOGE5NTU5NDM4ODZjNzgxZDJmMzMwOTJjNjdiODRlMjY0Y2VjYzIwZTZkODZiYzI" />
-  </programme>
   <programme start="20261203210000 +0100" stop="20261203233000 +0100" channel="sr-arena-sport-8-fhd">
     <title lang="sr">Američki fudbal - NFL: Tampa Bay Buccaneers - Carolina Panthers</title>
     <desc lang="sr">Najveća i najpopularnija liga američkog fudbala na svetu NFL osnovana je 1920. godine, ali tek spajanjem s konkurentskim AFL-om sredinom prošloga veka, stvorena je današnja verzija takmičenja. U ligi nastupa 32 ekipe podeljene u dve konferencije. U toku regularne sezone svaka od ekipa odigra 17 utakmica. Po sedam najboljih ekipa konferencija ulazi u plejof do velikog finala, popularno nazvanog Superbol. Superbol se odigrava početkom februara i medijski je najpropraćeniji sportski događaj na planeti.</desc>
@@ -56875,12 +56667,6 @@
     <desc lang="sr">Turska Superliga je najviša profesionalna liga Turske u fudbalu. Ova liga osnovana je 1957. godine, a trenutno se sastoji od 18 klubova. Klub koji završi kao prvi na tabeli, obezbeđuje direktan plasman u grupnu fazu UEFA Lige šampiona.</desc>
     <category lang="sr">Fudbal</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-85c7376d04444a048fbaf7ff7af6ed2e.jpg?context=bWFzdGVyfHJvb3R8MTE5MTV8aW1hZ2UvanBlZ3xhR00wTDJnMlppODJPVGN4TVRJeU5UUTROek01TUM4MVh6ZzFZemN6Tnpaa01EUTBORFJoTURRNFptSmhaamRtWmpkaFpqWmxaREpsTG1wd1p3fDkwYzA2MmVjMGZmNTFlMjdhNDEzMDRiMWE2MDBkZDNiZDY1N2Q5ODFhN2Y4M2JhNDQxYjRmN2ZkMjIxN2RlZGM" />
-  </programme>
-  <programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="sr-arena-sport-9-fhd">
-    <title lang="sr">Košarka - ABA liga: Dubai - SC Derby</title>
-    <desc lang="sr">ABA liga je osnovana od strane najboljih košarkaških klubova iz Bosne i Hercegovine, Crne Gore, Hrvatske, Srbije i Slovenije. Kao takva sastoji se od klubova sa prostora bivše SFRJ te su u njoj još učestvovali predstavnici Mađarske, Bugarske, Izraela i Češke. U nekoliko navrata je menjala i naziv u zavisnosti od sponzora, a danas joj je službeni naziv Adriatic Basketball Association (ABA) League. Takmičenje se igra u dva dela, prvi deo se odvija tako što sve ekipe igraju po dve utakmice, svako, sa svakim, jednu na domaćem terenu i jednu na gostujućem terenu, odnosno po dvokružnom liga sistemu. Drugi deo takmičenja odnosno plejof se razlikuje od sezone do sezone.</desc>
-    <category lang="sr">Košarka</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-02de9d134753485b87e8fa785847f35b.jpg?context=bWFzdGVyfHJvb3R8MjQ4MjZ8aW1hZ2UvanBlZ3xhRGt5TDJnM09TODJPVGN4TVRJeU5UYzBPVFV6TkM4MVh6QXlaR1U1WkRFek5EYzFNelE0TldJNE4yVTRabUUzT0RVNE5EZG1NelZpTG1wd1p3fDI1ZGQ2NmVhYmU0NjMwZmEzZDc2NmYzMTMwYWQ0MzliZDA1MWFmZjkwNjU3MjhiYzYxOTJjZTE4NDExNzljMzY" />
   </programme>
   <programme start="20261203210000 +0100" stop="20261203230000 +0100" channel="sr-arena-sport-9-fhd">
     <title lang="sr">Košarka - ABA liga: Cedevita Olimpija - Budućnost</title>
@@ -57416,12 +57202,6 @@
     <category lang="en">Tennis</category>
     <category lang="en">Classic Sport Event</category>
     <icon src="http://dtil.tmsimg.com/assets/p14665818_b_h10_aa.jpg?w=960&amp;h=540" />
-  </programme>
-  <programme start="20261203174500 +0000" stop="20261203200000 +0000" channel="tnt-sport-4-fhd">
-    <title lang="en">Live: Men's Alpine Skiing World Cup</title>
-    <sub-title lang="en">Coverage from run one of the downhill event</sub-title>
-    <desc lang="en">Coverage from run one of the downhill event, which takes place in Beaver Creek, Colorado.</desc>
-    <icon src="https://tv.assets.pressassociation.io/3fd5cffb-df3a-5288-a841-896ff7c21959.jpg" />
   </programme>
   <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="tnt-sport-4-fhd">
     <title lang="en">FIA World Endurance Championship Highlights</title>
@@ -58335,11 +58115,11 @@
     <desc lang="en">AFC Fylde v Luton Town.</desc>
     <icon src="https://tv.assets.pressassociation.io/7a6bad2d-2d0f-561b-9a24-c04973efc808.jpg" />
   </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="tnt-sports-2-fhd">
-    <title lang="en">MotoGP Highlights</title>
-    <sub-title lang="en">Action from the 2026 MotoGP Grand Prix of Valencia</sub-title>
-    <desc lang="en">Action from the 2026 MotoGP Grand Prix of Valencia.</desc>
-    <icon src="https://tv.assets.pressassociation.io/0aae52b0-b692-5f01-a5b7-b561754b4f93.jpg" />
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="tnt-sports-1-fhd">
+    <title lang="en">The Emirates FA Cup</title>
+    <sub-title lang="en">Plymouth Parkway v Barnet</sub-title>
+    <desc lang="en">Plymouth Parkway v Barnet.</desc>
+    <icon src="https://tv.assets.pressassociation.io/e8699134-f0ad-5d83-82c2-85aef2bf757d.jpg" />
   </programme>
   <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="tnt-sports-2-fhd">
     <title lang="en">Jaecoo PWR</title>
@@ -58851,6 +58631,12 @@
     <desc lang="en">Israel Adesanya v Sharabutdin Magomedov. Action from the middleweight bout at anb Arena in Riyadh, Saudi Arabia, plus the undercard for UFC Fight Night 295.</desc>
     <icon src="https://tv.assets.pressassociation.io/314ef6a6-6a44-55c8-a17f-9f7750012d5d.jpg" />
   </programme>
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="tnt-sports-2-fhd">
+    <title lang="en">UFC: The Ultimate Fighter</title>
+    <sub-title lang="en">MMA fighters train and compete against each other for a contract with the UFC</sub-title>
+    <desc lang="en">MMA fighters train and compete against each other for a contract with the UFC, coached by Daniel Cormier and Michael Bisping.</desc>
+    <icon src="https://tv.assets.pressassociation.io/723b9e43-55ae-5d43-b469-2fb9043d011c.jpg" />
+  </programme>
   <programme start="20261203190000 +0000" stop="20261203223000 +0000" channel="tnt-sports-3-fhd">
     <title lang="en">Live: Snooker UK Championship</title>
     <sub-title lang="en">Further coverage from the sixth day of the tournament</sub-title>
@@ -59325,6 +59111,12 @@
     <desc lang="en">Action from run one of the giant slalom in Beaver Creek, Colorado.</desc>
     <icon src="https://tv.assets.pressassociation.io/974a2e5b-3744-56b8-9b09-77d074aff526.jpg" />
   </programme>
+  <programme start="20261207020000 +0000" stop="20261207023000 +0000" channel="tnt-sports-3-fhd">
+    <title lang="en">Men's Alpine Skiing World Cup</title>
+    <sub-title lang="en">Action from run two of the giant slalom in Beaver Creek, Colorado</sub-title>
+    <desc lang="en">Action from run two of the giant slalom in Beaver Creek, Colorado.</desc>
+    <icon src="https://tv.assets.pressassociation.io/5444950f-705d-5a21-a4c0-3d7191eb1c19.jpg" />
+  </programme>
   <programme start="20261203180000 +0000" stop="20261204060000 +0000" channel="tnt-sports-ultimate-uhd-4k">
     <title lang="en">This Is TNT Sports Ultimate</title>
     <icon src="https://tv.assets.pressassociation.io/e89fb764-5978-5bb1-8f94-045a6a859bfc.jpg" />
@@ -59420,13 +59212,6 @@
     <sub-title lang="en">The best bits from TNT Sport over the last week, includin..</sub-title>
     <desc lang="en">The best bits from TNT Sport over the last week, including exclusive interviews, the best action and so much more.</desc>
     <icon src="https://tv.assets.pressassociation.io/b14b3a39-65b6-5372-8ea1-91ead00e72c4.jpg" />
-  </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="tsn-1-fhd">
-    <title lang="en">Live: Big Day With Peter Schrager</title>
-    <desc lang="en">Peter Schrager's daily show will feature rotating panelists focusing heavily on the NFL while also providing coverage of other major sports stories.</desc>
-    <date>2026</date>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34014283_b_h8_ab.jpg?w=960&amp;h=540" />
   </programme>
   <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="tsn-1-fhd">
     <title lang="en">Live: NBA Today</title>
@@ -60793,13 +60578,6 @@
     <category lang="en">Hockey</category>
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003X4EJC.jpg?w=960&amp;h=540" />
   </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="tsn-3-fhd">
-    <title lang="en">Live: Big Day With Peter Schrager</title>
-    <desc lang="en">Peter Schrager's daily show will feature rotating panelists focusing heavily on the NFL while also providing coverage of other major sports stories.</desc>
-    <date>2026</date>
-    <category lang="en">Football</category>
-    <icon src="http://dtil.tmsimg.com/assets/p34014283_b_h8_ab.jpg?w=960&amp;h=540" />
-  </programme>
   <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="tsn-3-fhd">
     <title lang="en">Live: NBA Today</title>
     <desc lang="en">In-depth, comprehensive daily coverage of all aspects of the NBA from expert analysts.</desc>
@@ -61344,15 +61122,6 @@
     <category lang="en">Sports</category>
     <category lang="en">Hockey</category>
     <icon src="http://dtil.tmsimg.com/assets/GNLZZGG003NMHQ0.jpg?w=960&amp;h=540" />
-  </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="tudn">
-    <title lang="es">Contacto deportivo</title>
-    <desc lang="es">El destino obligado de los amantes del deporte para estar al día con las noticias más importantes y los partidos más destacados de todos los principales deportes.</desc>
-    <date>2015</date>
-    <category lang="es">News</category>
-    <category lang="es">Sports talk</category>
-    <category lang="es">Entertainment</category>
-    <icon src="http://dtil.tmsimg.com/assets/p11530834_b_h8_ae.jpg?w=960&amp;h=540" />
   </programme>
   <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="tudn">
     <title lang="es">Línea de cuatro</title>
@@ -61997,8 +61766,13 @@
     <category lang="es">Sports talk</category>
     <icon src="http://dtil.tmsimg.com/assets/p9395095_b_h8_ac.jpg?w=960&amp;h=540" />
   </programme>
-  <programme start="20261204023000 +0700" stop="20261204030000 +0700" channel="tvonenews.com">
-    <title lang="id">Kabar Utama 2</title>
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="tudn">
+    <title lang="es">Liga MX en 60</title>
+    <desc lang="es">Compacto de la semifinal de ida del Torneo Apertura 2026. Disputado el 2 de diciembre de 2026 en el Nemesio Díez.</desc>
+    <category lang="es">Sports</category>
+    <category lang="es">Classic Sport Event</category>
+    <category lang="es">Soccer</category>
+    <icon src="http://dtil.tmsimg.com/assets/p9938409_b_h10_aa.jpg?w=960&amp;h=540" />
   </programme>
   <programme start="20261204030000 +0700" stop="20261204033000 +0700" channel="tvonenews.com">
     <title lang="id">Kabar Merah Putih</title>
@@ -62209,9 +61983,6 @@
   </programme>
   <programme start="20261206230000 +0700" stop="20261207000000 +0700" channel="tvonenews.com">
     <title lang="id">Kabar Utama 2</title>
-  </programme>
-  <programme start="20261203120000 -0600" stop="20261203140000 -0600" channel="tyc-sport">
-    <title lang="es">Líbero</title>
   </programme>
   <programme start="20261203140000 -0600" stop="20261203160000 -0600" channel="tyc-sport">
     <title lang="es">Sportia</title>
@@ -62869,14 +62640,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/5964b91d-8aec-40ff-a488-43afde2c5f00/16-9" />
     <episode-num system="xmltv_ns">.12.</episode-num>
   </programme>
-  <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="uk-sky-sports-cricket-fhd">
-    <title lang="en">T20 England v India Highlights</title>
-    <desc lang="en">England attempt to round off an emphatic series win over India in the fifth and final match. An English victory would see Harry Brook's side become the number one ranked T20 side. (11.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Cricket</category>
-    <icon src="https://images.metadata.sky.com/pd-image/55f74b4c-a647-4981-9789-1a7c7ed74618/16-9" />
-    <episode-num system="onscreen">07</episode-num>
-  </programme>
   <programme start="20261203200000 +0000" stop="20261203210000 +0000" channel="uk-sky-sports-cricket-fhd">
     <title lang="en">WBBL Melbourne.R v Brisbane.H Hlts</title>
     <desc lang="en">The Women's Big Bash League knockouts get underway with a Knockout clash as Brisbane Heat and Melbourne Renegades vie for a place in the Challenger. (01.</desc>
@@ -63463,14 +63226,6 @@
     <category lang="en">American Football</category>
     <icon src="https://images.metadata.sky.com/pd-image/39596e73-2841-42f0-b369-acaba1298a03/16-9" />
     <episode-num system="xmltv_ns">.12.</episode-num>
-  </programme>
-  <programme start="20261203193000 +0000" stop="20261203200000 +0000" channel="uk-sky-sports-football-fhd">
-    <title lang="en">EFL League Two Goals Show</title>
-    <desc lang="en">A round-up of the Sky Bet League Two goals from the latest batch of fixtures during the 2026-27 season.</desc>
-    <category lang="en">Sports</category>
-    <category lang="en">Football</category>
-    <icon src="https://images.metadata.sky.com/pd-image/840817ad-27b7-4225-8c02-6dd4d66f9542/16-9" />
-    <episode-num system="xmltv_ns">.17.</episode-num>
   </programme>
   <programme start="20261203200000 +0000" stop="20261203201500 +0000" channel="uk-sky-sports-football-fhd">
     <title lang="en">Scottish Premiership Round Up Show</title>
@@ -66007,14 +65762,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/4e83b9b4-2621-4ca4-ac63-a7dd602eab9e/16-9" />
     <episode-num system="onscreen">12</episode-num>
   </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="usa-network-east">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Discussion and analysis of Premier League soccer.</desc>
-    <date>2013</date>
-    <category lang="en">Sports talk</category>
-    <category lang="en">Soccer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10111467_b_h10_ab.jpg?w=960&amp;h=540" />
-  </programme>
   <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="usa-network-east">
     <title lang="en">Live: Premier League Soccer</title>
     <desc lang="en">Tottenham Hotspur host Fulham in the Premier League at Tottenham Hotspur Stadium. Eighth in the table, Spurs have won four of their last five league games, while Fulham arrive 17th and winless in their last four.</desc>
@@ -66863,13 +66610,19 @@
     <icon src="http://dtil.tmsimg.com/assets/p184536_b_h8_ec.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S18 E8</episode-num>
   </programme>
-  <programme start="20261203190000 +0000" stop="20261203200000 +0000" channel="usa-network-west">
-    <title lang="en">Premier League Live</title>
-    <desc lang="en">Discussion and analysis of Premier League soccer.</desc>
-    <date>2013</date>
-    <category lang="en">Sports talk</category>
-    <category lang="en">Soccer</category>
-    <icon src="http://dtil.tmsimg.com/assets/p10111467_b_h10_ab.jpg?w=960&amp;h=540" />
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="usa-network-east">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">Decline and Fall</sub-title>
+    <desc lang="en">The powerful family behind a retail empire defends one of its own from a bartender's rape accusation.</desc>
+    <date>2017</date>
+    <category lang="en">Series</category>
+    <category lang="en">Crime drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Action</category>
+    <category lang="en">Thriller</category>
+    <category lang="en">Mystery</category>
+    <icon src="http://dtil.tmsimg.com/assets/p184536_b_h8_ec.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S18 E9</episode-num>
   </programme>
   <programme start="20261203200000 +0000" stop="20261203220000 +0000" channel="usa-network-west">
     <title lang="en">Live: Premier League Soccer</title>
@@ -67719,6 +67472,20 @@
     <icon src="http://dtil.tmsimg.com/assets/p184536_b_h8_ec.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">S15 E13</episode-num>
   </programme>
+  <programme start="20261207020000 +0000" stop="20261207030000 +0000" channel="usa-network-west">
+    <title lang="en">Law &amp; Order: Special Victims Unit</title>
+    <sub-title lang="en">Undercover Mother</sub-title>
+    <desc lang="en">While working undercover to bust a sex trafficking ring, Carisi meets a woman who embedded herself in the organization in hope of finding and saving her daughter; Sgt. Benson is faced with a life-changing revelation.</desc>
+    <date>2015</date>
+    <category lang="en">Series</category>
+    <category lang="en">Crime drama</category>
+    <category lang="en">Drama</category>
+    <category lang="en">Action</category>
+    <category lang="en">Thriller</category>
+    <category lang="en">Mystery</category>
+    <icon src="http://dtil.tmsimg.com/assets/p184536_b_h8_ec.jpg?w=960&amp;h=540" />
+    <episode-num system="onscreen">S16 E15</episode-num>
+  </programme>
   <programme start="20261203230400 -0600" stop="20261204000300 -0600" channel="wwe-hd">
     <title lang="en">Alaska State Troopers</title>
   </programme>
@@ -68033,5 +67800,8 @@
   </programme>
   <programme start="20261206190000 -0600" stop="20261206200000 -0600" channel="wwe-hd">
     <title lang="en">Storage Wars</title>
+  </programme>
+  <programme start="20261206200000 -0600" stop="20261206210000 -0600" channel="wwe-hd">
+    <title lang="en">Storage Wars: Back to the Locker</title>
   </programme>
 </tv>
