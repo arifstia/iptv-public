@@ -31,7 +31,7 @@ http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tle01b1lTJwbnHZCEbSKUblqVkzQeW
 
 #EXTINF:-1 tvg-id="Trans7.id" tvg-logo="https://www.transtv.co.id/themes/v25.7/src/assets/logo/01-t7.png",Trans7 (Transmedia)
 #EXTGRP:Indonesia Channels
-http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlWKvEl2xDM1Iv7KYt6gTkuEwnZU7CTh5resN6zZe-1u_
+http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfUXuBXmvsDXhW_yKcayRd8gd_cU-DzE1caM7fT87hUM
 
 #EXTINF:-1 tvg-id="CNNIndonesia.id" tvg-logo="https://cdn.cnnindonesia.com/cnnid/images/logo_cnn_fav.png?v=12.6.0",CNN Indonesia 
 #EXTGRP:Indonesia Channels
@@ -77,6 +77,7 @@ https://lingkartv.my.id/hls/lingkartv.m3u8
 #EXTINF:-1 tvg-logo="https://i.imgur.com/c4qsxIn.png" ,BERITA SATU
 #EXTGRP:Indonesia Channels
 http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTiVSmwGR2_fGOhKigl4W0HfXOIxugvyKKb7O_BoT6z4
+
 #<========== SPORTS ==============>
 
 #EXTINF:-1 tvg-id="TVRISport.id" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/tvrisport.png?raw=true" group-title="SPORTS",TVRI Sport
