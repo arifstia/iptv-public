@@ -8702,13 +8702,6 @@
     <category lang="en">Badminton</category>
     <icon src="https://s3-ap-southeast-1.amazonaws.com/ams-astro/production/images/KXPET.jpg" />
   </programme>
-  <programme start="20261203125500 -0600" stop="20261203140500 -0600" channel="auto.golf.channel">
-    <title lang="pl">Sojusz zemsty: Rosja, Chiny, Iran</title>
-    <title lang="xx">Russie, Chine, Iran - La revanche des empires</title>
-    <desc lang="pl">Tajemnice sojuszu między Xi Jinpingiem, Władimirem Putinem i przywódcami Iranu. Wizja świata tych polityków bez dominacji Zachodu jest pełna mrocznych intencji. Twórcy dokumentu ukazują ich strategie.</desc>
-    <date>2024</date>
-    <category lang="pl">film dokumentalny</category>
-  </programme>
   <programme start="20261203140500 -0600" stop="20261203144500 -0600" channel="auto.golf.channel">
     <title lang="pl">1992: Wielka Gra</title>
     <desc lang="pl">Opowieść o sukcesie Polski podczas igrzysk w Barcelonie. Biało-Czerwoni przegrali w finale z Hiszpanami 2:3, ale wracali do kraju jako bohaterowie. W filmie wystąpią m.in. członkowie srebrnej drużyny.</desc>
@@ -13418,10 +13411,6 @@
     <category lang="en">Card games</category>
     <icon src="http://dtil.tmsimg.com/assets/p11340018_b_h10_ae.jpg?w=960&amp;h=540" />
   </programme>
-  <programme start="20261203205500 +0100" stop="20261203210500 +0100" channel="cz-nova-sport-1-hd">
-    <title lang="cs">Sportovní noviny</title>
-    <desc lang="cs">Přehled nejdůležitějších sportovních událostí doma i ve světě. Aktuální reportáže a Borec na konec.</desc>
-  </programme>
   <programme start="20261203210500 +0100" stop="20261203213500 +0100" channel="cz-nova-sport-1-hd">
     <title lang="cs">DFB-Pokal Highlights</title>
     <desc lang="cs">(3) Sestřih utkání 3. kola německého fotbalového poháru DFB-Pokal.</desc>
@@ -16012,18 +16001,6 @@
     <category lang="en">Football</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/776119_PL_Feature.png" />
     <episode-num system="onscreen">S26E64</episode-num>
-  </programme>
-  <programme start="20261203140000 -0600" stop="20261203140300 -0600" channel="duck-tv">
-    <title lang="pl">Mimo i Bobo</title>
-    <title lang="xx">Mimo \u0026 Bobo</title>
-    <desc lang="pl">Przygody Mimo - małego, słodkiego misia pandy - oraz jego wiernego przyjaciela Bobo.</desc>
-    <category lang="pl">serial animowany</category>
-  </programme>
-  <programme start="20261203140300 -0600" stop="20261203140500 -0600" channel="duck-tv">
-    <title lang="pl">Hubbi i jego koledzy</title>
-    <title lang="xx">Hubbi and Friends</title>
-    <desc lang="pl">Wędrowni majsterkowicze, którzy naprawiają to, co niekoniecznie jest zepsute, przeżywają wiele zabawnych przygód.</desc>
-    <category lang="pl">serial animowany</category>
   </programme>
   <programme start="20261203140500 -0600" stop="20261203140700 -0600" channel="duck-tv">
     <title lang="pl">Mimo i Bobo</title>
@@ -25854,6 +25831,18 @@
     <title lang="pl">Kolorowe koło</title>
     <desc lang="pl">Mały szczeniak używa kolorowego koła, żeby znaleźć swojego małego przyjaciela w lesie.</desc>
     <category lang="pl">program dla dzieci</category>
+  </programme>
+  <programme start="20261206200200 -0600" stop="20261206200400 -0600" channel="duck-tv">
+    <title lang="pl">Grupy</title>
+    <title lang="xx">Groups</title>
+    <desc lang="pl">Przyjacielski lisek uczy się, co znaczą pojęcia grup i podobieństwa.</desc>
+    <category lang="pl">serial animowany</category>
+  </programme>
+  <programme start="20261206200400 -0600" stop="20261206200700 -0600" channel="duck-tv">
+    <title lang="pl">Kolorowa magia</title>
+    <title lang="xx">Color magic</title>
+    <desc lang="pl">Plamy farb opowiadają najmłodszym widzom o kolorach.</desc>
+    <category lang="pl">serial animowany</category>
   </programme>
   <programme start="20261203205000 +0100" stop="20261203231000 +0100" channel="es-dazn-1-fhd">
     <title lang="es">Premier League</title>
@@ -47126,9 +47115,6 @@
   <programme start="20261206235500 +0700" stop="20261207004500 +0700" channel="mdtv-net">
     <title lang="id">86</title>
   </programme>
-  <programme start="20261204030000 +0700" stop="20261204030500 +0700" channel="metrotv.manual">
-    <title lang="id">Metro TV</title>
-  </programme>
   <programme start="20261204030500 +0700" stop="20261204033000 +0700" channel="metrotv.manual">
     <title lang="id">Metro TV</title>
   </programme>
@@ -47545,13 +47531,6 @@
   </programme>
   <programme start="20261206163000 +0700" stop="20261206170000 +0700" channel="metrotv.manual">
     <title lang="id">Metro TV</title>
-  </programme>
-  <programme start="20261203180000 +0000" stop="20261203200500 +0000" channel="milan-tv">
-    <title lang="it">Milan v Parma Review</title>
-    <desc lang="it">Il Milan e in campo e il Club Channel rossonero segue la squadra con cuore e passione.</desc>
-    <category lang="it">Informazione</category>
-    <category lang="it">Sport</category>
-    <icon src="https://guidatv.sky.it/uuid/SportCalcio_Cover_JgZRMKTlp.png" />
   </programme>
   <programme start="20261203200500 +0000" stop="20261203215000 +0000" channel="milan-tv">
     <title lang="it">ONTHISDAY REVIEW</title>
