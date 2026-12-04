@@ -3,7 +3,7 @@ name: Update EPG
 
 on:
   schedule:
-    - cron: "0 20 * * *"   # 03:00 WIB
+    - cron: "0 18 * * *"   # 01:00 WIB
   workflow_dispatch:
   push:
     branches: [main]
