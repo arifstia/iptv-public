@@ -18,7 +18,7 @@ Playlist utama berisi 327 entri: 209 channel live dan 118 entri film/VOD.
 |---|---:|---|
 | Indonesia | 15 | [indonesia.m3u](playlists/indonesia.m3u) |
 | Sports | 21 | [sports.m3u](playlists/sports.m3u) |
-| Kids | 7 | [kids.m3u](playlists/kids.m3u) |
+| Kids | 8 | [kids.m3u](playlists/kids.m3u) |
 | News | 6 | [news.m3u](playlists/news.m3u) |
 | Religion | 3 | [religion.m3u](playlists/religion.m3u) |
 | Documentary | 2 | [documentary.m3u](playlists/documentary.m3u) |

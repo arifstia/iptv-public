@@ -9,7 +9,7 @@ OUTPUT = ROOT / "playlists"
 GROUP_CATEGORIES = {
     "indonesia": ["Indonesia Channels"],
     "sports": ["SPORTS"],
-    "kids": ["Kids Channel"],
+    "kids": ["Kids Channel", "kids channels"],
     "vod-indo": ["VOD INDO"],
 }
 
@@ -68,7 +68,7 @@ for entry in channels:
 
     # Prioritaskan group-title
     for category, groups in GROUP_CATEGORIES.items():
-        if group in groups:
+        if group.casefold() in {g.casefold() for g in groups}:
             category_found = category
             break
 

@@ -1,4 +1,4 @@
-Live channel cocok: 171/209  (programme: 11613)
+Live channel cocok: 171/209  (programme: 11588)
 
 === COCOK ===
 [100] Indosiar HD                                   -> indosiar.manual                     (Indosiar.id)
@@ -208,7 +208,7 @@ Live channel cocok: 171/209  (programme: 11613)
       Kozoom TV                                     [SPORTS]
       American Ninja Warrior                        [SPORTS]
       DW Español (1080p)                            [SPORTS]
-      EBS Korea Family                              [kids channels]
+      EBS Korea Family                              [Kids Channel]
       Baby Shark TV                                 [Kids Channel]
       Real Wild                                     [PENGETAHUAN]
       Wired 2 Fish                                  [PENGETAHUAN]

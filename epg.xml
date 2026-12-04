@@ -3956,10 +3956,6 @@
   <programme start="20261206183500 +0700" stop="20261206190000 +0700" channel="Nickelodeon.id">
     <title lang="id">The Thundermans: Undercover</title>
   </programme>
-  <programme start="20261204023000 +0700" stop="20261204024500 +0700" channel="RealMadridTVEnglish.es@SD">
-    <title lang="id">Real Madrid News</title>
-    <desc lang="id">Broadcast around the world with the latest updates from the world's biggest football club.</desc>
-  </programme>
   <programme start="20261204024500 +0700" stop="20261204045000 +0700" channel="RealMadridTVEnglish.es@SD">
     <title lang="id">Youth League: Real Madrid U19 vs RB Leipzig</title>
     <desc lang="id">Matchday 3 of theYouth League Real Madrid host RB Leipzig in the Estadio Alfredo Di Stefano.</desc>
@@ -6029,12 +6025,6 @@
     <desc lang="sr">Primera ili popularno La Liga prva je španska fudbalska liga. Sa čak 22 osvojene titule prvaka Evrope španska Primera godinama se smatra najboljom evropskom fudbalskom ligom. Osnovana 1929. godine, Primera broji 20 ekipa koje u 38 kola sezone pokušavaju skupiti najveći broj bodova. To je najviše puta pošlo za rukom madridskom Realu dok je druga najuspešnija ekipa Barselona. Uz vrhunske ekipe špansku ligu krasi i izrazito tehnički mentalitet igre većine klubova sa ciljem za nadigravanjem protivnika.</desc>
     <category lang="sr">Fudbal</category>
     <icon src="https://mediasb2c.mts.rs/medias/5-888bf245b6004b38a6a5993e90e6bf1e.jpg?context=bWFzdGVyfHJvb3R8MTg3MDh8aW1hZ2UvanBlZ3xhRGMxTDJnMk1TODJPVGN4TVRJeU5UQXlPRFl6T0M4MVh6ZzRPR0ptTWpRMVlqWXdNRFJpTXpoaE5tRTFPVGt6WlRrd1pUWmlaakZsTG1wd1p3fGU5ZTY5NjZhZTBlMDQ5ODE0Njc1NjNmMzEwZTc5ZGQ2N2FkMzQ2ZTRhZjZlMzcwMDdmYWNkMjcxMTIyNTM2NTc" />
-  </programme>
-  <programme start="20261203200000 +0100" stop="20261203204500 +0100" channel="arena-sport-3-premium-fhd">
-    <title lang="sr">Menjajući igru</title>
-    <desc lang="sr">Menjajući igru donosi dosad neispričane priče o heroinama koje su promenile pravila fudbala. Estefanija Banini, Vanina Korea i Džulijana Kastro svakodnevno se bore za svoje snove, ruše zastarele stereotipe, probijaju barijere i inspirišu milione ljudi, dokazujući da fudbal pripada i ženama.</desc>
-    <category lang="sr">Info</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-7210e3511b364474b1ff5655bbf8c93f.jpg?context=bWFzdGVyfHJvb3R8MjYzNzl8aW1hZ2UvanBlZ3xhRE5sTDJoalpTODJPVGN4TVRNeE1Ua3lPVE0zTkM4MVh6Y3lNVEJsTXpVeE1XSXpOalEwTnpSaU1XWm1OVFkxTldKaVpqaGpPVE5tTG1wd1p3fDljNWJlZmRkMmViOTQ5YTljMTNiNzBhYTlhNjFiZjU2YTFhY2M3MzhkZDQ0ZDQ1NjFiZjU2NjY5ZjIxMGYxN2M" />
   </programme>
   <programme start="20261203204500 +0100" stop="20261203230000 +0100" channel="arena-sport-3-premium-fhd">
     <title lang="sr">Košarka - Euroleague: Hapoel Tel Aviv - Milano</title>
@@ -13473,14 +13463,6 @@
     <category lang="en">Card games</category>
     <icon src="http://dtil.tmsimg.com/assets/p11340018_b_h10_ae.jpg?w=960&amp;h=540" />
   </programme>
-  <programme start="20261203191500 +0100" stop="20261203204500 +0100" channel="cz-nova-sport-1-hd">
-    <title lang="cs">Füchse Berlin - TSV Hannover-Burgdorf</title>
-    <desc lang="cs">Záznam 14. kola německé Opel Handball-Bundesligy.</desc>
-  </programme>
-  <programme start="20261203204500 +0100" stop="20261203205500 +0100" channel="cz-nova-sport-1-hd">
-    <title lang="cs">České taekwondo ITF</title>
-    <desc lang="cs">(4) MCŘ taekwondo ITF mistrovských pásků.</desc>
-  </programme>
   <programme start="20261203205500 +0100" stop="20261203210500 +0100" channel="cz-nova-sport-1-hd">
     <title lang="cs">Sportovní noviny</title>
     <desc lang="cs">Přehled nejdůležitějších sportovních událostí doma i ve světě. Aktuální reportáže a Borec na konec.</desc>
@@ -14219,11 +14201,6 @@
     <icon src="https://cdn.sincroguia.tv/storage/52629/dd2ecee6f1a344f98ab97e7a27474912.jpeg" />
     <episode-num system="onscreen">S2026</episode-num>
   </programme>
-  <programme start="20261203202000 +0100" stop="20261203205000 +0100" channel="de-dazn-1-hd">
-    <title lang="de">Serie A Top Goals 26/27</title>
-    <category lang="de">Magazin</category>
-    <icon src="https://epg-image.hoerzu.de/780x468/359.jpg" />
-  </programme>
   <programme start="20261203205000 +0100" stop="20261203230000 +0100" channel="de-dazn-1-hd">
     <title lang="de">Coppa Italia 26/27</title>
     <category lang="de">Sport</category>
@@ -14450,11 +14427,6 @@
     <title lang="de">Sendepause</title>
     <category lang="de">Verschiedenes</category>
     <icon src="https://epg-image.tvdigital.de/780x468/13135553.jpg" />
-  </programme>
-  <programme start="20261203202000 +0100" stop="20261203204500 +0100" channel="de-dazn-2-hd">
-    <title lang="de">Das Herz des deutschen Fußballs</title>
-    <category lang="de">Magazin</category>
-    <icon src="https://epg-image.hoerzu.de/780x468/1180.jpg" />
   </programme>
   <programme start="20261203204500 +0100" stop="20261203211500 +0100" channel="de-dazn-2-hd">
     <title lang="de">Das Herz des deutschen Fußballs</title>
@@ -14692,14 +14664,6 @@
     <title lang="de">Sendepause</title>
     <category lang="de">Verschiedenes</category>
     <icon src="https://epg-image.tvdigital.de/780x468/13135553.jpg" />
-  </programme>
-  <programme start="20261203143000 +0000" stop="20261203195000 +0000" channel="dstv-supersport-grandstand">
-    <title lang="en">PGA Champions '26 World Champ Cup D1</title>
-    <sub-title lang="en">PGA Tour Champions - Skechers World Champions Cup supporting Shriners Children's Day 1</sub-title>
-    <desc lang="en">'PGA Tour Champions - Skechers World Champions Cup supporting Shriners Children's Day 1'. LIVE From Feather Sound Country Club - Florida, USA.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Golf</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/707246_SkechersWorldChamps.png" />
   </programme>
   <programme start="20261203195000 +0000" stop="20261203221000 +0000" channel="dstv-supersport-grandstand">
     <title lang="en">PL 26/27: Tottenham v Fulham</title>
@@ -15348,22 +15312,6 @@
     <category lang="en">Sport</category>
     <category lang="en">Golf</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/801343_DP_World_Tour_Capital_comAustralianOpen.png" />
-  </programme>
-  <programme start="20261203194000 +0000" stop="20261203194500 +0000" channel="dstv-supersport-maximo">
-    <title lang="en">CCC Destaque 26/27: CSF v BB</title>
-    <sub-title lang="en">Taça das Confederações da CAF Destaque - 1ª Jornada: CS Sfaxien vs Black Bulls</sub-title>
-    <desc lang="en">'Taça das Confederações da CAF Destaque - 1ª Jornada: CS Sfaxien vs Black Bulls'. A partir do Stade Taieb - Mehiri - Sfax, Tunísia.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Football</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/802438_SG_200465136_LPS.jpg" />
-  </programme>
-  <programme start="20261203194500 +0000" stop="20261203195000 +0000" channel="dstv-supersport-maximo">
-    <title lang="en">CCL Destaques 26/27: PET v NDB</title>
-    <sub-title lang="en">TotalEnergies CAF Liga dos Campeões - 1ª Jornada: Petro de Luanda vs FC Nouadhibou</sub-title>
-    <desc lang="en">'TotalEnergies CAF Liga dos Campeões - 1ª Jornada: Petro de Luanda vs FC Nouadhibou'. A partir do 11 Novembro - Luanda, Angola.</desc>
-    <category lang="en">Sport</category>
-    <category lang="en">Football</category>
-    <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/802444_SG_200465183_LPS.jpg" />
   </programme>
   <programme start="20261203195000 +0000" stop="20261203221000 +0000" channel="dstv-supersport-maximo">
     <title lang="en">LI 26/27: TOT v FUL</title>
@@ -16109,39 +16057,6 @@
     <category lang="en">Football</category>
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/776119_PL_Feature.png" />
     <episode-num system="onscreen">S26E64</episode-num>
-  </programme>
-  <programme start="20261203134100 -0600" stop="20261203134500 -0600" channel="duck-tv">
-    <title lang="pl">Mały Didy</title>
-    <title lang="xx">Didy baby</title>
-    <desc lang="pl">Przygody małych zwierzątek w pieluszkach, które w zabawny sposób uczą, jak pomagać sobie nawzajem.</desc>
-    <category lang="pl">serial animowany</category>
-  </programme>
-  <programme start="20261203134500 -0600" stop="20261203134700 -0600" channel="duck-tv">
-    <title lang="pl">Afryka</title>
-    <title lang="xx">Africa</title>
-    <desc lang="pl">Przedstawiamy afrykańskie zwierzęta w ich naturalnym środowisku.</desc>
-    <category lang="pl">serial dla dzieci</category>
-  </programme>
-  <programme start="20261203134700 -0600" stop="20261203135000 -0600" channel="duck-tv">
-    <title lang="pl">Toby McFly</title>
-    <desc lang="pl">Piesek pilot Toby McFly pokazuje widzom, jak wygląda świat z góry. Podgląda przyrodę, zwierzęta, ludzi. Lata nad przeróżnymi obiektami, niekiedy lądując i podziwiając z bliska najciekawsze miejsca.</desc>
-    <category lang="pl">serial animowany</category>
-  </programme>
-  <programme start="20261203135000 -0600" stop="20261203135300 -0600" channel="duck-tv">
-    <title lang="pl">Dźwięki wokół nas</title>
-    <desc lang="pl">Świat jest pełen zabawnych, ekscytujących i dziwnych dźwięków. Liza i Ben, czarodziejskie bliźnięta, pomogą nam zidentyfikować źródła dźwięków, które słyszymy każdego dnia.</desc>
-    <category lang="pl">program dla dzieci</category>
-  </programme>
-  <programme start="20261203135300 -0600" stop="20261203135600 -0600" channel="duck-tv">
-    <title lang="pl">Mimo i Bobo</title>
-    <title lang="xx">Mimo \u0026 Bobo</title>
-    <desc lang="pl">Przygody Mimo - małego, słodkiego misia pandy - oraz jego wiernego przyjaciela Bobo.</desc>
-    <category lang="pl">serial animowany</category>
-  </programme>
-  <programme start="20261203135600 -0600" stop="20261203135700 -0600" channel="duck-tv">
-    <title lang="pl">Elfy przyrody</title>
-    <desc lang="pl">Elfy przyrody pokazują, jak zmieniają się pory roku oraz jak zwierzęta i rośliny cieszą się ze zróżnicowanej pogody.</desc>
-    <category lang="pl">program dla dzieci</category>
   </programme>
   <programme start="20261203135700 -0600" stop="20261203135900 -0600" channel="duck-tv">
     <title lang="pl">Lola i Liczby</title>
@@ -25960,11 +25875,35 @@
     <desc lang="pl">Codzienne życie sympatycznych mieszkańców wsi.</desc>
     <category lang="pl">program dla dzieci</category>
   </programme>
-  <programme start="20261203203000 +0100" stop="20261203205000 +0100" channel="es-dazn-1-fhd">
-    <title lang="es">DAZN 1</title>
-    <desc lang="es">DAZN 1.</desc>
-    <date>2026</date>
-    <icon src="https://cdn.sincroguia.tv/storage/50045/21_4.jpg" />
+  <programme start="20261206194500 -0600" stop="20261206194800 -0600" channel="duck-tv">
+    <title lang="pl">Jaki jest twój zawód</title>
+    <title lang="xx">What's your job?</title>
+    <desc lang="pl">W zabawny sposób prezentowane są różne rodzaje zawodów.</desc>
+    <category lang="pl">serial dla dzieci</category>
+  </programme>
+  <programme start="20261206194800 -0600" stop="20261206195000 -0600" channel="duck-tv">
+    <title lang="pl">Kolorowa magia</title>
+    <title lang="xx">Color magic</title>
+    <desc lang="pl">Plamy farb opowiadają najmłodszym widzom o kolorach.</desc>
+    <category lang="pl">serial animowany</category>
+  </programme>
+  <programme start="20261206195000 -0600" stop="20261206195300 -0600" channel="duck-tv">
+    <title lang="pl">Muzeum</title>
+    <title lang="xx">In the Museum</title>
+    <desc lang="pl">Dzielny klaun poszukuje zaginionych zwierząt, które zniknęły z obrazów w muzeum.</desc>
+    <category lang="pl">serial animowany</category>
+  </programme>
+  <programme start="20261206195300 -0600" stop="20261206195600 -0600" channel="duck-tv">
+    <title lang="pl">Jaki jest twój zawód</title>
+    <title lang="xx">What's your job?</title>
+    <desc lang="pl">W zabawny sposób prezentowane są różne rodzaje zawodów.</desc>
+    <category lang="pl">serial dla dzieci</category>
+  </programme>
+  <programme start="20261206195600 -0600" stop="20261206195900 -0600" channel="duck-tv">
+    <title lang="pl">Muzeum</title>
+    <title lang="xx">In the Museum</title>
+    <desc lang="pl">Dzielny klaun poszukuje zaginionych zwierząt, które zniknęły z obrazów w muzeum.</desc>
+    <category lang="pl">serial animowany</category>
   </programme>
   <programme start="20261203205000 +0100" stop="20261203231000 +0100" channel="es-dazn-1-fhd">
     <title lang="es">Premier League</title>
@@ -26153,12 +26092,6 @@
     <date>2025</date>
     <icon src="https://cdn.sincroguia.tv/storage/53338/403.jpg" />
     <episode-num system="onscreen">S2025</episode-num>
-  </programme>
-  <programme start="20261203183800 +0100" stop="20261203205300 +0100" channel="es-dazn-2-fhd">
-    <title lang="es">DAZN 2</title>
-    <desc lang="es">DAZN 2.</desc>
-    <date>2026</date>
-    <icon src="https://cdn.sincroguia.tv/storage/49646/208_2.jpg" />
   </programme>
   <programme start="20261203205300 +0100" stop="20261203230600 +0100" channel="es-dazn-2-fhd">
     <title lang="es">Copa de Italia</title>
@@ -31645,16 +31578,6 @@
     <category lang="nl">American football</category>
     <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p191277_b_v11_bc.jpg?supportsTransparency=false" />
   </programme>
-  <programme start="20261203192700 +0000" stop="20261203195700 +0000" channel="espn4.nl">
-    <title lang="nl">NHL On The Fly</title>
-    <sub-title lang="nl">Aflevering 217</sub-title>
-    <desc lang="nl">Uitzending vanuit de studio, met analyses en hoogtepunten van de recente NHL-wedstrijden.</desc>
-    <date>2026</date>
-    <category lang="nl">Sport</category>
-    <category lang="nl">IJshockey</category>
-    <icon src="https://staticqbr-prod-nl.gnp.cloud.ziggogo.tv/image-service/ImagesEPG/EventImages/p31937368_b_v12_aa.jpg?supportsTransparency=false" />
-    <episode-num system="onscreen">E217</episode-num>
-  </programme>
   <programme start="20261203195700 +0000" stop="20261203214300 +0000" channel="espn4.nl">
     <title lang="nl">AFC Champions League Two</title>
     <sub-title lang="nl">Adelaide United - BG Pathum United</sub-title>
@@ -34202,15 +34125,6 @@
     <icon src="http://dtil.tmsimg.com/assets/p34411782_b_h8_aa.jpg?w=960&amp;h=540" />
     <episode-num system="onscreen">E6</episode-num>
   </programme>
-  <programme start="20261203174500 +0000" stop="20261203194500 +0000" channel="fr-bein-sports-1-fhd">
-    <title lang="fr">Handball : Ligue des champions</title>
-    <desc lang="fr">Retransmission des matchs de la Ligue des Champions de handball, compétition de clubs de handball la plus importante en Europe.</desc>
-    <category lang="fr">Handball</category>
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/3/3/7/16476733.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/2/3/7/16476732.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/6/3/7/16476736.jpg" />
-    <icon src="http://static-cdn.tv.sfr.net/data/img/pl/1/1/5/15857511.jpg" />
-  </programme>
   <programme start="20261203194500 +0000" stop="20261203214500 +0000" channel="fr-bein-sports-1-fhd">
     <title lang="fr">Handball : Ligue des champions</title>
     <desc lang="fr">Pour cette 3e journée du tour principal de la Ligue des champions, le champion d'Europe en titre, le FC Barcelone, se déplace sur le parquet du Sporting. Timothey N'Guessan et ses coéquipiers sont logiquement favoris de ce duel mais ils se doivent de remporter la rencontre dans une compétition où chaque point compte.</desc>
@@ -35789,12 +35703,6 @@
     <date>2026</date>
     <category lang="el">Ποδόσφαιρο</category>
     <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/12/01/d1693dcc_c597_469c_8b86_b15e85a711cc_xl.jpg" />
-  </programme>
-  <programme start="20261203113000 -0600" stop="20261203134500 -0600" channel="gr-nova-sport-4-fhd">
-    <title lang="el">Μπασκόνια - Αναντολού Εφές : EuroLeague 2026/27</title>
-    <desc lang="el">EuroLeague 2026/27. Ενας ακόμη σημαντικός αγώνας της κορυφαίας ευρωπαϊκής διασυλλογικής διοργάνωσης μπάσκετ έρχεται στις οθόνες σας! Οι κορυφαίες ομάδες της Ευρώπης δίνουν τον καλύτερό τους εαυτό με μοναδικό στόχο το Final Four και την πολυπόθητη 'κούπα'.</desc>
-    <category lang="el">Μπάσκετ</category>
-    <icon src="https://images-web.forthnet-be.cdn.united.cloud/144852fe/2026/11/20/405dcb39_da2d_4d83_964c_9a258ec4bec9_stb_xl.jpg" />
   </programme>
   <programme start="20261203134500 -0600" stop="20261203154500 -0600" channel="gr-nova-sport-4-fhd">
     <title lang="el">Ρεάλ Μαδρίτης - Μπαρτσελόνα (Ζ) : EuroLeague 2026/27</title>
@@ -37515,11 +37423,6 @@
     <desc lang="hr">Tijekom ekspedicije na krajnjem sjeveru Europe, elitni kajakaš Aniol Serrasolses suočava se s ledenim vodama i ekstremnim uvjetima u pokušaju ostvarenja jedinstvenog sportskog pothvata.</desc>
     <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/ff6c99b741354a218e4012dc8d52bad1_thumb.jpg" />
   </programme>
-  <programme start="20261203190000 +0100" stop="20261203204500 +0100" channel="hr-arena-sport-5-fhd">
-    <title lang="hr">Nogomet – Copa Libertadores: Finale</title>
-    <desc lang="hr">Palmeiras i Estudiantes igraju finale Copa Libertadoresa u Montevideu. Brazilci, trostruki su prvaci, nastupaju u drugom uzastopnom finalu, dok Argentinci prvi put od 2009. love naslov.</desc>
-    <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/0877b82797514266a65d1490d54e7ea9_thumb.jpg" />
-  </programme>
   <programme start="20261203204500 +0100" stop="20261203230000 +0100" channel="hr-arena-sport-5-fhd">
     <title lang="hr">Rukomet – Ehf Liga Prvaka: Sporting – Barcelona</title>
     <desc lang="hr">FC Barcelona HB je EHF Ligu prvaka otvorila s dvije pobjede.</desc>
@@ -38295,10 +38198,6 @@
     <desc lang="hr">Nova sezona Copa Libertadores 2026 počinje 3. veljače! Finalna utakmica igra se 28. studenog u Montevideu.</desc>
     <icon src="http://epg.bnet.hr/images/https://cdn.a1xploretv.hr/cdn_publish/epg/498x280_event_thumb/78aa23df39694f70944d7030f8beb378_thumb.jpg" />
   </programme>
-  <programme start="20261203133000 -0600" stop="20261203135000 -0600" channel="hub-premier-1">
-    <title lang="en">PREMIER LEAGUE LIVE</title>
-    <desc lang="en">Live. Highlight match action from the Premier League's 2026/27 season.</desc>
-  </programme>
   <programme start="20261203135000 -0600" stop="20261203160000 -0600" channel="hub-premier-1">
     <title lang="en">Tottenham Hotspur v Fulham (MW13)</title>
     <desc lang="en">Live. Live match action from the latest match round of the Premier League, with insight, analysis, and reaction from our expert panel of studio guests.</desc>
@@ -38865,9 +38764,6 @@
   <programme start="20261205170000 -0600" stop="20261205220000 -0600" channel="hub-premier-4">
     <title lang="en">End of Transmission</title>
     <desc lang="en">Live. End of Transmission.</desc>
-  </programme>
-  <programme start="20261204020000 +0700" stop="20261204024500 +0700" channel="i-news">
-    <title lang="id">Breaking News</title>
   </programme>
   <programme start="20261204024500 +0700" stop="20261204033000 +0700" channel="i-news">
     <title lang="id">Special Report</title>
@@ -43231,15 +43127,6 @@
     <icon src="https://guidatv.sky.it/uuid/ed5f5aef-d291-4a62-add2-526418316094/cover?territory=IT&amp;md5ChecksumParam=cbf506d155eb24d917f9f5fcecff732f" />
     <episode-num system="onscreen">S2026 E63</episode-num>
   </programme>
-  <programme start="20261203194000 +0000" stop="20261203195500 +0000" channel="it-sky-sport-motogp-fhd">
-    <title lang="it">Ep.4</title>
-    <desc lang="it">Rosario Triolo raccoglie in questa nuova rubrica tutte le attività social dei piloti del motomondiale, e ci racconta le curiosità dietro ad alcuni post o storie pubblicate nella settimana.</desc>
-    <date>2026</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Motori</category>
-    <icon src="https://guidatv.sky.it/uuid/626b8a24-9dff-4029-97ca-a4ecd11f4f39/cover?territory=IT&amp;md5ChecksumParam=0acb805f5f38bc4e265e939043e31b1a" />
-    <episode-num system="onscreen">S2026 E4</episode-num>
-  </programme>
   <programme start="20261203195500 +0000" stop="20261203210000 +0000" channel="it-sky-sport-motogp-fhd">
     <title lang="it">GP Brasile: Gara</title>
     <desc lang="it">Secondo appuntamento del mondiale 2026: a Goiania, in Brasile, si accendono i motori per la gara della MotoGP. Telecronaca Guido Meda e Mauro Sanchini.</desc>
@@ -44096,15 +43983,6 @@
     <category lang="it">Sport</category>
     <category lang="it">Motori</category>
     <icon src="https://guidatv.sky.it/uuid/20d18d62-ae9a-4f03-8749-197c4a56463c/cover?territory=IT&amp;md5ChecksumParam=2e352cd494489daa1ce621c262b7ede0" />
-  </programme>
-  <programme start="20261203192500 +0000" stop="20261203194500 +0000" channel="it-sky-sport-nba-fhd">
-    <title lang="it">Ep.2</title>
-    <desc lang="it">Box&amp;One.</desc>
-    <date>2026</date>
-    <category lang="it">Sport</category>
-    <category lang="it">Basket</category>
-    <icon src="https://guidatv.sky.it/uuid/98bfb114-26f4-45bc-9e01-a39778dd3a74/cover?territory=IT&amp;md5ChecksumParam=41225174db1d50f0db0936b91788dcf6" />
-    <episode-num system="onscreen">S2026 E2</episode-num>
   </programme>
   <programme start="20261203194500 +0000" stop="20261203215000 +0000" channel="it-sky-sport-nba-fhd">
     <title lang="it">Virtus Bologna - Partizan Belgrado</title>
@@ -46386,18 +46264,6 @@
     <icon src="https://images.metadata.sky.com/pd-image/56231b49-7bcb-486a-8717-d1b8f25da938/16-9" />
     <episode-num system="xmltv_ns">1.7.</episode-num>
   </programme>
-  <programme start="20261203203000 +0100" stop="20261203204500 +0100" channel="lfc-tv">
-    <title lang="sr">Shortcut</title>
-    <desc lang="sr">The best of the action as Liverpool take on Sunderland.</desc>
-    <category lang="sr">Soccer</category>
-    <icon src="https://mediasb2c.mts.rs/medias/Left-Side-155x88-.jpg?context=bWFzdGVyfHJvb3R8MjAxN3xpbWFnZS9qcGVnfGFHUTVMMmc0TWk4MU1qUXdNelE0TXpnd016WTNPQzlNWldaMElGTnBaR1VnS0RFMU5YZzRPQ2t1YW5Cbnw0NmYwMTJmNzFjMThlYWVjNzAyZGI2YzYwMTczYmNhMWZjNDE5YjU2ZWFlY2ZiMjlkNTAxNTA1NzgzOGRhYzhh" />
-  </programme>
-  <programme start="20261203204500 +0100" stop="20261203205500 +0100" channel="lfc-tv">
-    <title lang="sr">Goal Rush: Steven Gerrard</title>
-    <desc lang="sr">Enjoy a collection of goals scored by Steven Gerrard.</desc>
-    <category lang="sr">Soccer</category>
-    <icon src="https://mediasb2c.mts.rs/medias/5-992a9ca2fd524c3bb56453bce801a756.jpg?context=bWFzdGVyfHJvb3R8MjA5OTF8aW1hZ2UvanBlZ3xhRGRrTDJnd1lTODJPVGN4TVRJeE1UTTVOekUxTUM4MVh6azVNbUU1WTJFeVptUTFNalJqTTJKaU5UWTBOVE5pWTJVNE1ERmhOelUyTG1wd1p3fGI3OTkxYzMxMjU3N2M0YTQzNjE3MmE0OGE3MGM0OWVkOGFmOWYxZDQyZTEzNGUwMzczMjAxOGI3MjA5M2E4MmQ" />
-  </programme>
   <programme start="20261203205500 +0100" stop="20261203230000 +0100" channel="lfc-tv">
     <title lang="sr">Football: Premier League U18: Live: Ipswich v Liverpool U18</title>
     <desc lang="sr">Live action as Liverpool U18 take on Ipswich in the FA Youth Cup.</desc>
@@ -47233,9 +47099,6 @@
   </programme>
   <programme start="20261206233500 +0700" stop="20261207002500 +0700" channel="love-nature">
     <title lang="id">Boss Shark</title>
-  </programme>
-  <programme start="20261204020000 +0700" stop="20261204024500 +0700" channel="mdtv-net">
-    <title lang="id">Di Balik Mitos</title>
   </programme>
   <programme start="20261204024500 +0700" stop="20261204044500 +0700" channel="mdtv-net">
     <title lang="id">Top Spot</title>
@@ -48091,10 +47954,6 @@
   </programme>
   <programme start="20261206230000 +0700" stop="20261207000000 +0700" channel="mnctv.manual">
     <title lang="id">Once Upon A Time In China Town</title>
-  </programme>
-  <programme start="20261204002900 +0700" stop="20261204025600 +0700" channel="moji">
-    <title lang="id">VNL 2026</title>
-    <desc lang="id">VNL 2026.</desc>
   </programme>
   <programme start="20261204025600 +0700" stop="20261204050000 +0700" channel="moji">
     <title lang="id">VNL 2026</title>
@@ -51113,10 +50972,6 @@
   <programme start="20261204233000 +0700" stop="20261205000000 +0700" channel="rcti.manual">
     <title lang="id">Terikat Takdir (Bhootu)</title>
   </programme>
-  <programme start="20261204023000 +0700" stop="20261204024500 +0700" channel="real-madrid-tv">
-    <title lang="id">Real Madrid News</title>
-    <desc lang="id">Broadcast around the world with the latest updates from the world's biggest football club.</desc>
-  </programme>
   <programme start="20261204024500 +0700" stop="20261204045000 +0700" channel="real-madrid-tv">
     <title lang="id">Youth League: Real Madrid U19 vs RB Leipzig</title>
     <desc lang="id">Matchday 3 of theYouth League Real Madrid host RB Leipzig in the Estadio Alfredo Di Stefano.</desc>
@@ -51874,6 +51729,10 @@
   </programme>
   <programme start="20261206180000 -0600" stop="20261206194459 -0600" channel="ro-digi-sport-1-fhd">
     <title lang="ro">Superliga: Botosani-Universitatea Cluj Etapa 18</title>
+    <category lang="ro">Sport</category>
+  </programme>
+  <programme start="20261206194500 -0600" stop="20261206212959 -0600" channel="ro-digi-sport-1-fhd">
+    <title lang="ro">Superliga: Petrolul-Universitatea Craiova Etapa 18</title>
     <category lang="ro">Sport</category>
   </programme>
   <programme start="20261203120000 -0600" stop="20261203135959 -0600" channel="ro-digi-sport-2-fhd">
@@ -53672,8 +53531,8 @@
     <title lang="ro">Schalke – Dortmund</title>
     <category lang="ro">Sport</category>
   </programme>
-  <programme start="20261203131500 -0600" stop="20261203134459 -0600" channel="ro-prima-sport-4-hd">
-    <title lang="ro">Atp Tour</title>
+  <programme start="20261206194500 -0600" stop="20261206195959 -0600" channel="ro-prima-sport-3-hd">
+    <title lang="ro">Știrile Prima Sport</title>
     <category lang="ro">Sport</category>
   </programme>
   <programme start="20261203134500 -0600" stop="20261203151459 -0600" channel="ro-prima-sport-4-hd">
@@ -53881,6 +53740,10 @@
     <category lang="ro">Sport</category>
   </programme>
   <programme start="20261206174500 -0600" stop="20261206194459 -0600" channel="ro-prima-sport-4-hd">
+    <title lang="ro">Tenis Atp</title>
+    <category lang="ro">Sport</category>
+  </programme>
+  <programme start="20261206194500 -0600" stop="20261206214459 -0600" channel="ro-prima-sport-4-hd">
     <title lang="ro">Tenis Atp</title>
     <category lang="ro">Sport</category>
   </programme>
@@ -55181,12 +55044,6 @@
   <programme start="20261206220000 +0700" stop="20261207000000 +0700" channel="sportstars-2">
     <title lang="id">Best Of Badminton</title>
   </programme>
-  <programme start="20261203192600 +0000" stop="20261203195400 +0000" channel="sporttv1.pt">
-    <title lang="pt">UEFA Champions League Magazine</title>
-    <date>2026</date>
-    <category lang="pt">Futebol</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fca8a5436efb2464784f308db9ad2a8ed&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI.pt" />
-  </programme>
   <programme start="20261203195400 +0000" stop="20261203215700 +0000" channel="sporttv1.pt">
     <title lang="pt">Coppa Italia - Juventus x Sassuolo (Direto)</title>
     <date>2026</date>
@@ -55783,12 +55640,6 @@
     <title lang="pt">Pausa na programação</title>
     <category lang="pt">Variedades</category>
     <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI.pt" />
-  </programme>
-  <programme start="20261203192000 +0000" stop="20261203195000 +0000" channel="sporttv4.pt">
-    <title lang="pt">Desporto Motorizado - Motociclismo - Cntt Baja Sharish (Magazine)</title>
-    <date>2026</date>
-    <category lang="pt">Desporto Motorizado</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2F50ade4bf71c342d1b66ada973050cfd1&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI.pt" />
   </programme>
   <programme start="20261203195000 +0000" stop="20261203204500 +0000" channel="sporttv4.pt">
     <title lang="pt">MotoGP Highlights</title>

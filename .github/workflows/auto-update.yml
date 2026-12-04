@@ -15,6 +15,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: playlist-write
+  cancel-in-progress: false
+
 jobs:
   update-playlists:
     runs-on: ubuntu-latest
