@@ -52,6 +52,7 @@ jobs:
 
           if ! git diff --cached --quiet; then
             git commit -m "Auto update IPTV playlists"
+            git pull --rebase origin main
             git push
           else
             echo "Tidak ada perubahan playlist"

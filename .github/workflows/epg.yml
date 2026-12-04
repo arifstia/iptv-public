@@ -42,6 +42,7 @@ jobs:
           git add epg.xml playlist.epg.m3u epg-report.txt
           if ! git diff --cached --quiet; then
             git commit -m "chore: update EPG $(date -u +%Y-%m-%d)"
+            git pull --rebase origin main
             git push
           else
             echo "Tidak ada perubahan EPG"
