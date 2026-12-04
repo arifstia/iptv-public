@@ -61,6 +61,8 @@ SOURCES = [
     "https://epgshare01.online/epgshare01/epg_ripper_ZA1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz",
     "https://epgshare01.online/epgshare01/epg_ripper_AL1.xml.gz",
+    # EPG Indonesia tambahan (Trans7, TransTV, dll.)
+    "https://raw.githubusercontent.com/AqFad2811/epg/main/indonesia.xml",
 ]
 
 # Group yang isinya film/VOD — memang nggak punya jadwal, dilewati.
@@ -82,7 +84,7 @@ ALIASES = {
     "antv": "ANTV.id",
     "inews": "iNews.id",
     "metrotv": "Metro.TV.id",
-    "transtv": "Trans.TV.id",
+    "transtv": "TransTV.id",
     "trans7": "Trans7.id",
     "cnnindonesia": "CNN.Indonesia.id",
     "cnbcindonesia": "CNBC.Indonesia.id",
@@ -149,7 +151,7 @@ ALIASES = {
     "sportv2": "São.Paulo/SP..SporTV.2.HD.³.br",
     "sportv3": "São.Paulo/SP..SporTV.3.HD.³.br",
     "tycsport": "Canal.TyC.Sports.ar",
-    "tr|beinsport3": "beIN.SPORTS.3.tr",
+    "tr|beinsport3": "Beinsports.3.tr",
     # Afrika Selatan
     "supersportgrandstand": "GRANDSTAND.za",
     "supersportmaximo": "MAXIMO.1.za",
@@ -582,15 +584,37 @@ def main():
     for ch in matched:
         src_to_outs[ch["src_id"]].append(ch["epg_id"])
 
+    # Kalau satu id channel ada di beberapa feed, pilih satu feed saja:
+    # yang punya programme paling banyak. Biar jadwal tidak dobel.
+    best_src = {}
+    for p, chans, counts in scanned:
+        for cid, _ in chans:
+            if cid not in src_to_outs:
+                continue
+            n = counts.get(cid, 0)
+            if cid not in best_src or n > best_src[cid][1]:
+                best_src[cid] = (p, n)
+
+    per_path = defaultdict(dict)
+    for cid, (p, _n) in best_src.items():
+        per_path[p][cid] = src_to_outs[cid]
+
     programmes = []
-    for p, chans, _counts in scanned:
-        have = {cid for cid, _ in chans if cid in src_to_outs}
-        if not have:
-            continue
-        sub = {cid: src_to_outs[cid] for cid in have}
+    for p, sub in per_path.items():
         got = grab_programmes(p, set(sub), sub, w_start, w_stop)
         log(f"      {os.path.basename(p)}: {len(got)} programme")
         programmes.extend(got)
+
+    # Buang duplikat persis (channel + waktu mulai + selesai).
+    seen = set()
+    unique = []
+    for row in programmes:
+        key = (row[0], row[1], row[2])
+        if key in seen:
+            continue
+        seen.add(key)
+        unique.append(row)
+    programmes = unique
 
     programmes.sort(key=lambda x: (x[0], x[1]))
 
