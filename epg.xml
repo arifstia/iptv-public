@@ -15684,12 +15684,6 @@
     <icon src="https://03mcdecdnimagerepository.blob.core.windows.net/epguideimage/img/776119_PL_Feature.png" />
     <episode-num system="onscreen">S26E64</episode-num>
   </programme>
-  <programme start="20261203143100 -0600" stop="20261203143300 -0600" channel="duck-tv">
-    <title lang="pl">Hubbi i jego koledzy</title>
-    <title lang="xx">Hubbi and Friends</title>
-    <desc lang="pl">Wędrowni majsterkowicze, którzy naprawiają to, co niekoniecznie jest zepsute, przeżywają wiele zabawnych przygód.</desc>
-    <category lang="pl">serial animowany</category>
-  </programme>
   <programme start="20261203143300 -0600" stop="20261203143500 -0600" channel="duck-tv">
     <title lang="pl">Dźwięki wokół nas</title>
     <desc lang="pl">Świat jest pełen zabawnych, ekscytujących i dziwnych dźwięków. Liza i Ben, czarodziejskie bliźnięta, pomogą nam zidentyfikować źródła dźwięków, które słyszymy każdego dnia.</desc>
@@ -25521,6 +25515,12 @@
     <title lang="pl">Taniec</title>
     <title lang="xx">Dance</title>
     <desc lang="pl">Trzech sympatycznych bohaterów tańczy przy różnych dźwiękach i w różnych stylach.</desc>
+    <category lang="pl">serial animowany</category>
+  </programme>
+  <programme start="20261206203400 -0600" stop="20261206203600 -0600" channel="duck-tv">
+    <title lang="pl">Opowieści warzywne</title>
+    <title lang="xx">Vege-tales</title>
+    <desc lang="pl">Warzywa i owoce pokazują najmłodszym widzom swoją prawdziwą osobowość.</desc>
     <category lang="pl">serial animowany</category>
   </programme>
   <programme start="20261203205000 +0100" stop="20261203231000 +0100" channel="es-dazn-1-fhd">
