@@ -27,9 +27,9 @@ https://dsgtq5sngxkde.cloudfront.net/antv/index.m3u8
 #EXTGRP:Indonesia Channels
 https://rctiplus.dopaminetv.my.id/rctiplus/inews/redirect.m3u8
 
-#EXTINF:-1 tvg-id="metrotv.manual" tvg-logo="https://thumbor.prod.vidiocdn.com/u0aa_S_rQeujrp5eR6LwXdertrI=/230x230/filters:quality(70)/vidio-web-prod-livestreaming/uploads/livestreaming/square_image/777/ea8483.png" group-title="Indonesia Channels",MetroTV HD
+#EXTINF:-1 tvg-id="MetroTV.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_107.png",Metro TV (dens)
 #EXTGRP:Indonesia Channels
-http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlcp2u4JARtIz1cXk3JMpctF3ZXH13eIb6FI0RUgULqER
+https://op-flashcon-digdayahd-1.dens.tv/h/h12/index.m3u8
 
 #EXTINF:-1 tvg-id="TransTV.id" tvg-logo="https://www.transtv.co.id/themes/v25.7/src/assets/logo/01-ttv.png",TransTV (Transmedia)
 #EXTGRP:Indonesia Channels
@@ -39,33 +39,29 @@ http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlfUXuBXmvsDXhW_yKcayRd8gd_cU-
 #EXTGRP:Indonesia Channels
 http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlQdIegF7gZPH8j2-sqp3Rn8RA4t0hdSI1Fzxm_53zGti
 
-#EXTINF:-1 tvg-id="CNNIndonesia.id" tvg-logo="https://cdn.cnnindonesia.com/cnnid/images/logo_cnn_fav.png?v=12.6.0",CNN Indonesia 
+#EXTINF:-1 tvg-id="tvonenews.com" tvg-logo="https://www.mncvision.id/userfiles/image/channel/tvone.png",TV One (dens)
 #EXTGRP:Indonesia Channels
-http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlaoHiJlfJ5cJoEOpa1XPdBhaQYY4g_Tqs3mWXsiVN4nt
+http://op-flashcon-digdayahd-1.dens.tv/h/h40/index.m3u8
 
-#EXTINF:-1 tvg-id="CNBCIndonesia.id" tvg-logo="https://cdn.cnbcindonesia.com/cnbc/images/logo/2026/favicon.png?v=7.0.6",CNBC Indonesia 
+#EXTINF:-1 tvg-id="KompasTV.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_106.png",Kompas TV (dens)
 #EXTGRP:Indonesia Channels
-http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TldTC7SCCA4o0h7jlWt4SFPt2SadJNj6s-CsyJwFMbQ3v
+https://op-flashcon-digdayahd-1.dens.tv/s/s104/index.m3u8
 
-#EXTINF:-1 tvg-id="tvonenews.com" tvg-logo="https://www.mncvision.id/userfiles/image/channel/tvone.png",TV One
+#EXTINF:-1 tvg-id="moji-dens" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://object-streamo.emonaja.com/img/moji.png", MOJI (dens)
 #EXTGRP:Indonesia Channels
-http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4Tlb1QR9tJ35XIo2jfKEjBcDzg7S1yXP8GhBP2JopZMFzc
+https://op-flashcon-digdayahd-1.dens.tv/h/h207/index.m3u8
 
-#EXTINF:-1 tvg-id="KompasTV.id" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_106.png",Kompas TV
-#EXTGRP:Indonesia Channels
-http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTyr8Yi8kNYRRDRAO_mzBC4hDMrOrCxe2R3m6Gfj3CaG
-
-#EXTINF:-1 tvg-id="moji" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://object-streamo.emonaja.com/img/moji.png", MOJI
-#EXTGRP:Indonesia Channels
-http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlZWgbnycoSgyWOouQtTDDAbZiyhAnE-Vcg9wEx1xzEOF
-
-#EXTINF:-1 tvg-id="TVRIWorld.id" tvg-logo="https://github.com/riotryulianto/iptv-playlists/blob/main/icons/tvriworld.png?raw=true" group-title="Indonesia Channels",TVRI World
+#EXTINF:-1 tvg-id="tvri-world" tvg-name="" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/TVRI-World.svg/500px-TVRI-World.svg.png",TVRI WORLD
 #EXTGRP:Indonesia Channels
 https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/hls/TVRIWorld.m3u8
 
 #EXTINF:-1 tvg-id="TVRI.id" tvg-name="" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_118.jpg",TVRI NASIONAL
 #EXTGRP:Indonesia Channels
 https://ott-balancer.tvri.go.id/live/eds/Nasional/hls/Nasional.m3u8
+
+#EXTINF:-1 tvg-id="TVRI.id-2" tvg-name="" tvg-logo="https://raw.githubusercontent.com/windozalmi/Galery-Saya/refs/heads/Playlist/TVRI_Sport_2022.png",TVRI Sport
+#EXTGRP:Indonesia Channels
+https://ott-balancer.tvri.go.id/live/eds/SportHD/hls/SportHD.m3u8
 
 #EXTINF:-1 tvg-id="mdtv-net" tvg-logo="https://www.mncvision.id/userfiles/image/channel/channel_116.png", MDTV NET
 #EXTGRP:Indonesia Channels
@@ -75,9 +71,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h223/02.m3u8
 #EXTGRP:Indonesia Channels
 https://lingkartv.my.id/hls/lingkartv.m3u8
 
-#EXTINF:-1 tvg-id="berita-satu" tvg-logo="https://i.imgur.com/c4qsxIn.png" ,BERITA SATU
+#EXTINF:-1 tvg-id="berita-satu-dens" tvg-logo="https://i.imgur.com/c4qsxIn.png" ,BERITA SATU (dens)
 #EXTGRP:Indonesia Channels
-http://goldenid.online:80/play/SIJO0_k22fTJOyjL7s4TlTiVSmwGR2_fGOhKigl4W0HfXOIxugvyKKb7O_BoT6z4
+https://op-flashcon-digdayahd-1.dens.tv/h/h314/stream.m3u8
 
 #EXTINF:-1 xui-id="25657" tvg-id="ro-digi-sport-1-fhd" tvg-name="RO: Digi Sport 1 FHD" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/c/cf/Digi_Sport_1.svg/revision/latest/scale-to-width-down/1000?cb=20231115203636" group-title="SPORTS™ FHD²",RO: Digi Sport 1 FHD
 #EXTGRP:SPORTS™ FHD²
